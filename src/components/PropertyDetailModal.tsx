@@ -387,6 +387,10 @@ export const PropertyDetailModal: React.FC<PropertyDetailModalProps> = ({ proper
                 </div>
               </div>
 
+              <div className="p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-semibold">
+                Note: Prices may vary. Contact our agent to know the real price and current availability.
+              </div>
+
               {/* Verified Floor Plan & Pricing Table */}
               {property.floorPlanRows && property.floorPlanRows.length > 0 && (
                 <div className="space-y-3">

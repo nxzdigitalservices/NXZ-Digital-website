@@ -28,6 +28,7 @@ export interface NXZProject {
   carpetAreaRange?: string;
   statusBadge: string;
   statusType: string;
+  possessionYear?: string;
   isDetailed: boolean;
   isFeatured: boolean;
   image: string;
@@ -1453,22 +1454,23 @@ export const NXZ_PROJECTS: NXZProject[] = [
     "id": "godrej-brooklyn-avenue",
     "slug": "godrej-brooklyn-avenue",
     "name": "Godrej Brooklyn Avenue",
-    "tagline": "New York-Inspired Luxury with The Milestones Club",
+    "tagline": "New York-Inspired 3 & 4 BHK High-Rise Living at Kukatpally / KPHB",
     "developerName": "Godrej Properties",
     "location": "Kondapur & Manikonda",
-    "specificAddress": "Kukatpally / KPHB Corridor, Hyderabad",
+    "specificAddress": "Nearby Old RTO Office, Opposite Lodha Meridian, KPHB (Kukatpally Housing Board), Kukatpally, Hyderabad",
     "propertyType": "Apartment",
     "configurations": [
-      "3 BHK + 3T",
+      "3 BHK",
       "4 BHK"
     ],
-    "startingPrice": "10.9k/sq.ft (~₹1.73 Cr onwards)",
-    "priceNumeric": 173,
-    "avgPricePerSqFt": "10.9k/sq.ft",
-    "areaRange": "Approx. 1,587.88 – 3,253.87 sq. ft",
-    "carpetAreaRange": "1,010.89 – 2,101.97 sq. ft.",
+    "startingPrice": "Price on Request",
+    "priceNumeric": 216,
+    "avgPricePerSqFt": "Base: ₹10,800/sq.ft. | Incl. Amenities & 2 Yr Maint.: ₹13,500/sq.ft.",
+    "areaRange": "1,600 – 2,100 & 3,250–3,300 sq.ft.",
+    "carpetAreaRange": "3 BHK: 1,589–1,889 & 1,990–2,200 sft | 4 BHK: 3,250 sft",
     "statusBadge": "Under Construction",
     "statusType": "ongoing",
+    "possessionYear": "2031",
     "isDetailed": true,
     "isFeatured": true,
     "image": "/projects/godrej-brooklyn-avenue/1.webp",
@@ -1479,61 +1481,85 @@ export const NXZ_PROJECTS: NXZProject[] = [
       "/projects/godrej-brooklyn-avenue/4.webp",
       "/projects/godrej-brooklyn-avenue/5.webp"
     ],
-    "description": "Godrej Brooklyn Avenue is a premium residential development inspired by Brooklyn New York's iconic brownstone and loft architecture, situated across 4.36 acres in Hyderabad. At the heart of the community's lifestyle offering is 'The Milestones Club'—a grand 75,000 sq.ft. clubhouse designed with curated spaces for recreation, relaxation, work, wellness, and social gatherings.\n\nThe project features spacious 3 BHK + 3T and 4 BHK luxury residences sized between approximately 1,587.88 and 3,253.87 sq.ft. (carpet areas 1,010.89 to 2,101.97 sq.ft.). Positioned close to Kukatpally, JNTU, and KPHB Metro stations, residents enjoy swift 10–20 minute transit to HITEC City, Financial District, and premier lifestyle malls.",
+    "description": "Godrej Brooklyn Avenue by Godrej Properties is a landmark residential development in Kukatpally (KPHB — Kukatpally Housing Board), located near the Old RTO Office and opposite Lodha Meridian. Planned across 7.8 acres with 75% open spaces, the community features 2 high-rise towers rising G+45 floors with a total of 1,428 apartments.\n\nOffering North- and East-facing 3 & 4 BHK variants with expected sizes ranging from 1,600 – 2,100 sq.ft. (3 BHK variants: 1,589–1,889 sq.ft. & 1,990–2,200 sq.ft.) and 3,250 – 3,300 sq.ft. (4 BHK), the project carries an indicative starting price of ₹2.16 Cr, a base price of ₹10,800/sq.ft., and ₹13,500/sq.ft. including amenities and 2-year maintenance. Currently under construction with possession targeted for 2031.",
     "reraNumber": "P02200010981",
     "projectHighlights": [
-      "Spread across 4.36 acres with New York Brooklyn loft-inspired architecture",
-      "75,000 sq.ft. signature clubhouse — 'The Milestones Club'",
-      "Spacious 3 BHK + 3T and 4 BHK residences with high ceilings and wide sundecks",
-      "Super built-up areas: 1,587.88 – 3,253.87 sq.ft. (Carpet: 1,010.89 – 2,101.97 sq.ft.)",
-      "Inaugural pricing at 10.9k/sq.ft (from ₹1.73 Cr onwards)",
-      "TS RERA Registered (P02200010981) with 2026 possession schedule"
+      "Land area: 7.8 acres with 75% open spaces in Kukatpally (KPHB)",
+      "2 high-rise towers | G+45 floors | 1,428 apartments",
+      "Variants: 3 & 4 BHK with North & East facing homes",
+      "Expected sizes: 1,600 – 2,100 sq.ft. & 3,300 sq.ft. (3 BHK: 1,589–1,889 & 1,990–2,200 sq.ft. | 4 BHK: 3,250 sq.ft.)",
+      "Indicative price: ₹2.16 Cr | Base price: ₹10,800/sq.ft. | Amenities + 2 Yr Maintenance: ₹13,500/sq.ft.",
+      "Status: Under Construction | Possession: 2031 | TS RERA: P02200010981"
     ],
     "locationHighlights": [
-      "Prime location in Kukatpally / KPHB corridor, Hyderabad",
+      "Located in Kukatpally, nearby Old RTO Office & opposite Lodha Meridian",
+      "KPHB (Kukatpally Housing Board) prime residential & transit corridor",
       "5–10 minutes to Kukatpally, JNTU & KPHB Metro Stations",
-      "10–20 minutes to HITEC City & major Cyberabad IT hubs",
+      "10–20 minutes to HITEC City & Cyberabad IT hubs",
       "Close to Lulu Mall, Nexus Forum Mall, and reputed hospitals"
     ],
     "nearbyLocations": [
-      "KPHB / JNTU Metro Station: 5-10 Mins",
+      "Old RTO Office: Nearby",
+      "Lodha Meridian: Opposite",
+      "KPHB (Kukatpally Housing Board) & Metro Station: 5–10 Mins",
       "HITEC City / Cyber Towers: 15 Mins",
-      "Lulu Mall & Nexus Mall: 8 Mins",
-      "Financial District: 20 Mins"
+      "Lulu Mall & Nexus Mall: 8 Mins"
     ],
     "locationFeatures": [
-      "75,000 Sq.Ft. Clubhouse — The Milestones Club",
-      "Brooklyn Brownstone & Loft Aesthetics",
-      "5–10 Min to Metro Stations",
+      "75% Open Spaces across 7.8 Acres",
+      "Opposite Lodha Meridian & Near Old RTO Office, KPHB",
+      "5–10 Min to KPHB & JNTU Metro Stations",
       "10–20 Min to Hi-Tech City IT Hubs"
     ],
     "amenities": [
       "75,000 Sq.Ft. The Milestones Club",
+      "75% Landscaped Open Spaces",
       "Olympic-Standard Swimming Pool & Sunken Lounges",
       "Indoor Sports Courts & Squash Arena",
       "Co-Working Brooklyn Pods & Library",
       "Private Screening Theater & Party Lawn",
-      "Kids Adventure Castle & Trampoline Park",
       "24/7 Security & High-Speed Elevators"
     ],
     "floorPlanRows": [
       {
-        "configuration": "3 BHK + 3T",
-        "size": "1,588 sq.ft.",
-        "carpetArea": "1,011 sq.ft.",
-        "price": "10.9k/sq.ft (~₹1.73 Cr onwards)"
+        "configuration": "3 BHK (Variant 1 · North / East)",
+        "size": "1,589 – 1,889 sq.ft. (Exp. 1,600–2,100 sft)",
+        "carpetArea": "Varies by layout",
+        "price": "Indicative from ₹2.16 Cr* (Base: ₹10,800/sft)"
       },
       {
-        "configuration": "3 BHK Luxe",
-        "size": "2,250 sq.ft.",
-        "carpetArea": "1,450 sq.ft.",
-        "price": "10.9k/sq.ft (~₹2.45 Cr onwards)"
+        "configuration": "3 BHK (Variant 2 · North / East)",
+        "size": "1,990 – 2,200 sq.ft. (Exp. 1,600–2,100 sft)",
+        "carpetArea": "Varies by layout",
+        "price": "Base: ₹10,800/sft | ₹13,500/sft incl. Amenities & 2 Yr Maint."
       },
       {
-        "configuration": "4 BHK Royal Suite",
-        "size": "3,254 sq.ft.",
-        "carpetArea": "2,102 sq.ft.",
-        "price": "10.9k/sq.ft (~₹3.54 Cr onwards)"
+        "configuration": "4 BHK (North / East)",
+        "size": "3,250 sq.ft. (Exp. ~3,300 sft)",
+        "carpetArea": "Varies by layout",
+        "price": "Base: ₹10,800/sft | ₹13,500/sft incl. Amenities & 2 Yr Maint."
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Indicative Starting Price",
+        "value": "₹2.16 Cr* (Contact agent for exact unit pricing)"
+      },
+      {
+        "label": "Base Price",
+        "value": "₹10,800/- per sq.ft."
+      },
+      {
+        "label": "Amenities + 2 Yr Maintenance",
+        "value": "₹13,500/- per sq.ft. (all-inclusive rate)"
+      },
+      {
+        "label": "Towers, Units & Open Space",
+        "value": "7.8 Acres · 2 Towers · G+45 Floors · 1,428 Flats · 75% Open Spaces"
+      },
+      {
+        "label": "Facing & Possession",
+        "value": "North & East Facing · Under Construction · Possession: 2031"
       }
     ],
     "planDiagrams": [],

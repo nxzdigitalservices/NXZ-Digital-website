@@ -335,6 +335,21 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                 </div>
               </div>
 
+              {/* Red Disclaimer Note for All Properties */}
+              <div className="p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs sm:text-sm font-semibold flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <span>
+                  Note: Prices may vary. Contact our agent to know the real price and current availability.
+                </span>
+                <a
+                  href={`https://wa.me/919603155571?text=${encodeURIComponent(`Hello, please share the real/latest price for ${project.name} (${project.location}).`)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-red-800 underline hover:text-red-900 font-bold whitespace-nowrap self-start sm:self-auto"
+                >
+                  Ask Agent on WhatsApp
+                </a>
+              </div>
+
               {/* Floor Plan & Pricing Table */}
               {project.floorPlanRows && project.floorPlanRows.length > 0 ? (
                 <div className="border border-neutral-200 rounded-xl overflow-x-auto shadow-2xs">
