@@ -21,7 +21,10 @@ export const INITIAL_PROPERTIES: Property[] = NXZ_PROJECTS.map((p: NXZProject) =
   isFeatured: p.isFeatured,
   image: p.image,
   gallery: p.gallery,
-  headline: `${p.name} — Exclusive Luxury Living in ${p.location}`,
+  headline:
+    p.propertyType === 'Commercial'
+      ? `${p.name} — Prime Commercial Spaces in ${p.location}`
+      : `${p.name} — Exclusive Luxury Living in ${p.location}`,
   description: p.description,
   reraNumber: p.reraNumber,
   possessionYear: p.statusBadge === 'Ready to Move' ? 'Ready to Move' : '2026 – 2028',

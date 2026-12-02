@@ -2018,5 +2018,574 @@ export const NXZ_PROJECTS: NXZProject[] = [
     ],
     "planDiagrams": [],
     "driveDocuments": []
+  },
+  {
+    "id": "fairmount-aria",
+    "slug": "fairmount-aria",
+    "name": "Fairmount Aria",
+    "tagline": "Landmark Grade-A Commercial Tower in Kokapet",
+    "developerName": "Fairmount",
+    "location": "Kokapet & Neopolis",
+    "specificAddress": "Kokapet, 0.1 km from Outer Ring Road, West Hyderabad",
+    "propertyType": "Commercial",
+    "configurations": [
+      "Grade-A Offices",
+      "2,275 – 5,301+ sq.ft."
+    ],
+    "startingPrice": "₹11,000/sq.ft. onwards",
+    "priceNumeric": 250,
+    "avgPricePerSqFt": "₹11,000 – ₹12,000/sq.ft.",
+    "areaRange": "2,275 – 5,301+ sq.ft.",
+    "carpetAreaRange": "~1,00,000 sq.ft. Floor Plate",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/fairmount-aria/1.jpg",
+    "gallery": [
+      "/projects/fairmount-aria/1.jpg"
+    ],
+    "description": "Fairmount Aria is a large Grade-A commercial building on a 4-acre plot in Kokapet. Featuring a 36 ft high grand lobby and expansive floor plates of about 1,00,000 sq.ft., it is built for large enterprises seeking a landmark corporate address.\n\nSpanning 1.6 million sq.ft. across 4 basements + ground + 14 floors + E deck, the tower is equipped with 24 high-speed lifts, 4 staircases, and 100% power backup, with unit sizes from 2,275 to 5,301 sq.ft. and more. Situated right near the Outer Ring Road (0.1 km per listing sites) amidst Kokapet's flagship residential developments, Aria offers rapid access to Neopolis, Financial District, Hi-Tech City, and RGI Airport.",
+    "reraNumber": "P02400010177",
+    "projectHighlights": [
+      "Total area: 1.6 million sq.ft. across a 4-acre plot in Kokapet",
+      "4 Basements + Ground + 14 Floors + E Deck",
+      "Expansive ~1,00,000 sq.ft. typical floor plate",
+      "24 high-speed lifts and 4 staircases",
+      "36 ft high grand entrance lobby",
+      "100% power backup",
+      "Unit sizes: 2,275 / 2,656 / 2,955 / 5,301 sq.ft. and more",
+      "TS RERA: P02400010177"
+    ],
+    "locationHighlights": [
+      "5 mins from Neopolis",
+      "7 mins from Financial District",
+      "20 mins from Hi-Tech City",
+      "30 mins from RGI Airport"
+    ],
+    "nearbyLocations": [
+      "Upcoming residential projects nearby: SAS Crown, The Trilight, My Home Grava, Lansum Elena & Brigade Neopolis",
+      "Also close to Candeur Skyline, Prestige Beverly Hills, Prestige Clairmont, Sattva Lakeridge & Trump Towers"
+    ],
+    "locationFeatures": [
+      "Outer Ring Road (ORR) is 0.1 km away (listing sites)",
+      "Grade-A Kokapet commercial corridor built for large companies",
+      "Quick access to Neopolis (5 mins) & Financial District (7 mins)"
+    ],
+    "amenities": [
+      "36 ft Grand Lobby",
+      "E Deck",
+      "24 High-Speed Lifts",
+      "100% Power Backup",
+      "Gym (listing sites)",
+      "Restaurant & Cafe (listing sites)",
+      "Multiplex & Hypermarket (listing sites)",
+      "CCTV, Fire Fighting & 24x7 Security (listing sites)"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "3rd to 6th Floor (Commercial Units)",
+        "size": "2,275 / 2,656 / 2,955 / 5,301+ sq.ft.",
+        "carpetArea": "~1,00,000 sq.ft. Floor Plate",
+        "price": "₹12,000/sq.ft. + Common Charges"
+      },
+      {
+        "configuration": "11th to 14th Floor (Commercial Units)",
+        "size": "2,275 / 2,656 / 2,955 / 5,301+ sq.ft.",
+        "carpetArea": "~1,00,000 sq.ft. Floor Plate",
+        "price": "₹11,000/sq.ft. + Common Charges"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Floor-Wise Pricing",
+        "value": "3rd to 6th floor: ₹12,000/sft | 11th to 14th floor: ₹11,000/sft"
+      },
+      {
+        "label": "Additional Charges",
+        "value": "Common charges applicable above base rate"
+      },
+      {
+        "label": "Unit Sizes",
+        "value": "2,275 / 2,656 / 2,955 / 5,301 sq.ft. and more"
+      },
+      {
+        "label": "TS RERA Registration",
+        "value": "P02400010177"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "fairmount-opus",
+    "slug": "fairmount-opus",
+    "name": "Fairmount Opus",
+    "tagline": "Mid-Size Grade-A Commercial Building in Narsingi",
+    "developerName": "Fairmount",
+    "location": "Narsingi & Tellapur",
+    "specificAddress": "Narsingi, near Outer Ring Road & Financial District, Hyderabad",
+    "propertyType": "Commercial",
+    "configurations": [
+      "Commercial Offices",
+      "1,000 – 2,300+ sq.ft."
+    ],
+    "startingPrice": "₹11,000/sq.ft. onwards",
+    "priceNumeric": 110,
+    "avgPricePerSqFt": "₹11,000 – ₹13,000/sq.ft.",
+    "areaRange": "1,000 – 2,300+ sq.ft.",
+    "carpetAreaRange": "~26,000 sq.ft. Floor Plate",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/fairmount-opus/1.jpg",
+    "gallery": [
+      "/projects/fairmount-opus/1.jpg"
+    ],
+    "description": "Fairmount Opus is a mid-size commercial building on 1.3 acres in Narsingi, designed for offices seeking a prime business address near Financial District without an oversized floor plate.\n\nSpanning 3.08 lakh sq.ft. across 3 basements + ground + 10 floors + E deck, the building features ~26,000 sq.ft. floor plates, a 25 ft grand lobby, 8 high-speed lifts, 2 staircases, and 100% power backup, with flexible unit sizes starting from 1,000 to 2,300 sq.ft. and more.",
+    "reraNumber": "P02400010811",
+    "projectHighlights": [
+      "Total area: 3.08 lakh sq.ft. on 1.3 acres in Narsingi",
+      "3 Basements + Ground + 10 Floors + E Deck",
+      "Floor plate of about 26,000 sq.ft.",
+      "8 high-speed lifts and 2 staircases",
+      "25 ft grand entrance lobby",
+      "100% power backup",
+      "Unit sizes: 1,000 / 1,400 / 1,700 / 2,300 sq.ft. and more",
+      "TS RERA: P02400010811"
+    ],
+    "locationHighlights": [
+      "7 mins from Neopolis",
+      "10 mins from Financial District",
+      "20 mins from Hi-Tech City",
+      "25 mins from RGI Airport"
+    ],
+    "nearbyLocations": [
+      "Global Unani Hospital: 0.4 km (listing sites)",
+      "Brilliant World School: 0.5 km (listing sites)",
+      "Netaji Park: 1.3 km (listing sites)"
+    ],
+    "locationFeatures": [
+      "Close to the Outer Ring Road, Gachibowli and Financial District",
+      "Ideal mid-size corporate footprint near West Hyderabad IT hubs"
+    ],
+    "amenities": [
+      "25 ft Grand Lobby",
+      "E Deck",
+      "8 High-Speed Lifts",
+      "100% Power Backup",
+      "24x7 Security (listing sites)",
+      "CCTV Surveillance (listing sites)",
+      "Central Green Park (listing sites)"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "2nd Floor (Commercial Units)",
+        "size": "1,000 / 1,400 / 1,700 / 2,300+ sq.ft.",
+        "carpetArea": "~26,000 sq.ft. Floor Plate",
+        "price": "₹13,000/sq.ft. + Common Charges"
+      },
+      {
+        "configuration": "3rd to 10th Floor (Commercial Units)",
+        "size": "1,000 / 1,400 / 1,700 / 2,300+ sq.ft.",
+        "carpetArea": "~26,000 sq.ft. Floor Plate",
+        "price": "₹11,000/sq.ft. + Common Charges"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Floor-Wise Pricing",
+        "value": "2nd floor: ₹13,000/sft | 3rd to 10th floor: ₹11,000/sft"
+      },
+      {
+        "label": "Additional Charges",
+        "value": "Common charges applicable above base rate"
+      },
+      {
+        "label": "Unit Sizes",
+        "value": "1,000 / 1,400 / 1,700 / 2,300 sq.ft. and more"
+      },
+      {
+        "label": "TS RERA Registration",
+        "value": "P02400010811"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "fairmount-midtown",
+    "slug": "fairmount-midtown",
+    "name": "Fairmount Midtown",
+    "tagline": "Biggest Commercial & Retail Landmark in Kompally",
+    "developerName": "Fairmount",
+    "location": "Kompally",
+    "specificAddress": "Next to NH 44, Kompally, North Hyderabad",
+    "propertyType": "Commercial",
+    "configurations": [
+      "Offices & Retail",
+      "1,254 – 3,012+ sq.ft."
+    ],
+    "startingPrice": "₹10,500/sq.ft. onwards",
+    "priceNumeric": 132,
+    "avgPricePerSqFt": "₹10,500 – ₹14,000/sq.ft.",
+    "areaRange": "1,254 – 3,012+ sq.ft.",
+    "carpetAreaRange": "~1,00,000 sq.ft. Floor Plate",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/fairmount-midtown/1.jpg",
+    "gallery": [
+      "/projects/fairmount-midtown/1.jpg"
+    ],
+    "description": "Fairmount Midtown is the largest commercial project in Kompally, built on a 4-acre plot directly next to NH 44. With expansive ~1,00,000 sq.ft. floor plates, it is crafted for major corporate offices as well as flagship retail, dining, and entertainment brands.\n\nTotal built-up area spans 1.2 million sq.ft. across 4 basements + ground + 11 floors, featuring a 36 ft grand lobby, 20 high-speed lifts, 4 staircases, 100% power backup, 12 ft office ceilings, 13 ft retail ceilings, a food court, and a multiplex.",
+    "reraNumber": "",
+    "projectHighlights": [
+      "Total area: 1.2 million sq.ft. on a 4-acre plot next to NH 44",
+      "4 Basements + Ground + 11 Floors",
+      "Very large floor plates of about 1,00,000 sq.ft.",
+      "20 high-speed lifts and 4 staircases",
+      "36 ft grand lobby with 100% power backup",
+      "12 ft office ceilings & 13 ft retail ceilings (Fairmount website)",
+      "Unit sizes: 1,254 / 2,770 / 2,880 / 3,012 sq.ft. and more",
+      "Integrated food court & multiplex planned (Fairmount website)"
+    ],
+    "locationHighlights": [
+      "Next to NH 44",
+      "1 km from Suchitra Cross Roads",
+      "8 km from Kandlakoya Gateway IT Park (TSIIC)",
+      "9 km from Jeedimetla Industrial Zone",
+      "10 km from Genome Valley",
+      "Near the proposed Metro Phase 3 station"
+    ],
+    "nearbyLocations": [
+      "Suraksha Women and Children Hospital: 0.1 km (listing sites)",
+      "Imperial Jewel and Excellency Garden: 0.6 km (listing sites)",
+      "St Anns High School: 0.7 km (listing sites)",
+      "Sherwood Public School: 0.8 km (listing sites)"
+    ],
+    "locationFeatures": [
+      "Direct frontage next to NH 44",
+      "Proposed Metro Phase 3 station nearby",
+      "Largest commercial & retail hub in Kompally"
+    ],
+    "amenities": [
+      "36 ft Grand Lobby",
+      "20 High-Speed Lifts",
+      "100% Power Backup",
+      "Food Court (Fairmount website)",
+      "Multiplex (Fairmount website)",
+      "Entertainment Zones (Fairmount website)"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "2nd Floor (Retail / Commercial)",
+        "size": "1,254 / 2,770 / 2,880 / 3,012+ sq.ft.",
+        "carpetArea": "~1,00,000 sq.ft. Floor Plate",
+        "price": "₹14,000/sq.ft. + Common Charges"
+      },
+      {
+        "configuration": "3rd to 11th Floor (Offices / Commercial)",
+        "size": "1,254 / 2,770 / 2,880 / 3,012+ sq.ft.",
+        "carpetArea": "~1,00,000 sq.ft. Floor Plate",
+        "price": "₹10,500/sq.ft. + Common Charges"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Floor-Wise Pricing",
+        "value": "2nd floor: ₹14,000/sft | 3rd to 11th floor: ₹10,500/sft"
+      },
+      {
+        "label": "Additional Charges",
+        "value": "Common charges applicable above base rate"
+      },
+      {
+        "label": "Ceiling Specifications",
+        "value": "12 ft office ceiling height · 13 ft retail ceiling height"
+      },
+      {
+        "label": "Unit Sizes",
+        "value": "1,254 / 2,770 / 2,880 / 3,012 sq.ft. and more"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "fairmount-downtown",
+    "slug": "fairmount-downtown",
+    "name": "Fairmount Downtown",
+    "tagline": "Where Prestige Meets Purpose · Dulapally Junction, Kompally",
+    "developerName": "Fairmount",
+    "location": "Kompally",
+    "specificAddress": "Dulapally Junction, next to NH 44, Kompally, Hyderabad",
+    "propertyType": "Commercial",
+    "configurations": [
+      "Offices & Retail",
+      "1,479 – 2,204+ sq.ft."
+    ],
+    "startingPrice": "₹12,000/sq.ft. onwards",
+    "priceNumeric": 177,
+    "avgPricePerSqFt": "₹12,000/sq.ft.",
+    "areaRange": "1,479 – 2,204+ sq.ft.",
+    "carpetAreaRange": "58,000 sq.ft. Floor Plate",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/fairmount-downtown/1.jpg",
+    "gallery": [
+      "/projects/fairmount-downtown/1.jpg"
+    ],
+    "description": "Fairmount Downtown — \"Where prestige meets purpose\" — is an 8.5 lakh sq.ft. commercial building set on 2 acres at Dulapally Junction, right next to NH 44 in Kompally.\n\nDesigned with 4 basements + ground + 9 floors, a 26 ft grand lobby, and 58,000 sq.ft. floor plates, the project includes 11 high-speed lifts, 3 staircases, and 100% power backup, with unit sizes starting from 1,479 to 2,204 sq.ft. and more.",
+    "reraNumber": "P02200006609",
+    "projectHighlights": [
+      "Total area: 8.5 lakh sq.ft. on 2 acres at Dulapally Junction",
+      "4 Basements + Ground + 9 Floors",
+      "58,000 sq.ft. typical floor plate",
+      "11 high-speed lifts and 3 staircases",
+      "26 ft grand entrance lobby",
+      "100% power backup",
+      "Unit sizes: 1,479 / 1,812 / 1,942 / 2,204 sq.ft. and more",
+      "TS RERA: P02200006609"
+    ],
+    "locationHighlights": [
+      "Next to NH 44 at Dulapally Junction",
+      "3 km from Suchitra Cross Roads",
+      "6 km from Kandlakoya Gateway IT Park (TSIIC)",
+      "8 km from Genome Valley",
+      "10 km from Jeedimetla Industrial Zone",
+      "Near the proposed Metro Phase 3 station"
+    ],
+    "nearbyLocations": [
+      "Ashrita Hospital: 0.1 km (listing sites)",
+      "Unicent School: 0.6 km (listing sites)",
+      "Sri Sai Surya Enclave Park: 2.2 km (listing sites)"
+    ],
+    "locationFeatures": [
+      "Located right next to NH 44 at Dulapally Junction",
+      "Proposed Metro Phase 3 station nearby"
+    ],
+    "amenities": [
+      "26 ft Grand Lobby",
+      "11 High-Speed Lifts",
+      "100% Power Backup",
+      "Cafe & Hypermarket (listing sites)",
+      "Conference Room (listing sites)",
+      "CCTV & Smoke Sensors (listing sites)",
+      "Karachi Bakery, Cafe Niloufer & Regus Co-Working Space (reported)"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "3rd to 9th Floor (Commercial Units)",
+        "size": "1,479 / 1,812 / 1,942 / 2,204+ sq.ft.",
+        "carpetArea": "58,000 sq.ft. Floor Plate",
+        "price": "₹12,000/sq.ft."
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Floor-Wise Pricing",
+        "value": "3rd to 9th floor: ₹12,000 per sft"
+      },
+      {
+        "label": "GST Note",
+        "value": "GST is shown as 0% on the reference pricing sheet — confirm applicable GST directly with Fairmount before booking"
+      },
+      {
+        "label": "Unit Sizes",
+        "value": "1,479 / 1,812 / 1,942 / 2,204 sq.ft. and more"
+      },
+      {
+        "label": "TS RERA Registration",
+        "value": "P02200006609"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "fairmount-imperia",
+    "slug": "fairmount-imperia",
+    "name": "Fairmount Imperia",
+    "tagline": "Where Prestige Meets Possibility · Boutique Offices & Retail in Kompally",
+    "developerName": "Fairmount",
+    "location": "Kompally",
+    "specificAddress": "Kompally, next to NH 44, North Hyderabad",
+    "propertyType": "Commercial",
+    "configurations": [
+      "Offices & Shops",
+      "753 – 1,767+ sq.ft."
+    ],
+    "startingPrice": "₹9,800/sq.ft. onwards",
+    "priceNumeric": 74,
+    "avgPricePerSqFt": "₹9,800 – ₹13,000/sq.ft.",
+    "areaRange": "753 – 1,767+ sq.ft.",
+    "carpetAreaRange": "~12,000 sq.ft. Floor Plate",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "isDetailed": true,
+    "isFeatured": false,
+    "image": "/projects/fairmount-imperia/1.jpg",
+    "gallery": [
+      "/projects/fairmount-imperia/1.jpg"
+    ],
+    "description": "Fairmount Imperia — \"Where prestige meets possibility\" — is a boutique 5-floor commercial building spanning 75,000 sq.ft. on 2,236 sq. yards in Kompally, ideally suited for small offices and high-street retail shops.\n\nStructured with 1 basement + ground + 4 floors and ~12,000 sq.ft. floor plates, the building offers 2 high-speed lifts, 2 staircases, 100% power backup, and accessible commercial unit sizes from 753 to 1,767 sq.ft. and more.",
+    "reraNumber": "P02200010597",
+    "projectHighlights": [
+      "Total area: 75,000 sq.ft. on 2,236 sq. yards in Kompally",
+      "1 Basement + Ground + 4 Floors (5-floor commercial building)",
+      "Floor plate of about 12,000 sq.ft.",
+      "2 high-speed lifts and 2 staircases",
+      "100% power backup",
+      "Unit sizes: 753 / 836 / 1,065 / 1,767 sq.ft. and more",
+      "TS RERA: P02200010597"
+    ],
+    "locationHighlights": [
+      "Next to NH 44",
+      "3 km from Suchitra Cross Roads",
+      "6 km from Kandlakoya Gateway IT Park (TSIIC)",
+      "8 km from Genome Valley",
+      "10 km from Jeedimetla Industrial Zone"
+    ],
+    "nearbyLocations": [
+      "Ashrita Hospital: 0.6 km (listing sites)",
+      "Unicent School: 1.0 km (listing sites)",
+      "Sri Sai Surya Enclave Park: 2.4 km (listing sites)"
+    ],
+    "locationFeatures": [
+      "Next to NH 44",
+      "Outer Ring Road (ORR) is about 5.5 km away (listing sites)"
+    ],
+    "amenities": [
+      "High-Speed Lifts",
+      "100% Power Backup",
+      "24x7 Security (listing sites)",
+      "CCTV Surveillance (listing sites)",
+      "High Street Retail (listing sites)"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "2nd Floor (Retail / Commercial)",
+        "size": "753 / 836 / 1,065 / 1,767+ sq.ft.",
+        "carpetArea": "~12,000 sq.ft. Floor Plate",
+        "price": "₹13,000/sq.ft. + Common Charges"
+      },
+      {
+        "configuration": "3rd to 4th Floor (Offices / Commercial)",
+        "size": "753 / 836 / 1,065 / 1,767+ sq.ft.",
+        "carpetArea": "~12,000 sq.ft. Floor Plate",
+        "price": "₹9,800/sq.ft. + Common Charges"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Floor-Wise Pricing",
+        "value": "2nd floor: ₹13,000/sft | 3rd to 4th floor: ₹9,800/sft"
+      },
+      {
+        "label": "Additional Charges",
+        "value": "Common charges applicable above base rate"
+      },
+      {
+        "label": "Unit Sizes",
+        "value": "753 / 836 / 1,065 / 1,767 sq.ft. and more"
+      },
+      {
+        "label": "TS RERA Registration",
+        "value": "P02200010597"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "fairmount-platinum",
+    "slug": "fairmount-platinum",
+    "name": "Fairmount Platinum",
+    "tagline": "Excellence at Every Level · Premium Office Building in Kompally",
+    "developerName": "Fairmount",
+    "location": "Kompally",
+    "specificAddress": "Next to NH 44, Kompally, North Hyderabad",
+    "propertyType": "Commercial",
+    "configurations": [
+      "Premium Offices",
+      "1,154 – 2,263+ sq.ft."
+    ],
+    "startingPrice": "₹9,800/sq.ft. onwards",
+    "priceNumeric": 113,
+    "avgPricePerSqFt": "₹9,800 – ₹13,000/sq.ft.",
+    "areaRange": "1,154 – 2,263+ sq.ft.",
+    "carpetAreaRange": "~22,000 sq.ft. Floor Plate",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "isDetailed": true,
+    "isFeatured": false,
+    "image": "/projects/fairmount-platinum/1.jpg",
+    "gallery": [
+      "/projects/fairmount-platinum/1.jpg"
+    ],
+    "description": "Fairmount Platinum — \"Excellence at every level\" — is a premium commercial office building set on 2 acres in Kompally, directly adjacent to NH 44.\n\nOffering 1.4 lakh sq.ft. across 2 basements + ground + 7 floors with ~22,000 sq.ft. floor plates, the building is equipped with 3 high-speed lifts, 2 staircases, and 100% power backup, with office units starting from 1,154 to 2,263 sq.ft. and more.",
+    "reraNumber": "",
+    "projectHighlights": [
+      "Total area: 1.4 lakh sq.ft. on 2 acres next to NH 44",
+      "2 Basements + Ground + 7 Floors",
+      "Floor plate of about 22,000 sq.ft.",
+      "3 high-speed lifts and 2 staircases",
+      "100% power backup",
+      "Unit sizes: 1,154 / 1,640 / 1,926 / 2,263 sq.ft. and more"
+    ],
+    "locationHighlights": [
+      "Next to NH 44",
+      "3 km from Suchitra Cross Roads",
+      "6 km from Kandlakoya Gateway IT Park (TSIIC)",
+      "8 km from Genome Valley",
+      "10 km from Jeedimetla Industrial Zone",
+      "Near the proposed Metro Phase 3 station"
+    ],
+    "nearbyLocations": [
+      "Nearby landmarks not specified in the official brochure"
+    ],
+    "locationFeatures": [
+      "Next to NH 44",
+      "Proposed Metro Phase 3 station nearby"
+    ],
+    "amenities": [
+      "3 High-Speed Lifts",
+      "100% Power Backup"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "2nd Floor (Commercial Offices)",
+        "size": "1,154 / 1,640 / 1,926 / 2,263+ sq.ft.",
+        "carpetArea": "~22,000 sq.ft. Floor Plate",
+        "price": "₹13,000/sq.ft. + Common Charges"
+      },
+      {
+        "configuration": "3rd to 7th Floor (Commercial Offices)",
+        "size": "1,154 / 1,640 / 1,926 / 2,263+ sq.ft.",
+        "carpetArea": "~22,000 sq.ft. Floor Plate",
+        "price": "₹9,800/sq.ft. + Common Charges"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Floor-Wise Pricing",
+        "value": "2nd floor: ₹13,000/sft | 3rd to 7th floor: ₹9,800/sft"
+      },
+      {
+        "label": "Additional Charges",
+        "value": "Common charges applicable above base rate"
+      },
+      {
+        "label": "Unit Sizes",
+        "value": "1,154 / 1,640 / 1,926 / 2,263 sq.ft. and more"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
   }
 ];
