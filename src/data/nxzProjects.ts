@@ -2613,5 +2613,1456 @@ export const NXZ_PROJECTS: NXZProject[] = [
     ],
     "planDiagrams": [],
     "driveDocuments": []
+  },
+  {
+    "id": "rajadhani-by-neemsboro",
+    "slug": "rajadhani-by-neemsboro",
+    "name": "Rajadhani by Neemsboro",
+    "tagline": "A New Capital for the Next Generation",
+    "developerName": "Neemsboro",
+    "location": "Zaheerabad & NH-65 (Kohir X Roads)",
+    "specificAddress": "Kohir X Roads, Facing Hyderabad–Mumbai Highway (NH-65), Near NIMZ Zaheerabad, Telangana",
+    "propertyType": "Plots",
+    "configurations": [
+      "Open Plots",
+      "165 sq.yd. onwards"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 22,
+    "avgPricePerSqFt": "₹12,999 – ₹14,999/sq.yd.",
+    "areaRange": "165 sq.yd. onwards (Other sizes: Not available)",
+    "carpetAreaRange": "DTCP & RERA Open Plots",
+    "statusBadge": "Ready to Move",
+    "statusType": "ready",
+    "possessionYear": "DTCP & RERA Approved · Ready for Registration",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/rajadhani/1.jpg",
+    "gallery": [
+      "/projects/rajadhani/1.jpg"
+    ],
+    "description": "Rajadhani by Neemsboro is a DTCP and TG RERA-approved open-plot layout at Kohir X Roads, directly facing the Hyderabad–Mumbai Highway (NH-65) towards Zaheerabad. Together with Manavooru and Neemsboro Imperia, these three Neemsboro plotting projects are located on the Mumbai Highway corridor towards Zaheerabad. Developed by Neemsboro (in business since 2017), the project is suited for investment, a weekend home, or long-term land ownership.\n\nPositioned near the 15,000-acre NIMZ (National Investment & Manufacturing Zone) near Zaheerabad—which the developer's brochure notes is projected to attract ₹20,000+ crore in industrial investment and create around 1 lakh jobs—Rajadhani offers plots starting from 165 sq.yd. The secured gated layout includes a compound wall, modern entrance arch, clubhouse, 33 ft / 40 ft / 60 ft BT roads, tap water connection for every plot, 24/7 security, CCTV surveillance, and 5 years of maintenance covered by the company. (Total land area, total plot count, and layout map are marked Not available in the brochure summary; layout availability is accessed via the brochure QR code.)",
+    "reraNumber": "P01100005878 | P01100007103 | P01100010285",
+    "projectHighlights": [
+      "On the Mumbai Highway corridor towards Zaheerabad (alongside Manavooru & Neemsboro Imperia)",
+      "DTCP TLP Nos.: 364/2022/H | 58/2023/HRO/H1 | 175/2024/H",
+      "TG RERA Nos.: P01100005878 | P01100007103 | P01100010285",
+      "Directly faces the Hyderabad–Mumbai Highway (NH-65) at Kohir X Roads",
+      "Open plots starting from 165 sq.yd. (other sizes, total land area & plot count: Not available)",
+      "33 ft, 40 ft and 60 ft BT roads with compound wall, modern entrance arch & clubhouse",
+      "24/7 security, CCTV surveillance, tap water connection & customer name plate for every plot",
+      "5 years of maintenance by Neemsboro (in business since 2017) · NIMZ Zaheerabad (15,000 acres) growth zone"
+    ],
+    "locationHighlights": [
+      "Faces the Hyderabad–Mumbai Highway (NH-65) at Kohir X Roads",
+      "Close to NIMZ, the 15,000-acre National Investment & Manufacturing Zone",
+      "Close to fast-growing Zaheerabad town with smooth access to Sangareddy & ORR at Isnapur",
+      "Rapidly developing highway infrastructure surrounded by RRR, ORR, IIT Kandi, JNTU, airports & major employment corridors"
+    ],
+    "nearbyLocations": [
+      "Kohir X Roads: 5 min",
+      "Zaheerabad Town: 10 min",
+      "NIMZ (National Investment & Manufacturing Zone): 15 min",
+      "Proposed Regional Ring Road (RRR): 15 min",
+      "Sangareddy Town: 25 min",
+      "Outer Ring Road (Isnapur): 35 min",
+      "Proposed Hyderabad–Mumbai Bullet Train: First stop planned at Zaheerabad",
+      "IIT Kandi, JNTU & Airports: Travel time Not available"
+    ],
+    "locationFeatures": [
+      "Highway frontage: Faces NH-65, described in the developer's brochure as Telangana's fast-growing investment corridor",
+      "Industrial growth zone: Near 15,000-acre NIMZ Zaheerabad (developer brochure cites ₹20,000+ Cr investment & ~1 lakh expected jobs as projections)",
+      "Future connectivity: Proposed RRR 15 mins away; planned bullet train first stop at Zaheerabad",
+      "Ring road access: Outer Ring Road (ORR) at Isnapur 35 mins away",
+      "Planned & secured: DTCP and TG RERA approved gated layout with compound wall & BT roads"
+    ],
+    "amenities": [
+      "Clubhouse (Detailed facilities: Not available)",
+      "Compound Wall & Modern Entrance Arch",
+      "33 ft, 40 ft & 60 ft BT Roads",
+      "24/7 Security & CCTV Surveillance",
+      "Underground Drainage & Overhead Water Tank",
+      "Borewells & Tap Water Connection for Every Plot",
+      "Street Lights, Footpaths & Avenue Plantation",
+      "Children's Play Area & Landscaped Park",
+      "Name Plate for Every Customer & 5 Years Company Maintenance"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "Open Plot (15-Day Full Payment Plan)",
+        "size": "165 sq.yd. onwards",
+        "carpetArea": "Other sizes: Not available",
+        "price": "₹12,999/sq.yd. (165 sq.yd. ~₹21.45 L*)"
+      },
+      {
+        "configuration": "Open Plot (90-Day Full Payment Plan)",
+        "size": "165 sq.yd. onwards",
+        "carpetArea": "Other sizes: Not available",
+        "price": "₹14,999/sq.yd. (165 sq.yd. ~₹24.75 L*)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Effective Date & Base Calculation",
+        "value": "Applicable from 01-09-2026 · Approx. cost = plot size × rate only, excluding extra charges"
+      },
+      {
+        "label": "Payment Slab Policy",
+        "value": "If payment is not completed within the selected 15-day or 90-day window, the rate shifts to the next price slab without notice"
+      },
+      {
+        "label": "Extra Charges (Per Sq.Yd.)",
+        "value": "Registration: ₹250 | 5 Yrs Maintenance: ₹250 | East Facing: ₹250 | 40 ft Road Facing: ₹250 | Corner Plot: ₹500 | North-East Facing: ₹1,000"
+      },
+      {
+        "label": "DTCP & TG RERA Approvals",
+        "value": "DTCP TLP: 364/2022/H, 58/2023/HRO/H1, 175/2024/H | TG RERA: P01100005878, P01100007103, P01100010285"
+      },
+      {
+        "label": "Layout Plan & Inventory",
+        "value": "Layout map & total land/plot counts: Not available on sheet (check availability via official brochure QR code or WhatsApp desk)"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "manavooru-by-neemsboro",
+    "slug": "manavooru-by-neemsboro",
+    "name": "Manavooru by Neemsboro",
+    "tagline": "Telangana's Largest DTCP & RERA Approved Open Plot Project at Narayankhed (Developer Claim)",
+    "developerName": "Neemsboro Group",
+    "location": "Narayankhed & NH-161B",
+    "specificAddress": "Narayankhed, 5 mins from Nizampet–Bidar Highway (NH-161B), Telangana",
+    "propertyType": "Plots",
+    "configurations": [
+      "Open Plots",
+      "150 sq.yd. onwards"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 7,
+    "avgPricePerSqFt": "₹4,500 – ₹4,750/sq.yd.",
+    "areaRange": "150 sq.yd. onwards (Other sizes: Not available)",
+    "carpetAreaRange": "DTCP & RERA Open Plots",
+    "statusBadge": "Ready to Move",
+    "statusType": "ready",
+    "possessionYear": "DTCP & RERA Approved · Ready for Registration",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/manavooru/1.jpg",
+    "gallery": [
+      "/projects/manavooru/1.jpg"
+    ],
+    "description": "Manavooru by Neemsboro Group (in business since 2017) is a DTCP and TG RERA-approved open-plot layout located at Narayankhed in Telangana—described in the developer's brochure as Telangana's largest as well as its most affordable DTCP and RERA-approved open-plot project. Together with Rajadhani and Neemsboro Imperia, these three Neemsboro plotting projects are positioned along the Mumbai Highway growth corridor towards Zaheerabad.\n\nPositioned 5 minutes from the Nizampet–Bidar Highway (NH-161B) and about 15 minutes from NIMZ (the 15,000-acre National Investment & Manufacturing Zone near Zaheerabad), the Narayankhed region's water and irrigation infrastructure is supported by the Basaveshwara Lift Irrigation Project (BLIP). Plots start from 150 sq.yd., inside a compound-walled layout with 33 ft / 40 ft / 60 ft BT roads, tap water connection for every plot, 24/7 security, CCTV surveillance, and 5 years of company-covered maintenance. (Total land area, total plot count, clubhouse details, and layout map are marked Not available in the brochure summary; layout availability is accessed via the brochure QR code.)",
+    "reraNumber": "P01100007039 | P01100008091 | P01100010186",
+    "projectHighlights": [
+      "On the Mumbai Highway belt towards Zaheerabad (alongside Rajadhani & Neemsboro Imperia)",
+      "DTCP TLP Nos.: 174/2023/H | 25/2024/H | 79/2025/H | 10/2026/H",
+      "TG RERA Nos.: P01100007039 | P01100008091 | P01100010186",
+      "Developer claims: Telangana's largest and most affordable DTCP & RERA-approved open-plot project",
+      "Open plots starting from 150 sq.yd. (other plot sizes, total land area & plot count: Not available)",
+      "33 ft, 40 ft and 60 ft BT roads with full perimeter compound wall",
+      "24/7 security, CCTV surveillance, tap water connection & customer name plate for every plot",
+      "5 years of maintenance by Neemsboro Group (since 2017) · ~15 mins from NIMZ"
+    ],
+    "locationHighlights": [
+      "5 minutes from the Nizampet–Bidar Highway (NH-161B), close to fast-growing Narayankhed town",
+      "About 15 mins from 15,000-acre central government NIMZ (brochure cites 150 participating companies, 10 approved at ~130 acres each, and ₹13,000+ Cr investments by Hyundai & VEM)",
+      "Supported by the Basaveshwara Lift Irrigation Project (BLIP) for regional water security",
+      "Rapidly developing highway links surrounded by RRR, ORR, IIT Kandi, JNTU, Bidar Airport & major employment corridors"
+    ],
+    "nearbyLocations": [
+      "Narayankhed Town: 5 min",
+      "Nizampet–Bidar Highway (NH-161B): 5 min",
+      "Nanded Highway (NH-161): 15 min",
+      "NIMZ (National Investment & Manufacturing Zone): 15 min",
+      "Bidar Airport: 35 min",
+      "Zaheerabad Town: 40 min",
+      "Proposed Regional Ring Road (RRR): 45 min",
+      "Sangareddy Town: 45 min",
+      "Outer Ring Road (Isnapur): 60 min",
+      "Proposed Hyderabad–Mumbai Bullet Train: First stop planned at Zaheerabad",
+      "IIT Kandi & JNTU: Travel time Not available"
+    ],
+    "locationFeatures": [
+      "Highway access: 5 mins from NH-161B (called Telangana's fastest-growing investment corridor in brochure); 15 mins from Nanded Highway (NH-161)",
+      "Industrial growth zone: ~15 mins from NIMZ boundary (brochure notes Hyundai & VEM investing ₹13,000+ Cr as developer-cited projections)",
+      "Water & airport links: Basaveshwara Lift Irrigation Project (BLIP) support · Bidar Airport 35 mins away",
+      "Future connectivity: Proposed RRR 45 mins away; planned Hyderabad–Mumbai bullet train first stop at Zaheerabad",
+      "Affordable & approved: DTCP and TG RERA approved gated layout (~₹6.75 L – ₹7.13 L* base cost for 150 sq.yd. before extra charges)"
+    ],
+    "amenities": [
+      "Compound Wall",
+      "33 ft, 40 ft & 60 ft BT Roads",
+      "24/7 Security & CCTV Surveillance",
+      "Underground Drainage & Overhead Water Tank",
+      "Borewells & Tap Water Connection for Every Plot",
+      "Street Lights, Footpaths & Avenue Plantation",
+      "Children's Play Area & Landscaped Parks",
+      "Name Plate for Every Customer & 5 Years Company Maintenance",
+      "Clubhouse: Not available (Not mentioned in brochure)"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "Open Plot — Current Phase (Within 90 Days)",
+        "size": "150 sq.yd. onwards",
+        "carpetArea": "Other sizes: Not available",
+        "price": "₹4,750/sq.yd. (150 sq.yd. ~₹7.13 L*)"
+      },
+      {
+        "configuration": "Open Plot — Phase 4 (Within 90 Days)",
+        "size": "150 sq.yd. onwards",
+        "carpetArea": "Other sizes: Not available",
+        "price": "₹4,500/sq.yd. (150 sq.yd. ~₹6.75 L*)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Phase Rate Confirmation & Base Calculation",
+        "value": "Approx. cost = plot size × rate only (excl. extra charges). Confirm applicable Phase 4 (₹4,500/sq.yd.) vs Current Phase (₹4,750/sq.yd.) rate with our agent"
+      },
+      {
+        "label": "Payment Slab Policy",
+        "value": "If payment is not completed within the 90-day window, the rate moves to the next price slab without notice"
+      },
+      {
+        "label": "Extra Charges (Per Sq.Yd.)",
+        "value": "Registration: ₹150 | 5 Yrs Maintenance: ₹100 | East Facing: ₹200 | 40 ft Road Facing: ₹200 | Corner Plot: ₹250 | North-East Facing: ₹500"
+      },
+      {
+        "label": "DTCP & TG RERA Approvals",
+        "value": "DTCP TLP: 174/2023/H, 25/2024/H, 79/2025/H, 10/2026/H | TG RERA: P01100007039, P01100008091, P01100010186"
+      },
+      {
+        "label": "Layout Plan & Inventory",
+        "value": "Layout map & total land/plot counts: Not available on sheet (check availability via official brochure QR code or WhatsApp desk)"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "neemsboro-imperia",
+    "slug": "neemsboro-imperia",
+    "name": "Neemsboro Imperia",
+    "tagline": "Build Your Dream Castle",
+    "developerName": "Neemsboro Group",
+    "location": "Shankarampet & NH-161 (Nanded Highway)",
+    "specificAddress": "Shankarampet, Facing 6-Lane Greenfield Hyderabad–Nanded Highway (NH-161), Beside TG Model School, Telangana",
+    "propertyType": "Plots",
+    "configurations": [
+      "Open Plots",
+      "165 sq.yd. onwards"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 18,
+    "avgPricePerSqFt": "₹11,111 – ₹12,111/sq.yd.",
+    "areaRange": "165 sq.yd. onwards (Other sizes: Not available)",
+    "carpetAreaRange": "DTCP & RERA Open Plots",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "DTCP & RERA Approved · Development Underway",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/neemsboro-imperia/1.jpg",
+    "gallery": [
+      "/projects/neemsboro-imperia/1.jpg"
+    ],
+    "description": "Neemsboro Imperia is a DTCP and TG RERA-approved open-plot layout at Shankarampet, directly facing the 6-lane greenfield Hyderabad–Nanded Highway (NH-161) right beside the TG Model School. Together with Rajadhani and Manavooru, these three Neemsboro plotting projects sit along the Mumbai Highway corridor towards Zaheerabad. Developed by Neemsboro Group (in business since 2017), the project offers road links toward Sangareddy and Medak and sits within the wider growth zone of the 15,000-acre NIMZ Zaheerabad industrial hub.\n\nPlots start from 165 sq.yd. inside a fully secured, compound-walled layout with 33 ft and 40 ft BT roads, tap water connection for every plot, 24/7 security, CCTV surveillance, and 5 years of company-covered maintenance. On-site development work is actively underway, and home loans are available from all major banks. (Total land area, total plot count, clubhouse details, and layout map are marked Not available in the brochure summary; layout availability is accessed via the brochure QR code.)",
+    "reraNumber": "P01000008389",
+    "projectHighlights": [
+      "On the Mumbai Highway belt towards Zaheerabad (alongside Rajadhani & Manavooru)",
+      "DTCP TLP No.: 54/2024/H · TG RERA No.: P01000008389 (verify directly on TG RERA portal)",
+      "Directly faces the 6-lane greenfield Hyderabad–Nanded Highway (NH-161)",
+      "Situated right beside the TG Model School near Shankarampet town",
+      "Open plots starting from 165 sq.yd. (other sizes, total land area & plot count: Not available)",
+      "33 ft and 40 ft BT roads inside a full perimeter compound wall",
+      "24/7 security, CCTV surveillance, tap water connection & customer name plate for every plot",
+      "5 years of maintenance by Neemsboro Group (since 2017) · On-site development underway · Loans from all major banks"
+    ],
+    "locationHighlights": [
+      "Faces the 6-lane greenfield NH-161 (Hyderabad–Nanded Highway) right beside TG Model School",
+      "Close to fast-growing Shankarampet town with road connectivity to Sangareddy and Medak",
+      "30 mins to Sangareddy Town & Proposed Regional Ring Road (RRR); 45 mins to ORR Isnapur & NIMZ (15,000 acres)",
+      "Developing highway corridor surrounded by RRR, ORR, IIT Kandi, JNTU, airports & major employment hubs"
+    ],
+    "nearbyLocations": [
+      "TG Model School: Right beside the project",
+      "Shankarampet Town: Close by (Travel time Not available)",
+      "Sangareddy Town: 30 min",
+      "Proposed Regional Ring Road (RRR): 30 min",
+      "NIMZ (National Investment & Manufacturing Zone): 45 min",
+      "Outer Ring Road (Isnapur): 45 min",
+      "Medak: Travel time Not available",
+      "IIT Kandi, JNTU & Airports: Travel time Not available"
+    ],
+    "locationFeatures": [
+      "Highway frontage: Faces the new 6-lane NH-161, described in the developer's brochure as Telangana's fastest-growing investment corridor",
+      "School next door: TG Model School sits right beside the layout for everyday family convenience",
+      "Industrial growth zone: Within the NIMZ Zaheerabad belt (brochure cites ₹20,000+ Cr investment & ~1 lakh expected jobs as developer projections)",
+      "Future connectivity: Proposed RRR 30 mins away · Outer Ring Road (ORR) at Isnapur 45 mins away",
+      "Work in progress & financed: On-site layout development underway; DTCP & RERA approved with loans from all major banks"
+    ],
+    "amenities": [
+      "Compound Wall",
+      "33 ft & 40 ft BT Roads",
+      "24/7 Security & CCTV Surveillance",
+      "Underground Drainage & Overhead Water Tank",
+      "Borewells & Tap Water Connection for Every Plot",
+      "Street Lights, Footpaths & Avenue Plantation",
+      "Children's Play Area & Landscaped Parks",
+      "Name Plate for Every Customer & 5 Years Company Maintenance",
+      "Clubhouse: Not available (Not mentioned in brochure)"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "Open Plot (Full Payment Within 45 Days — Brochure)",
+        "size": "165 sq.yd. onwards",
+        "carpetArea": "Other sizes: Not available",
+        "price": "₹11,111/sq.yd. (165 sq.yd. ~₹18.33 L*)"
+      },
+      {
+        "configuration": "Open Plot (Full Payment Within 90 Days — Brochure)",
+        "size": "165 sq.yd. onwards",
+        "carpetArea": "Other sizes: Not available",
+        "price": "₹12,111/sq.yd. (165 sq.yd. ~₹19.98 L*)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Payment Slab Confirmation Required",
+        "value": "Approx. cost = plot size × rate only (excl. extra charges). Brochure lists ₹11,111/sq.yd. (45 days) & ₹12,111/sq.yd. (90 days), while the reference price sheet shows ₹11,111/sq.yd. for 90 days — confirm current active rate with our agent"
+      },
+      {
+        "label": "Extra Charges (Per Sq.Yd.)",
+        "value": "Registration: ₹250 | 5 Yrs Maintenance: ₹100 | East Facing: ₹250 | 40 ft Road Facing: ₹250 | Corner Plot: ₹500 | North-East Facing: ₹1,000"
+      },
+      {
+        "label": "Home Loans & Approvals",
+        "value": "Bank loans available from all major banks · DTCP TLP: 54/2024/H · TG RERA (brochure): P01000008389 (verify directly on TG RERA portal)"
+      },
+      {
+        "label": "Layout Plan & Inventory",
+        "value": "Layout map & total land/plot counts: Not available on sheet (check availability via official brochure QR code or WhatsApp desk)"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "urbanrise-galleria-gardens",
+    "slug": "urbanrise-galleria-gardens",
+    "name": "Urbanrise Galleria Gardens",
+    "tagline": "Premium Villa Plots at Balanagar, Shadnagar on Hyderabad–Bangalore Highway (NH-44)",
+    "developerName": "Urbanrise Lifestyle Pvt. Ltd.",
+    "location": "Shadnagar & NH-44 (Balanagar)",
+    "specificAddress": "Balanagar, Shadnagar, 1 Min from Hyderabad–Bangalore National Highway (NH-44), Telangana",
+    "propertyType": "Plots",
+    "configurations": [
+      "Villa Plots",
+      "165 – 400 sq.yd."
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 40,
+    "avgPricePerSqFt": "₹23,999/sq.yd. (₹22,999 Plot + ₹1,000 Infra & Amenities)",
+    "areaRange": "165 – 400 sq.yd. (Odd & corner plots 212–439+ sq.yd.)",
+    "carpetAreaRange": "Phase 2 Lifestyle Villa Plots",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "Phase 1 Sold Out · Phase 2 Now Open",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/urbanrise-galleria-gardens/1.jpg",
+    "gallery": [
+      "/projects/urbanrise-galleria-gardens/1.jpg"
+    ],
+    "description": "Urbanrise Galleria Gardens is an 88-acre premium gated villa-plot community by Urbanrise Lifestyle Pvt. Ltd., located at Balanagar just past Shadnagar on the Hyderabad–Bangalore National Highway (NH-44). Positioned 1 minute from NH-44 and roughly 30 minutes from Rajiv Gandhi International Airport, the project offers resort-style infrastructure with white-topped (cement) roads, full gated security, a clubhouse, and 3.5 acres dedicated to 30+ lifestyle amenities.\n\nPhase 1 spanned 33.9 acres with 322 plots and is marked sold out on the masterplan. Phase 2 — Lifestyle Villa Plots — is now open with plots from 165 to 400 sq.yd. (alongside select odd-sized and 439+ sq.yd. corner plots), surrounded by a Miyawaki forest, mango orchard, coconut grove, infinity walk, zen yoga lawn, amphitheatre, and multi-sport courts. Positioned close to the proposed 100 ft RRR road running alongside Phase 2, the 1,000-acre Rajapur/Polepally Green Industrial Park SEZ, NMIMS University, and planned industrial/data-centre investments, it suits both custom villa construction and long-term land ownership. (RERA and DTCP approval numbers are currently Not available in the shared project files.)",
+    "reraNumber": "",
+    "projectHighlights": [
+      "88-acre gated villa-plot community by Urbanrise Lifestyle Pvt. Ltd. (1 min from NH-44)",
+      "Phase 1 (33.9 acres, 322 plots): Sold Out | Phase 2 (Lifestyle Villa Plots): Now Open",
+      "Villa plot sizes from 165 to 400 sq.yd. (+ select 212, 233, 305 & 439+ sq.yd. corner plots)",
+      "Clubhouse + 3.5 acres of dedicated amenities with 30+ lifestyle features",
+      "White-topped (cement) internal roads within a fully secured gated community",
+      "Proposed 100 ft RRR road runs alongside Phase 2 as marked on the masterplan",
+      "RERA / DTCP approval numbers: Not available (confirm directly with Urbanrise prior to booking)"
+    ],
+    "locationHighlights": [
+      "1 minute from Hyderabad–Bangalore National Highway (NH-44)",
+      "3 minutes from Balanagar Town · 10 minutes from Shadnagar City",
+      "5 minutes from 1,000-acre Rajapur/Polepally SEZ Green Industrial Park (~30,000 workforce)",
+      "Near proposed Regional Ring Road (RRR) linking districts around Hyderabad",
+      "25 minutes from Outer Ring Road (ORR) · 30 minutes from RGIA Airport · 45–50 minutes from Financial District",
+      "Proposed Metro corridor planned from Shamshabad to Kothur and Shadnagar"
+    ],
+    "nearbyLocations": [
+      "Hyderabad–Bangalore Highway (NH-44): 1 min",
+      "Balanagar Town: 3 min",
+      "Rajapur / Polepally SEZ (Green Industrial Park): 5 min",
+      "Regional Ring Road (RRR): 5–10 min (Masterplan shows 100 ft RRR alongside Phase 2)",
+      "NMIMS University (90-acre campus): 6 min",
+      "Shadnagar City: 10 min",
+      "Premium Midland International School: 15 min",
+      "Microsoft Data Centre (planned ₹16,000 Cr investment per developer): 15 min",
+      "Amara Raja Lithium Battery Plant (₹9,500 Cr investment per developer): 20 min",
+      "Heritage Valley International School: 20 min",
+      "Outer Ring Road (ORR): 25 min",
+      "Rajiv Gandhi International Airport (RGIA): 30 min",
+      "Financial District: 45–50 min"
+    ],
+    "locationFeatures": [
+      "Highway frontage: 1 minute from NH-44 with direct airport (30 mins) and ORR (25 mins) access",
+      "RRR corridor: Proposed 100 ft Regional Ring Road passes right alongside Phase 2 on masterplan",
+      "Employment corridor (developer claims): Near Polepally SEZ, Amara Raja plant (₹9,500 Cr) & planned Microsoft data centre (₹16,000 Cr), with developer materials projecting 10+ lakh regional jobs by 2030",
+      "Education & transit: NMIMS University (6 mins), international schools (15–20 mins) & proposed Shamshabad–Kothur–Shadnagar metro",
+      "Resort-style open living: Miyawaki forest, mango orchard, coconut grove & 3.5 acres of lifestyle amenities"
+    ],
+    "amenities": [
+      "Clubhouse (Detailed indoor specs: Not available) + 3.5 Acres of Amenities",
+      "Grand Entrance, Signage Pylon, People's Plaza & Senior Citizens' Plaza",
+      "Miyawaki Forest, Mango Orchard with Sunken Seating & Coconut Grove with Machan",
+      "Zen Garden, Yoga Lawn, Aroma Garden, Ripples Garden, Sensory Maze & Infinity Walk",
+      "Outdoor Sports Zone: Half Basketball, Hoops, Pickleball, Sand Volleyball, Cricket Net & Skating Rink",
+      "Goal Kicker, Multi-Purpose Field, Outdoor Gym, Gazebo, Rain/Open & Picnic Decks",
+      "Kids Adventure Play Area, Toddler Zone, Sand Pit & Play-with-Nature Lawns",
+      "Open-Air Amphitheatre & Landscaped Event Lawn",
+      "White-Topped (Cement) Roads & 24/7 Gated Security"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "165 sq.yd. (46'5\" × 32')",
+        "size": "165 sq.yd.",
+        "carpetArea": "Phase 2 Villa Plot",
+        "price": "₹39.60 L* (at ₹23,999/sq.yd.)"
+      },
+      {
+        "configuration": "200 sq.yd. (54'4\" × 33'2\")",
+        "size": "200 sq.yd.",
+        "carpetArea": "Phase 2 Villa Plot",
+        "price": "₹48.00 L* (at ₹23,999/sq.yd.)"
+      },
+      {
+        "configuration": "267 sq.yd. (56'3\" × 42'9\")",
+        "size": "267 sq.yd.",
+        "carpetArea": "Phase 2 Villa Plot",
+        "price": "₹64.08 L* (at ₹23,999/sq.yd.)"
+      },
+      {
+        "configuration": "300 sq.yd. (63' × 43')",
+        "size": "300 sq.yd.",
+        "carpetArea": "Phase 2 Villa Plot",
+        "price": "₹72.00 L* (at ₹23,999/sq.yd.)"
+      },
+      {
+        "configuration": "350 sq.yd. (74'2\" × 42'8\")",
+        "size": "350 sq.yd.",
+        "carpetArea": "Phase 2 Villa Plot",
+        "price": "₹84.00 L* (at ₹23,999/sq.yd.)"
+      },
+      {
+        "configuration": "400 sq.yd. (71'10\" × 50'2\")",
+        "size": "400 sq.yd.",
+        "carpetArea": "Phase 2 Villa Plot (+ 212/233/305/439+ sq.yd. odd/corner plots)",
+        "price": "₹96.00 L* (at ₹23,999/sq.yd.)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Base Rate Breakdown",
+        "value": "Plot rate: ₹22,999/sq.yd. + Infra & Amenities: ₹1,000/sq.yd. = ₹23,999/sq.yd. total base rate (excl. premiums, taxes & charges)"
+      },
+      {
+        "label": "Location & Facing Premiums",
+        "value": "Park View: ₹500/sq.yd. | East Facing: ₹500/sq.yd. | Corner: ₹500/sq.yd. | North-East Corner: ₹1,000/sq.yd."
+      },
+      {
+        "label": "Maintenance, Legal & Taxes",
+        "value": "First-year maintenance: ₹200/sq.yd. | Legal & documentation: ₹20,000 + GST | GST, stamp duty & registration extra per govt. norms"
+      },
+      {
+        "label": "6-Stage Payment Schedule",
+        "value": "Booking: ₹3,00,000 | Agreement (15 days): 25% less booking | Inst 1 (30 days): 25% | Inst 2 (drains & roads): 20% | Inst 3 (landscaping, lights & tank): 20% | Registration (15 days of notice): 10% + 12-mo maint. + GST"
+      },
+      {
+        "label": "Terms, Phase 2 Count & Approvals",
+        "value": "Late payment >15 days: 1%/mo interest; Cancellation: 10% deduction. Verify Phase 2 count (321 vs masterplan 391 plots) and RERA/DTCP numbers (Not available in sheet) with Urbanrise before booking"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "candeur-lakescape",
+    "slug": "candeur-lakescape",
+    "name": "Candeur Lakescape",
+    "tagline": "Minutes of Travel Time, Hours for Family Time",
+    "developerName": "Candeur Constructions",
+    "location": "Kondapur & Manikonda",
+    "specificAddress": "Kondapur (Lakefront Enclave, ~1 km from Old Mumbai Highway), West Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "2 BHK",
+      "2.5 BHK",
+      "3 BHK",
+      "3.5 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 117,
+    "avgPricePerSqFt": "₹9,000/sq.ft. (Basic Price)",
+    "areaRange": "1,296 – 2,416 sq.ft.",
+    "carpetAreaRange": "Select offer range: 1,922–2,406 sft (confirm unit availability)",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "December 2028 (per listing sites)",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/candeur-lakescape/1.jpg",
+    "gallery": [
+      "/projects/candeur-lakescape/1.jpg"
+    ],
+    "description": "Candeur Lakescape is a signature lakefront residential community by Candeur Constructions (\"Built with Honesty\") in Kondapur, one of West Hyderabad's prime residential neighbourhoods. Spread across 9.11 acres, the development features 7 soaring 4B + G + 47 floor towers—the tallest in the surrounding area—housing approximately 1,991 homes (per the brochure key-figures page) across 2, 2.5, 3, and 3.5 BHK layouts from 1,296 to 2,416 sq.ft.\n\nPositioned in a rare lakefront enclave overlooking the water and open greenery, the community is anchored by a 1 lakh sq.ft. clubhouse—one of Hyderabad's largest—supporting more than 50 indoor and outdoor amenities for all age groups, plus a temple inside the community. With Gachibowli and the Financial District roughly 15 minutes away, TS RERA registration P02400005724, and GHMC Building Permission 4802/GHMC/SPL/2022-BP, it combines lakefront serenity with swift IT-corridor connectivity.",
+    "reraNumber": "P02400005724",
+    "projectHighlights": [
+      "9.11 acres | 7 towers | 4B + G + 47 floors (tallest residential towers in the area)",
+      "~1,991 homes (per brochure key figures) across 2, 2.5, 3 & 3.5 BHK (1,296 – 2,416 sq.ft.)",
+      "1 lakh sq.ft. grand clubhouse + 50+ indoor & outdoor lifestyle amenities & in-community temple",
+      "Lakefront setting with panoramic lake & green views",
+      "Earthquake-resistant shear-wall structure, 100% DG backup, piped gas (LPG/PNG) & high-speed lifts",
+      "24/7 CCTV security, WTP, STP & garbage chute infrastructure",
+      "TS RERA: P02400005724 | GHMC Permit: 4802/GHMC/SPL/2022-BP | Target Possession: Dec 2028 (per listing sites)"
+    ],
+    "locationHighlights": [
+      "Prime lakefront residential address in Kondapur, West Hyderabad",
+      "About 15 minutes' drive to Gachibowli & Financial District (per Candeur brochure)",
+      "About 1 km from Old Mumbai Highway & 3 km from Lingampally Railway Station (listing sites)",
+      "0.7 km from Sanskriti School, ~0.1 km from KIMS Hospitals Kondapur & 7.7 km from Miyapur Metro Station (listing sites)"
+    ],
+    "nearbyLocations": [
+      "KIMS Hospitals Kondapur: 0.1 km (listing sites)",
+      "Sanskriti School: 0.7 km (listing sites)",
+      "Old Mumbai Highway: 1 km (listing sites)",
+      "Lingampally Railway Station: 3 km (listing sites)",
+      "Miyapur Metro Station: 7.7 km / ~11 min (listing sites)",
+      "Gachibowli: ~15 min (Candeur brochure)",
+      "Financial District: ~15 min (Candeur brochure)",
+      "HITEC City, Airport & Malls: Travel time Not available"
+    ],
+    "locationFeatures": [
+      "Prime West Hyderabad address in Kondapur close to IT & corporate hubs",
+      "Rare lakefront living so close to the Financial District & Gachibowli (~15 mins)",
+      "Immediate road, rail & metro access (1 km Old Mumbai Hwy, 3 km Lingampally Rly Stn, 7.7 km Miyapur Metro)",
+      "Everyday schools & multi-specialty hospitals (Sanskriti School, KIMS Hospitals) within ~1 km",
+      "Landmark 47-storey towers delivering open lake & skyline vistas"
+    ],
+    "amenities": [
+      "1 Lakh Sq.Ft. Clubhouse (Gym, Sauna, Spa, Salon, Yoga/Aerobics, Mini Theatre & Banquet Halls)",
+      "Swimming Pool, Kids' Pool, Suites & Clubhouse Terrace Garden",
+      "Indoor Courts (Badminton, Squash, Futsal), Indoor Games & Creche",
+      "Clubhouse Restaurant, Grocery Store, Pharmacy/Clinic & ATM",
+      "Grand Entrance Arch, Temple Inside Community & Amphitheatre",
+      "Tennis Court, Cricket Box, Half Basketball Court, Mini Soccer Field & Boxing Den",
+      "Outdoor Table Tennis, Outdoor Gym, Skating Rink & Cycling Track",
+      "Children's Play Area, Sand Bed, Sensory Park, Rain Garden, Hammock Park, Respite Area & Pet Park"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "2 BHK (East / West Facing)",
+        "size": "1,296 – 1,340 sq.ft.",
+        "carpetArea": "Varies by layout",
+        "price": "₹1.17 Cr – ₹1.21 Cr* (Basic @ ₹9,000/sft)"
+      },
+      {
+        "configuration": "2.5 BHK (East / West Facing)",
+        "size": "1,572 – 1,644 sq.ft.",
+        "carpetArea": "Varies by layout",
+        "price": "₹1.41 Cr – ₹1.48 Cr* (Basic @ ₹9,000/sft)"
+      },
+      {
+        "configuration": "3 BHK (East / West / North Facing)",
+        "size": "1,909 – 2,044 sq.ft.",
+        "carpetArea": "Varies by layout",
+        "price": "₹1.72 Cr – ₹1.84 Cr* (Basic @ ₹9,000/sft)"
+      },
+      {
+        "configuration": "3 BHK Large (West / North-West Facing)",
+        "size": "2,299 sq.ft.",
+        "carpetArea": "Varies by layout",
+        "price": "₹2.07 Cr* (Basic @ ₹9,000/sft)"
+      },
+      {
+        "configuration": "3.5 BHK (North / East / North-East Facing)",
+        "size": "2,306 – 2,416 sq.ft.",
+        "carpetArea": "Varies by layout",
+        "price": "₹2.08 Cr – ₹2.17 Cr* (Basic @ ₹9,000/sft)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Basic Rate & Inventory Note",
+        "value": "₹9,000/sq.ft. (Approx. basic cost = size × ₹9,000 only, excl. premiums, charges, parking & GST). Confirm active unit availability across full brochure range (1,296–2,416 sq.ft.) vs select offer range (1,922–2,406 sq.ft.)"
+      },
+      {
+        "label": "Facing, Corner, Location & Floor Rise",
+        "value": "East/North-East Facing: ₹100/sft | Corner Unit: ₹200/sft | Premium Location: ₹150/sft | Floor Rise (5th floor+): ₹20/sft per floor"
+      },
+      {
+        "label": "Parking, Infra, Clubhouse & Utility",
+        "value": "Car Parking: ₹3,50,000 each | Infra (water/elec/DG/STP): ₹350/sft | Clubhouse: ₹3,00,000 | Gas Pipeline: ₹35,000 + 18% GST | Legal: ₹40,000"
+      },
+      {
+        "label": "Handover, Maintenance, GST & Booking",
+        "value": "Booking: ₹4,00,000 | Corpus Fund (handover): ₹50/sft | 2-Yr Adv. Maint. (handover): ₹108/sft + 18% GST | GST: 5% | Registration: At actuals"
+      },
+      {
+        "label": "Construction-Linked Payment Plan (100%)",
+        "value": "Agreement (15 days): 20% | Foundation: 5% | Basement Slabs (2nd & 4th): 5% each | Floor Slabs (3rd, 7th, 12th, 17th, 22nd, 27th, 32nd, 37th, 42nd, 45th, 47th): 5% each | Tile & Electrical: 5% | Registration: 5%"
+      },
+      {
+        "label": "Approvals",
+        "value": "TS RERA: P02400005724 | GHMC Permit: 4802/GHMC/SPL/2022-BP"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "candeur-eternia",
+    "slug": "candeur-eternia",
+    "name": "Candeur Eternia",
+    "tagline": "UPgrade to an Iconic Landmark",
+    "developerName": "Candeur Constructions",
+    "location": "Bachupally",
+    "specificAddress": "Bachupally (Beside Astra Lumina School & Opposite Dr. Reddy's Laboratories), Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "2 BHK",
+      "2.5 BHK",
+      "3 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 98,
+    "avgPricePerSqFt": "₹6,699/sq.ft. (Base Price)",
+    "areaRange": "1,462 – 2,192 sq.ft.",
+    "carpetAreaRange": "Unit areas may vary ±2%",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "Not available (Confirm with developer)",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/candeur-eternia/1.jpg",
+    "gallery": [
+      "/projects/candeur-eternia/1.jpg"
+    ],
+    "description": "Candeur Eternia is a high-rise gated residential community by Candeur Constructions in the heart of Bachupally. Spread across 7.5 acres with 70% open space, the development comprises 4 towers (1 tower rising 36 floors and 3 towers rising 33 floors, noted as G+32 / G+35 in brochure key figures) with 1,505 residences offering 2, 2.5, and 3 BHK layouts from 1,462 to 2,192 sq.ft. across East, West, and North facings.\n\nCrafted with climate-responsive landscaping to nurture cooler micro-climates linked by a Central Grand Walk across gardens and plazas, Eternia pairs Mivan construction (engineered for a 100+ year structural lifespan) with double-height tower and clubhouse lobbies, 4 levels of parking, and two dedicated clubhouses (G+5 and G+4) delivering over 68,000 sq.ft. of amenities. Positioned 5 minutes from ORR Exit 4, 12 minutes from Miyapur Metro, and 20 minutes from HITEC City, it blends immediate school, pharma, and transit convenience with long-term residential appeal. (Possession timeline: Not available in the brochure/price sheet.)",
+    "reraNumber": "P02200010709",
+    "projectHighlights": [
+      "7.5 acres | 4 towers (1 tower of 36 floors & 3 towers of 33 floors) | 1,505 homes",
+      "Bachupally's tallest luxury residences with 70% open space & climate-responsive micro-climates",
+      "2, 2.5 & 3 BHK residences (1,462 – 2,192 sq.ft.) in East, West & North facings",
+      "2 clubhouses (G+5 & G+4) spanning 68,000+ sq.ft. + 40+ indoor & outdoor amenities across 6 zones",
+      "Mivan construction technology (100+ year lifespan), double-height lobbies & 4 parking levels",
+      "Payment plans: Construction-linked plan + 20-30-30-20, 50-50 & 20-80 options (confirm details on request)",
+      "TS RERA: P02200010709 | Possession date: Not available (confirm directly with Candeur Constructions)"
+    ],
+    "locationHighlights": [
+      "Prime Bachupally location right beside Astra Lumina School & Narayana Junior College, opposite Dr. Reddy's Laboratories",
+      "5 minutes from ORR Exit 4",
+      "10 minutes from Miyapur X Roads & 12 minutes from Miyapur Metro Station",
+      "20 minutes from HITEC City & 30 minutes from Gachibowli"
+    ],
+    "nearbyLocations": [
+      "Connectivity: ORR Exit 4 (5 min), Miyapur X Roads (10 min), Miyapur Metro (12 min), JNTU (16 min), HITEC City (20 min), Gachibowli (30 min)",
+      "Education & Sports: Astra Lumina School, Narayana Jr. College & Kasani Kabaddi Coaching (Right beside), Sri Chaitanya Jr. College (0.5 km), Silver Oaks (1.9 km), VNR College (5 min), The Creek Planet (7 min), Kennedy High Global (8 min), The League Football Academy (Nearby)",
+      "Offices & IT Parks: Dr. Reddy's Laboratories (Opposite), Aurobindo Pharma (14 min), Hindustan Coca-Cola Beverages (15 min), Neuland Labs (30 min), Raheja Mindspace (35 min), Cyber Gateway (40 min)",
+      "Healthcare: Reach Super Speciality (7 min), NEXGEN Hospital (9 min), Sri Swastik Multispecialty (15 min), Srikara Hospital (20 min), Yashoda Hospital HITEC City (35 min)"
+    ],
+    "locationFeatures": [
+      "Education hub right next door: Astra Lumina & Narayana Jr. College beside the project; Silver Oaks & VNR College minutes away",
+      "Employment & IT access: Opposite Dr. Reddy's, ~15 mins to Aurobindo Pharma & Coca-Cola, 20 mins to HITEC City",
+      "Seamless transit: 5 mins to ORR Exit 4 & 12 mins to Miyapur Metro Station",
+      "Healthcare within reach: Multiple multi-specialty hospitals within 7–20 minutes",
+      "Value-driven high-rise living at ₹6,699/sq.ft. base price in fast-growing Bachupally"
+    ],
+    "amenities": [
+      "Clubhouse 1 (G+5): Two Swimming Pools, Gym, Cardio Gym, Aerobics Lounge, Yoga Room, Spa & Preview Theatre",
+      "Clubhouse 1 Sports & Social: Squash Court, Badminton Courts, Table Tennis, Pool Room, Indoor Games & Conference Room",
+      "Clubhouse 1 Daily Conveniences: Cafeteria, Crèche, Senior Citizens' Room, Two Doctor Rooms, Pharmacy & Supermarket",
+      "Clubhouse 2 (G+4): Restaurant / Dining Hall, Banquet Hall, Multi-Purpose Hall, 12 Guest Rooms & Open Terrace",
+      "Outdoor Sports: 2 Pickleball Courts, Cricket Net, Half Basketball Court, Sub Soccer, Cycling Track, Trim Trail & Outdoor Gym",
+      "Gardens & Nature: Great Lawn, Party Lawn, Yoga Lawn, Sensory Walk, Hammock Garden, Tree Plaza & Themed Gardens",
+      "Kids & Leisure: Children's Play Area, Play Zone, Sand Pit, Elevated Walkway, Viewing Deck & Pet Park",
+      "Social & Security: Amphitheatre, People's/Stepped/Seating Plazas, Senior Citizens' Pavilion, Gazebo, Reading Deck & Grand Entrance"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "2 BHK (East · Tower D)",
+        "size": "1,462 sq.ft.",
+        "carpetArea": "East Facing (±2%)",
+        "price": "₹97.94 L* (Base @ ₹6,699/sft)"
+      },
+      {
+        "configuration": "2 BHK (North · Tower D)",
+        "size": "1,546 sq.ft.",
+        "carpetArea": "North Facing (±2%)",
+        "price": "₹1.04 Cr* (Base @ ₹6,699/sft)"
+      },
+      {
+        "configuration": "2.5 BHK (West · Tower C)",
+        "size": "1,590 sq.ft.",
+        "carpetArea": "West Facing (±2%)",
+        "price": "₹1.07 Cr* (Base @ ₹6,699/sft)"
+      },
+      {
+        "configuration": "2.5 BHK (East · Tower B)",
+        "size": "1,619 sq.ft.",
+        "carpetArea": "East Facing (±2%)",
+        "price": "₹1.08 Cr* (Base @ ₹6,699/sft)"
+      },
+      {
+        "configuration": "3 BHK (East · Tower B)",
+        "size": "1,711 sq.ft.",
+        "carpetArea": "East Facing (±2%)",
+        "price": "₹1.15 Cr* (Base @ ₹6,699/sft)"
+      },
+      {
+        "configuration": "3 BHK (West · Tower C)",
+        "size": "1,779 sq.ft.",
+        "carpetArea": "West Facing (±2%)",
+        "price": "₹1.19 Cr* (Base @ ₹6,699/sft)"
+      },
+      {
+        "configuration": "3 BHK (East/West · Towers A–D)",
+        "size": "1,874 sq.ft.",
+        "carpetArea": "East / West Facing (±2%)",
+        "price": "₹1.26 Cr* (Base @ ₹6,699/sft)"
+      },
+      {
+        "configuration": "3 BHK (East/West · Towers A, B, C)",
+        "size": "2,004 sq.ft.",
+        "carpetArea": "East / West Facing (±2%)",
+        "price": "₹1.34 Cr* (Base @ ₹6,699/sft)"
+      },
+      {
+        "configuration": "3 BHK (East/West · Towers A–D)",
+        "size": "2,192 sq.ft.",
+        "carpetArea": "East / West Facing (±2%)",
+        "price": "₹1.47 Cr* (Base @ ₹6,699/sft)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Base Rate & Unit Tolerance",
+        "value": "₹6,699/sq.ft. (Approx. base cost = size × ₹6,699 only, excl. charges, GST & parking. Unit areas can vary ±2%)"
+      },
+      {
+        "label": "Amenities, Floor Rise & Facing Premiums",
+        "value": "Amenities & Infra: ₹500/sft | Floor Rise (6th floor+): ₹20/sft | East Facing: ₹100/sft | Corner: ₹100/sft | View: ₹100/sft"
+      },
+      {
+        "label": "Parking, Maintenance, Corpus & Utility",
+        "value": "Car Parking (1 slot): ₹3,50,000 | Corpus Fund: ₹50/sft | 1-Yr Adv. Maint.: ₹54/sft | Legal: ₹25,000 | Gas Pipeline: ₹30,000 | GST/Regn/Stamp Duty extra"
+      },
+      {
+        "label": "Construction-Linked Schedule (100%)",
+        "value": "Booking: ₹4,00,000 | Within 21 days (incl. booking): 20% | Foundation: 5% | 2nd & 4th Basement Slabs: 5% each | 3rd–33rd Floor Slabs (every 3rd floor, 11 slabs): 5% each | Electrical Wiring: 5% | Registration: 5%"
+      },
+      {
+        "label": "Other Payment Plans",
+        "value": "20-30-30-20, 50-50 & 20-80 options available on request (details Not available in brochure)"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "candeur-crescent",
+    "slug": "candeur-crescent",
+    "name": "Candeur Crescent",
+    "tagline": "Elegance Elevated",
+    "developerName": "Candeur Developers & Builders",
+    "location": "Gachibowli",
+    "specificAddress": "Gachibowli–Lingampally Road, Serilingampally, Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "2.5 BHK",
+      "3 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 131,
+    "avgPricePerSqFt": "₹9,799/sq.ft. (Base Price · Till 4th Floor)",
+    "areaRange": "1,333 – 2,656 sq.ft.",
+    "carpetAreaRange": "Varies by tower & unit plan",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "Not available (Confirm with developer)",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/candeur-crescent/1.jpg",
+    "gallery": [
+      "/projects/candeur-crescent/1.jpg"
+    ],
+    "description": "Candeur Crescent is a landmark high-rise luxury community by Candeur Developers & Builders on Gachibowli–Lingampally Road in Serilingampally, right at the heart of Hyderabad's IT and financial belt. Spread across 5.5 acres, the development features 5 iconic 50-storey towers — Arena, Boulevard, Caladium, Daffodil, and Espana — with a low-density layout of just 5 homes per floor.\n\nConstructed using Mivan formwork technology with lofty 10.18 ft ceiling heights, approximately 80% of the residences are true corner homes and all are 100% Vaastu-compliant. Structural and MEP design is engineered by Buro Happold, complemented by Apollo as the medical partner, an 8-level clubhouse (62,000–65,000 sq.ft.) with an indoor swimming pool, EV charging points, and a grand double-height entrance lobby with a dedicated help desk. Sancta Maria International School sits right next door, Lingampally Railway Station is 500 m away, and Gachibowli & HITEC City campuses are 5–10 km away. (Possession timeline: Not available in the brochure/price sheet.)",
+    "reraNumber": "P02500004515",
+    "projectHighlights": [
+      "5.5 acres | 5 towers of 50 floors (Arena, Boulevard, Caladium, Daffodil & Espana)",
+      "Only 5 homes per floor | ~80% true corner apartments | 100% Vaastu-compliant",
+      "Mivan construction with 10.18 ft ceiling height & EV charging infrastructure",
+      "2.5 & 3 BHK residences spanning 1,333 – 2,656 sq.ft. across 15 unit sizes",
+      "8-level clubhouse (62,000–65,000 sq.ft.) with indoor pool & grand double-height entry lobby",
+      "Structural & MEP design by Buro Happold | Medical partner: Apollo",
+      "TS RERA: P02500004515 | Possession date: Not available (confirm directly with developer)"
+    ],
+    "locationHighlights": [
+      "Prime Gachibowli–Lingampally Road (Serilingampally) frontage, next door to Sancta Maria International School",
+      "500 m from Lingampally Railway Station (MMTS & rail connectivity)",
+      "5 – 10 km from Gachibowli, DLF Cyber City, TCS, Capgemini, HITEC City & Financial District",
+      "Quick access to Citizens Specialty Hospital, Sarath City Capital Mall & ORR"
+    ],
+    "nearbyLocations": [
+      "Connectivity: Lingampally Railway Station (500 m), Gachibowli–Lingampally Road (On-site), HITEC City & Financial District hubs (5–10 km)",
+      "IT & Corporates: DLF Cyber City, TCS, Capgemini, Wipro, Microsoft, Infosys & Gachibowli Tech Corridor (5–10 km)",
+      "Education: Sancta Maria International School (Next door), University of Hyderabad, Chirec International & Delhi Public School",
+      "Healthcare: Apollo Medical Partner tie-up, Citizens Specialty Hospital & Continental Hospitals",
+      "Entertainment & Retail: Sarath City Capital Mall, Atrium Mall & Gachibowli dining/retail belt"
+    ],
+    "locationFeatures": [
+      "Walk-to-school & rail convenience: Sancta Maria International School next door & Lingampally Station 500 m away",
+      "Strategic 5–10 km commute to Gachibowli, HITEC City & Financial District employment hubs",
+      "Ultra-low floor density (5 units/floor) with ~80% open corner-home ventilation",
+      "Global Buro Happold engineering/MEP design paired with Apollo healthcare partnership",
+      "Soaring 50-storey skyline presence anchored by an 8-level resort clubhouse"
+    ],
+    "amenities": [
+      "8-Level Clubhouse (62,000–65,000 sq.ft.): Indoor Swimming Pool, Gym, Yoga/Meditation Studio, Spa & Banquet Hall",
+      "Grand Double-Height Entrance Lobby with Help Desk, Lounge, Co-Working Spaces & Indoor Games",
+      "Outdoor Sports & Fitness: Multipurpose Sports Courts, Jogging & Walking Tracks, Outdoor Gym",
+      "Gardens & Leisure: Landscaped Gardens, Podium Green Plazas & Stepped Amphitheatre",
+      "Kids & Community: Children's Play Zones, Senior Seating Alcoves & Event Lawns",
+      "Entry & Utilities: EV Charging Points, Mivan Structure, Rainwater Harvesting & 24/7 Multi-Tier Security"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "2.5 BHK (Tower D)",
+        "size": "1,333 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹1.31 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "2.5 BHK (Tower D)",
+        "size": "1,456 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹1.43 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "2.5 BHK",
+        "size": "1,537 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹1.51 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "2.5 / 3 BHK",
+        "size": "1,601 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹1.57 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "2.5 / 3 BHK",
+        "size": "1,605 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹1.57 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "3 BHK",
+        "size": "1,652 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹1.62 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "3 BHK",
+        "size": "1,697 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹1.66 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "3 BHK",
+        "size": "1,721 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹1.69 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "3 BHK",
+        "size": "1,824 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹1.79 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "3 BHK",
+        "size": "1,877 / 1,878 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹1.84 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "3 BHK",
+        "size": "1,958 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹1.92 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "3 BHK",
+        "size": "2,064 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹2.02 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "3 BHK Large",
+        "size": "2,540 / 2,548 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹2.49 Cr – ₹2.50 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "3 BHK Large",
+        "size": "2,567 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹2.52 Cr* (Base @ ₹9,799/sft)"
+      },
+      {
+        "configuration": "3 BHK Signature",
+        "size": "2,656 sq.ft.",
+        "carpetArea": "Varies by unit plan",
+        "price": "₹2.60 Cr* (Base @ ₹9,799/sft)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Base Price & Floor-Rise Rule",
+        "value": "₹9,799/sq.ft. ('Till 4th Floor') | Floor Rise (6th–50th floor): ₹20/sft per floor. Confirm 5th floor pricing directly with Candeur."
+      },
+      {
+        "label": "Facing, Corner, Location & Infra Charges",
+        "value": "East Facing: ₹100/sft | Corner Unit: ₹200/sft | Premium Location: ₹200/sft | Infrastructure: ₹200/sft"
+      },
+      {
+        "label": "Parking, Clubhouse, Corpus & Handover",
+        "value": "Car Parking (1 slot per 2.5/3 BHK flat): ₹3,50,000 | Clubhouse: ₹3,50,000 | Corpus Fund: ₹75/sft | 1-Yr Adv. Maint.: ₹54/sft + GST | Piped Gas: ₹25,000 | Legal: ₹35,000 | GST, Registration & Stamp Duty extra"
+      },
+      {
+        "label": "Booking & 18-Stage Payment Schedule",
+        "value": "Booking Amount: ₹4,00,000 (non-refundable). Balance payable across an 18-stage construction-linked schedule (contact our agent for the stage-wise percentage sheet)."
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "sapphire-by-auro-realty",
+    "slug": "sapphire-by-auro-realty",
+    "name": "Sapphire by Auro Realty",
+    "tagline": "An Address Where Openness Defines Everyday Living",
+    "developerName": "Auro Realty",
+    "location": "Kondapur & Manikonda",
+    "specificAddress": "Old Mumbai Highway (Opposite Serilingampally Municipal Office), Kondapur / Serilingampally, Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "3 BHK",
+      "4 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 222,
+    "avgPricePerSqFt": "Not available (Fact sheet quotes total price incl. GST)",
+    "areaRange": "2,281 – 3,286 sq.ft.",
+    "carpetAreaRange": "Varies by tower & unit plan",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "June 2031 onwards",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/sapphire-by-auro-realty/1.jpg",
+    "gallery": [
+      "/projects/sapphire-by-auro-realty/1.jpg"
+    ],
+    "description": "Sapphire by Auro Realty is a luxury high-rise gated residential community on the Old Mumbai Highway, opposite the Serilingampally Municipal Office, in Hyderabad's Kondapur corridor. Spread across 8.01 acres, it rises across 4 landmark towers — Arena, Elite, Summit, and Crown — of 4B + G + 47 floors with 1,296 spacious 3 and 4 BHK residences ranging from 2,281 to 3,286 sq.ft. (every 3 BHK and 4 BHK home features matching 3 or 4 toilets).\n\nLifestyle amenities unfold across three distinct tiers: roughly 1,60,000 sq.ft. of ground-level landscaped zones with Miyawaki planting, temple, pet park, and sky bridge; about 44,000 sq.ft. of elevated podium leisure; and the 60,000 sq.ft. G+4 Club Sapphire clubhouse, complemented by themed lobbies and lounges in every tower plus dedicated drop-offs and bus bay. Backed by Auro Realty's 8+ years of experience, 5,000+ happy families, 4 completed, 4 ongoing, and 9 upcoming developments spanning 31 lakh sq.ft. under construction, the project is 600 m from CHIREC International School, 4–5.6 km from TCS, DLF, Google, and Gachibowli ORR, with handover scheduled from June 2031 onwards.",
+    "reraNumber": "P02400011463",
+    "projectHighlights": [
+      "8.01 acres | 4 towers (Arena, Elite, Summit & Crown) | 4B + G + 47 floors | 1,296 homes",
+      "Spacious 3 BHK & 4 BHK residences (2,281 – 3,286 sq.ft.) with matching 3 or 4 toilets",
+      "Three amenity tiers: ~1,60,000 sq.ft. landscape, ~44,000 sq.ft. podium & 60,000 sq.ft. G+4 Club Sapphire",
+      "Themed tower lobbies & lounges, Sky Bridge, Temple, Miyawaki planting, Bus bay & per-tower drop-offs",
+      "Covered car parks: 2 covered parks for 3 BHK | 3 covered parks for 4 BHK",
+      "TS RERA: P02400011463 | GHMC Permission: 011510/GHMC/05148/SWBP/SLP1/2025",
+      "Handover: June 2031 onwards | Developer track record: 8+ yrs, 5,000+ families, 31 lakh sq.ft. ongoing"
+    ],
+    "locationHighlights": [
+      "On Old Mumbai Highway, directly opposite the Serilingampally Municipal Office",
+      "CHIREC International School 600 m away & Hyderabad Central University 2 km",
+      "Chandanagar Railway Station 2.5 km & Lingampally Railway Station 3 km",
+      "TCS 4 km, DLF 4.7 km, Google & Gachibowli ORR 5.6 km | Raidurg Metro 7.3 km",
+      "KIMS & Citizens Speciality Hospitals within ~5.5 km | RGIA Airport 34 km"
+    ],
+    "nearbyLocations": [
+      "Education: CHIREC International School (0.6 km), Hyderabad Central University (2 km), EuroKids Preschool (3.2 km), IIIT Gachibowli (4.5 km), ISB Hyderabad (5.4 km), World One School (6.5 km), Meru International & The Gaudium School (8 km)",
+      "IT / Corporates: TCS (4 km), DLF (4.7 km), Google (5.6 km), Deloitte (6.3 km), Microsoft (6.4 km), ICICI (7.9 km), IBM (8.5 km)",
+      "Hospitals: Citizens Speciality Hospital (5.2 km), Vanaja Maternity Hospital (5.3 km), KIMS Hospitals (5.5 km), AIG Hospitals (7 km)",
+      "Entertainment: Sarath City Capital Mall (5.3 km), SLN Terminus (6 km), GSM Mall (7 km), Inorbit Mall (8.5 km)",
+      "Connectivity: Chandanagar Railway Station (2.5 km), Lingampally Railway Station (3 km), Gachibowli ORR (5.6 km), Raidurg Metro Station (7.3 km), Rajiv Gandhi International Airport (34 km)"
+    ],
+    "locationFeatures": [
+      "Highway address: On the Old Mumbai Highway, opposite the Serilingampally Municipal Office",
+      "Schools close by: CHIREC is 600 m away, with HCU, IIIT, and ISB all within ~5.5 km",
+      "Near IT offices: TCS, DLF, Google, Deloitte, and Microsoft all within ~6.5 km",
+      "Rail and road links: Two railway stations within 3 km and Gachibowli ORR 5.6 km away",
+      "Healthcare & shopping: Four major hospitals within 7 km; Sarath City Capital Mall & SLN Terminus 5–6 km away"
+    ],
+    "amenities": [
+      "Club Sapphire (G+4, 60,000 sq.ft.): Swimming Pool, Kids' Pool, Gym, Yoga & Meditation, Zumba/Dance, Spa, Badminton Court, Indoor Games, Restaurant & Café, Multipurpose Hall, Meeting Room & Supermarket",
+      "Landscape Sports (~1,60,000 sq.ft.): Pickleball/Multipurpose Court, Half Basketball, 2 Cricket Practice Nets, Skating Rink, Climbing Wall, Jogging & Cycling Tracks, Outdoor Gym & Adventure Zone",
+      "Landscape Social & Kids: Children's Play Area, Sand Pit, Party Lawn, Stage, Amphitheatre & Gallery Seating, Social Plaza, Sunken Court, Kitty Club, Senior Lounge, Co-Working Nook, Hobby & Tuition Rooms & Reading Garden",
+      "Landscape Gardens & Community: Miyawaki Planting, Flower/Grow-Your-Own/Venerated Gardens, Jami Tree & Tulsi Courts, Mound Lawn, Stepped Landscape, Water Feature, Sculptures, Glow Seaters, Temple, Pet Park, Sky Bridge, Bus Bay, Bicycle Parking & Security Portal",
+      "Podium Level (~44,000 sq.ft.): Golf Putting, Indoor Games, Library & Reading Garden, Hobby & Art/Exhibition Rooms, Screening Stepped Seating, Gentlemen's Room, Instagram Niche, Resting Pods, Zen & Floating Gardens",
+      "Tower Lounges — Arena & Elite: Arena (Play Pavilion, Golf Putting, Floor Games, Community Lounge, Learning & Play Nooks) | Elite (Reading Arena, Craft/Workshop, Art Plaza, Study Lounge, Creative Plaza, Music Nook)",
+      "Tower Lounges — Summit & Crown: Summit (Multipurpose Lounges, Co-Working, Instagram Niche, Women's/Men's Plazas, Senior Lounge) | Crown (Floating, Zen & Biophilic Gardens, Resting Pods, Wellness Pavilion)"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "3 BHK (East / West · Arena & Summit)",
+        "size": "2,281 sq.ft.",
+        "carpetArea": "3 Toilets | 2 Covered Car Parks",
+        "price": "₹2.22 Cr (Fact sheet, incl. GST)"
+      },
+      {
+        "configuration": "3 BHK (East / West · Arena & Summit)",
+        "size": "2,408 sq.ft.",
+        "carpetArea": "3 Toilets | 2 Covered Car Parks",
+        "price": "₹2.35 Cr (Fact sheet, incl. GST)"
+      },
+      {
+        "configuration": "3 BHK (East / West · Elite)",
+        "size": "2,599 sq.ft.",
+        "carpetArea": "3 Toilets | 2 Covered Car Parks",
+        "price": "₹2.54 Cr (Fact sheet, incl. GST)"
+      },
+      {
+        "configuration": "3 BHK (East / West · Crown)",
+        "size": "2,865 sq.ft.",
+        "carpetArea": "3 Toilets | 2 Covered Car Parks",
+        "price": "₹2.80 Cr (Fact sheet, incl. GST)"
+      },
+      {
+        "configuration": "4 BHK (East / West · Crown)",
+        "size": "3,286 sq.ft.",
+        "carpetArea": "4 Toilets | 3 Covered Car Parks",
+        "price": "₹3.21 Cr (Fact sheet, incl. GST)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Fact Sheet Price Inclusion & Exclusions",
+        "value": "Figures above are Auro Realty's fact-sheet prices and include GST, excluding stamp duty and registration charges."
+      },
+      {
+        "label": "Covered Car Parking Allocation",
+        "value": "3 BHK residences include 2 covered car parks | 4 BHK residences include 3 covered car parks."
+      },
+      {
+        "label": "Unavailable Rate Sheet Details",
+        "value": "Price per sq.ft., floor-rise charges, extra charges, and payment schedule are Not available in the brochure/fact sheet — ask our agent / Auro Realty directly."
+      },
+      {
+        "label": "Approvals & Handover Timeline",
+        "value": "TS RERA: P02400011463 | GHMC Permission: 011510/GHMC/05148/SWBP/SLP1/2025 | Handover: June 2031 onwards"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "candeur-arbora",
+    "slug": "candeur-arbora",
+    "name": "Candeur Arbora",
+    "tagline": "Closer to Life, Closer to Each Other",
+    "developerName": "Candeur Developers & Builders",
+    "location": "Kukatpally",
+    "specificAddress": "Green Hills Road (Opposite Rainbow Vistas), Kukatpally, Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "3 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 122,
+    "avgPricePerSqFt": "₹7,899/sq.ft. (Pre-Launch Base Price + extra charges)",
+    "areaRange": "1,550 – 2,205 sq.ft.",
+    "carpetAreaRange": "Large balconies, straight/L-shaped halls & separate utility",
+    "statusBadge": "Pre-Launch (Part A Open)",
+    "statusType": "upcoming",
+    "possessionYear": "June 2030",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/candeur-arbora/1.jpg",
+    "gallery": [
+      "/projects/candeur-arbora/1.jpg"
+    ],
+    "description": "Candeur Arbora is a 20-acre integrated residential community on Green Hills Road, Kukatpally, opposite Rainbow Vistas. Built by Candeur — backed by 16+ years of experience, 5.52 million sq.ft. delivered, 12.8 million sq.ft. under development, and 14,000+ happy residents — the township comprises 13 towers rising up to G+25 floors with 75% open space.\n\nAnchored by a 4.3-acre forest-themed central park and a grand 1,36,000 sq.ft. multi-level clubhouse featuring an indoor temperature-controlled pool, VRV golf simulator, and boxing ring, homes are spacious 3 BHK residences (1,550 – 2,205 sq.ft.) engineered with RCC shear-wall construction, large balconies, straight or L-shaped halls, separate utilities, and EV charging infrastructure. Part A (Towers A to E) is now open at a pre-launch base rate of ₹7,899/sq.ft. + extra charges, with possession planned for June 2030.",
+    "reraNumber": "P02200011363",
+    "projectHighlights": [
+      "20 acres | 13 towers rising up to G+25 floors | 75% open space",
+      "4.3-acre forest-themed central park & 1,36,000 sq.ft. multi-level clubhouse",
+      "3 BHK homes (1,550 – 2,205 sq.ft.) with large balconies, straight/L-shaped halls & separate utility",
+      "RCC shear-wall construction, branded finishes, EV charging, 24x7 CCTV & smart access control",
+      "East-facing Temple in north-east corner & fire safety systems across all towers",
+      "Part A now open (Towers A to E, limited inventory) at ₹7,899/sq.ft. pre-launch base + extra charges",
+      "Possession: June 2030 | TS RERA No: P02200011363"
+    ],
+    "locationHighlights": [
+      "On Green Hills Road, Kukatpally, opposite Rainbow Vistas with links to HITEC City & Gachibowli",
+      "~2 km from three metro stations: Kukatpally Metro, Y Junction & Bharat Nagar",
+      "~2.6 km from major malls & ~3 km from three multi-specialty hospitals",
+      "~7 km from leading schools | Direct access to Outer Ring Road (ORR)",
+      "Airport access via ORR (brochure states under 30 minutes to RGIA)"
+    ],
+    "nearbyLocations": [
+      "Metro Stations (~2 km group distance): Kukatpally Metro, Y Junction, Bharat Nagar",
+      "Malls (~2.6 km group distance): Ashoka One Mall, LakeShore Mall, Forum Sujana Mall, Manjeera Mall",
+      "Hospitals (~3 km group distance): Apollo Hospital, Yashoda Hospital, Ankura Hospital, Rainbow Children's Hospital",
+      "Schools (~7 km group distance): Meridian School, Euro School, The Creek Planet School, DPS School",
+      "Connectivity: Outer Ring Road (Direct access), Rajiv Gandhi International Airport (Brochure claim: under 30 min via ORR)",
+      "IT Hubs: HITEC City & Gachibowli (Exact travel time Not available in brochure)"
+    ],
+    "locationFeatures": [
+      "Central Kukatpally address: Close to work corridors yet tucked away from main-road noise",
+      "Metro links: Three metro stations within about 2 km",
+      "Shopping & healthcare: Major malls (~2.6 km) and multi-specialty hospitals (~3 km) nearby",
+      "Fast commute: Direct ORR access connecting HITEC City & Gachibowli",
+      "Rare green density: 75% open space with a 4.3-acre forest park in central Kukatpally",
+      "Pre-launch advantage: Early buyers in Part A (Towers A–E) get ₹7,899/sq.ft. base pricing"
+    ],
+    "amenities": [
+      "Clubhouse (1,36,000 sq.ft., Multi-Level): Indoor Temperature-Controlled Swimming Pool, VRV Golf Simulator, Boxing Ring, Juice Bar, Waiting Lounge & Indoor Wellness/Social Spaces",
+      "Pools & Outdoor Sports: Outdoor Swimming Pool & Deck, Family Pod, Pickleball & Padel Courts, Basketball, Mini Soccer, Multi-Play Court, 3 Cricket Nets, Skating Rink, Mini Scooter Court, Rock Climbing, Calisthenics, Outdoor Gym, Mini Golf & Cycle Track",
+      "Kids Zones: Kids' Adventure Play Zone, Tot Lot, Trampoline, Hopscotch, Giant Ludo & Giant Chess",
+      "Gardens & Wellness: 4.3-Acre Forest-Themed Central Park, Multi-Purpose Lawn (Maidan), Open Lawn, Butterfly/Herb & Spice/Flower Gardens, Tree Court, Forest Deck Seating, Meditation & Yoga Deck & Reflexology Path",
+      "Social & Leisure: Open-Air Theatre (OAT), BBQ Pavilion, Pergola Seating, Senior Citizens' Seating Decks, Cyclers' Plaza & Arrival Plaza",
+      "Community & Security: Temple (North-East, East-Facing), Pet Park, Water Feature, Flag Point, Tower Drop-Offs, Pedestrian Pathways, Entry Portal, South Entry/Exit & Security Check Post"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "3 BHK Select (2+1 BHK)",
+        "size": "1,550 / 1,565 / 1,575 sq.ft.",
+        "carpetArea": "3 Bed, 2 Toilets, 2 Balconies, Utility",
+        "price": "Pre-launch @ ₹7,899/sft + extra charges"
+      },
+      {
+        "configuration": "3 BHK Signature",
+        "size": "1,800 / 1,830 / 1,880 sq.ft.",
+        "carpetArea": "3 Bed, 3 Toilets, 2 Balconies, Utility",
+        "price": "Pre-launch @ ₹7,899/sft + extra charges"
+      },
+      {
+        "configuration": "3 BHK Grand",
+        "size": "1,905 / 2,150 / 2,205 sq.ft.",
+        "carpetArea": "3 Bed, 3 Toilets, 2 Balconies, Utility",
+        "price": "Pre-launch @ ₹7,899/sft + extra charges"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Pre-Launch Base & Floor / Facing Charges",
+        "value": "Base Price (Pre-Launch): ₹7,899/sq.ft. | Floor Rise (6th floor+): ₹20/sft | East Facing: ₹100/sft | Corner Unit: ₹100/sft | Premium Location (PLC): ₹100/sft"
+      },
+      {
+        "label": "Infra, Parking, Clubhouse & Handover Charges",
+        "value": "Infra/Utilities: ₹200/sft | Car Parking (each): ₹3,50,000 | Clubhouse & Amenities: ₹4,00,000 | Gas Pipeline: ₹35,000 | Corpus Fund: ₹50/sft | 2-Yr Adv. Maint.: ₹4.50/sft/month | Legal & Docs: ₹35,000"
+      },
+      {
+        "label": "Construction-Linked Payment Schedule (100%)",
+        "value": "Booking ₹5,00,000 + balance to 10% before agreement (15 days) | Within 30 days: 10% | Foundation: 10% | 1st Basement: 7.5% | 3rd, 6th, 12th, 15th, 21st Slabs: 5% each | 9th, 18th & Final Slabs: 7.5% each | Flooring: 5% | Painting: 5% | Handover: 5% (18% p.a. late interest; 1% TDS per instalment)"
+      },
+      {
+        "label": "Part A Availability & RERA",
+        "value": "Part A open (Towers A to E, limited inventory) | Possession: June 2030 | TS RERA: P02200011363"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "sattva-amoara",
+    "slug": "sattva-amoara",
+    "name": "Sattva Amoara",
+    "tagline": "42 Ultra-Luxury Villas in Narsingi, near Taramati Baramati",
+    "developerName": "Sattva",
+    "location": "Narsingi & Tellapur",
+    "specificAddress": "Narsingi–Langar Houz Road (Near Taramati Baramati Resort), Narsingi, West Hyderabad",
+    "propertyType": "Villas",
+    "configurations": [
+      "G+2 + Terrace Villas",
+      "305 – 431 sq.yd. Plots (Confirm BHK)"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 1167,
+    "avgPricePerSqFt": "₹20,300/sq.ft. (Base Price from price sheet)",
+    "areaRange": "5,751 – 7,396 sq.ft. SBA (305 – 431 sq.yd.)",
+    "carpetAreaRange": "G + 2 Floors + Terrace (Private Lift)",
+    "statusBadge": "Exclusive 42-Villa Enclave",
+    "statusType": "ongoing",
+    "possessionYear": "Not available (Confirm with developer)",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/sattva-amoara/1.jpg",
+    "gallery": [
+      "/projects/sattva-amoara/1.jpg"
+    ],
+    "description": "Sattva Amoara is an ultra-exclusive gated villa enclave in Narsingi, West Hyderabad, situated on the Narsingi–Langar Houz Road (20 m existing road, 36 m road proposed) right near the Taramati Baramati Resort landmark. Spread across 6.6 acres, the low-density community comprises just 42 luxury villas (17 East-facing, 21 West-facing, and 4 North-facing) on plots ranging from 305 to 431 sq.yd., with super built-up areas (SBA) from about 5,751 to 7,396 sq.ft.\n\nEach residence spans Ground, First, and Second floors plus a Terrace, equipped with a private lift, home theatre, covered terrace lounge with bar counter, open terrace with pergola, private deck sit-outs, kitchen garden, staff room, walk-in closets, and 2-car parking. Master-planned community spaces include a clubhouse, amenity area, four tot-lots, temple, visitors' parking, grand entrance gate, and 9 m and 12 m wide internal roads. (RERA/HMDA approval numbers, detailed clubhouse schedule, and possession timeline: Not available in files.)",
+    "reraNumber": "Not available (Confirm with developer)",
+    "projectHighlights": [
+      "6.6 acres | Only 42 ultra-luxury villas (17 East, 21 West & 4 North-facing)",
+      "Plot sizes: 305, 352, 366 & 400–431 sq.yd. | SBA: ~5,751 – 7,396 sq.ft.",
+      "G + 2 floors + terrace in every villa with private lift & 2-car parking",
+      "Home theatre, covered terrace lounge with bar counter & open terrace with pergola",
+      "Master-planned clubhouse, 4 tot-lots, temple, visitors' parking & 9 m / 12 m internal roads",
+      "Approvals (RERA / HMDA): Not available | Possession date: Not available"
+    ],
+    "locationHighlights": [
+      "Narsingi, West Hyderabad — near the Kokapet & Financial District growth corridor",
+      "Nearest landmark: Taramati Baramati Resort",
+      "On Narsingi–Langar Houz Road (20 m existing road; 36 m wide road proposed)",
+      "Distances to IT hubs, ORR & RGIA Airport: Not available in project files"
+    ],
+    "nearbyLocations": [
+      "Nearest Landmark: Taramati Baramati Resort",
+      "Locality: Narsingi, West Hyderabad",
+      "Main Road Corridor: Langar Houz (on the Narsingi–Langar Houz main road)",
+      "Schools, Hospitals, IT Hubs, ORR & Airport: Not available in project files"
+    ],
+    "locationFeatures": [
+      "Prime West Hyderabad address: Narsingi sits right beside the Kokapet & Financial District corridor",
+      "Well-known landmark: Taramati Baramati Resort is the immediate neighbourhood landmark",
+      "Main-road access: Direct frontage on Narsingi–Langar Houz Road with a 36 m road proposed",
+      "Rare low-density sanctuary: Just 42 villas spanning 6.6 acres",
+      "Vertical triplex villa luxury: Private lift, home theatre & rooftop pergola bar lounge in every villa"
+    ],
+    "amenities": [
+      "Community Master Plan Amenities: Clubhouse (detailed features Not available), Amenity Area, 4 Tot-Lots, Temple, Visitors' Parking & Grand Entrance Gate",
+      "Infrastructure & Roads: 9 m and 12 m Wide Internal Roads, Sewage Treatment Plant (STP) & Utility Areas",
+      "In-Villa Ground Floor: Drawing Room, Living, Dining, Kitchen, Utility, Guest Bedroom, Staff Room, Powder Room, Private Lift, Deck Sit-Out, Verandah, 2-Car Parking, Kitchen Garden & Outdoor Utility",
+      "In-Villa First Floor: Master Bedroom with Walk-In Closet, Second Bedroom, Family Living & Sit-Out",
+      "In-Villa Second Floor & Terrace: Master Suite with Walk-In Closet, Home Theatre, Covered Terrace with Bar Counter & Open Terrace with Pergola"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "Villa · 305 sq.yd. Plot",
+        "size": "5,890 sq.ft. SBA",
+        "carpetArea": "G + 2 + Terrace | Private Lift & 2-Car Park",
+        "price": "Price on Request (Base @ ₹20,300/sft + extras)"
+      },
+      {
+        "configuration": "Villa · 352 sq.yd. Plot",
+        "size": "5,751 sq.ft. SBA",
+        "carpetArea": "G + 2 + Terrace | Private Lift & 2-Car Park",
+        "price": "Price on Request (Base @ ₹20,300/sft + extras)"
+      },
+      {
+        "configuration": "Villa · 366 sq.yd. Plot",
+        "size": "6,711 sq.ft. SBA",
+        "carpetArea": "G + 2 + Terrace | Private Lift & 2-Car Park",
+        "price": "Price on Request (Base @ ₹20,300/sft + extras)"
+      },
+      {
+        "configuration": "Villa · 400 – 431 sq.yd. Plot",
+        "size": "6,819 – 7,396 sq.ft. SBA",
+        "carpetArea": "G + 2 + Terrace | Private Lift & 2-Car Park",
+        "price": "Price on Request (Base @ ₹20,300/sft + extras)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Price Sheet Rates & Extras",
+        "value": "Base Price: ₹20,300/sq.ft. | Corner Premium: ₹200/sft | East Facing Premium: ₹200/sft | Infrastructure: ₹350/sft | Gas Connection: ₹75,000 | Maintenance: ₹7/sft (period unstated) | Corpus Fund: ₹100/sft | GST, Stamp Duty & Registration: As applicable"
+      },
+      {
+        "label": "Villa Floor Layout Breakdown",
+        "value": "Ground: Drawing, Living, Dining, Kitchen, Utility, Guest Bed, Staff Room, Powder Room, Private Lift, Deck Sit-out, Verandah, 2-Car Park, Kitchen Garden & Outdoor Utility | First: Master Bed + Walk-in Closet, 2nd Bed, Family Living, Sit-out | Second: Master Suite + Walk-in Closet, Home Theatre & Covered Terrace w/ Bar | Terrace: Open Terrace w/ Pergola, OHT & Lift"
+      },
+      {
+        "label": "Unavailable Items in Files",
+        "value": "Approvals (RERA / HMDA): Not available | Possession date: Not available | Payment schedule: Not available | Clubhouse facility details & nearby travel distances: Not available"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "the-eminent-by-ramky",
+    "slug": "the-eminent-by-ramky",
+    "name": "The Eminent by Ramky",
+    "tagline": "The Finest Things in Life Are Always Distinctly Yours",
+    "developerName": "Ramky Estates",
+    "location": "Rajendra Nagar",
+    "specificAddress": "Gaganpahad, PVNR Expressway / Airport Highway (Opposite McDonald's, Near MS Convention), Rajendra Nagar, Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "3 BHK",
+      "3.5 BHK",
+      "4 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 183,
+    "avgPricePerSqFt": "₹7,999/sq.ft. (Towers A & D) | ₹8,199/sq.ft. (Towers B & C)",
+    "areaRange": "2,290 – 4,100 sq.ft.",
+    "carpetAreaRange": "Skydecks & Expandable Living Spaces",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "Not available (Confirm with developer)",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/the-eminent-by-ramky/1.jpg",
+    "gallery": [
+      "/projects/the-eminent-by-ramky/1.jpg"
+    ],
+    "description": "The Eminent by Ramky Estates is an ultra-luxury gated residential community at Gaganpahad, Rajendra Nagar, positioned right along the PVNR Expressway / Airport Highway (Bangalore Highway) opposite McDonald's and near MS Convention. Spread across 8 acres, the development houses 724 residences across 4 landmark towers of G+29 to G+30 floors with 3 basement parking levels (Tower A: 244 homes, Tower B: 118, Tower C: 118, Tower D: 244).\n\nMaintaining a low density of about 91 homes per acre and 80% open space, the master plan (landscape designed by Iammies Landscapes) centres on a tropical forest sanctuary courtyard framed by themed gardens, meditation pavilions, walking trails, and a 50,000 sq.ft. six-level (G+5) clubhouse. Residences range from 2,290 to 4,100 sq.ft. across 3 BHK, 3 BHK + Study, 4 BHK, and 4 BHK + Study + Maid Room layouts — ~60% of which are corner units — featuring skydecks, expandable living spaces, and a 2:1 high-speed lift ratio, just 5 minutes from ORR Exit 16 and 10 minutes from RGIA Airport. (Possession timeline: Not available in the brochure/price sheet.)",
+    "reraNumber": "P02400009908",
+    "projectHighlights": [
+      "8 acres | 4 towers (G+29 to G+30 floors + 3 basements) | 724 homes (A: 244, B: 118, C: 118, D: 244)",
+      "Low density (~91 homes/acre) | 80% open space | ~60% corner units for superior light & cross-ventilation",
+      "3 BHK, 3 BHK + Study, 4 BHK & 4 BHK + Study + Maid Room layouts (2,290 – 4,100 sq.ft.)",
+      "Skydecks, expandable living spaces & 2:1 high-speed lift ratio",
+      "Tropical forest central courtyard designed by Iammies Landscapes + 50,000 sq.ft. 6-level (G+5) clubhouse",
+      "TG RERA No.: P02400009908 | Possession: Not available"
+    ],
+    "locationHighlights": [
+      "Gaganpahad, Rajendra Nagar on PVNR Expressway / Airport Highway (Opp. McDonald's, near MS Convention)",
+      "ORR Exit 16 (5 mins), PVNR Expressway (8 mins) & Upcoming Metro Station (5 mins)",
+      "Rajiv Gandhi International Airport (10 mins) & GMR Business Park (15 mins)",
+      "Gachibowli & Financial District (30 mins) | HITEC City & Mindspace SEZ (35 mins)"
+    ],
+    "nearbyLocations": [
+      "Prime Areas: ORR Exit 16 (5 min), PVNR Expressway (8 min), Rajiv Gandhi International Airport (10 min), Gachibowli (30 min), Financial District (30 min), HITEC City (35 min)",
+      "Schools: Rockwell International School (5 min), Edify World School (15 min), Greenwich Academy (15 min), Solitaire Global School (20 min), Basil Woods School (20 min), The Aga Khan Academy (25 min)",
+      "Hospitals: Trident Hospital (8 min), LVPEI Kismatpur (20 min), Zoi Hospital (20 min), Germanten Hospital (20 min), KIMS Hospital (30 min)",
+      "Key Landmarks: Upcoming Metro Station (5 min), GMR Business Park (15 min), Novotel Hotel (20 min), Mindspace SEZ (35 min), Sujana Forum Mall (45 min)"
+    ],
+    "locationFeatures": [
+      "Highway frontage: Direct PVNR Expressway / Airport Highway access with ORR Exit 16 just 5 minutes away",
+      "Airport next door: RGI Airport is 10 minutes away for effortless frequent travel",
+      "Upcoming metro & schools: Proposed metro station and Rockwell International School are 5 minutes away",
+      "Healthcare within reach: Trident Hospital is 8 minutes away, with LVPEI, Zoi & Germanten within 20 minutes",
+      "Seamless IT commute & calm living: 30 minutes to Gachibowli/Financial District amidst Rajendra Nagar greenery"
+    ],
+    "amenities": [
+      "Clubhouse (50,000 sq.ft., 6 Levels / G+5): Gym & Fitness Zone, Multipurpose Hall, Work-From-Home & Business Spaces, Leisure & Social Spaces (detailed level-by-level list Not available)",
+      "Courtyard & Tropical Forest: Sanctuary, Water Body with Sculpture, Meditation Pavilions, Palm Garden, Bamboo Grove, Frangipani Court & Zen Garden",
+      "Wellness & Mind: Reflexology Path, Scented/Herbal/Mystic Gardens, Tai Chi / Laughing Club / Yoga Lawn, Work From Nature, Quiet Corners & Power Pods",
+      "Sports & Fitness: Tennis Court, Pickleball Court, Half Basketball Court, Cricket Net, Rock Climbing, Calisthenics & Fitness Zone, Golf Putting, Jogging Track, Bicycle Track & Cycle Bay",
+      "Pools & Leisure: Adult Swimming Pool, Kids' Pool, Party Lawn, Open-Air Theatre, Amphitheatre, Multipurpose Lawn & Campscape Outdoor Picnic/Camping Area",
+      "Kids, Seniors & Community: Kids' & Toddlers' Play Areas, Senior Citizens' Activity Zone, Social Lounge Pods, Pet Park, Sculpture & Selfie Point, Peripheral Plantation, Grand Entry/Exit & Emergency Drop-Off"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "Type A · 3 BHK (East · Towers A & D #6, 7)",
+        "size": "2,290 sq.ft.",
+        "carpetArea": "East Facing",
+        "price": "Price on Request (Base @ ₹7,999/sft + extras)"
+      },
+      {
+        "configuration": "Type B · 3 BHK (West · Towers A & D #2, 3)",
+        "size": "2,290 sq.ft.",
+        "carpetArea": "West Facing",
+        "price": "Price on Request (Base @ ₹7,999/sft + extras)"
+      },
+      {
+        "configuration": "Type C1 · 3 BHK + Study (East · Towers A & D #5)",
+        "size": "2,785 sq.ft.",
+        "carpetArea": "East Facing",
+        "price": "Price on Request (Base @ ₹7,999/sft + extras)"
+      },
+      {
+        "configuration": "Type C · 3 BHK + Study (East · Towers A & D #8)",
+        "size": "2,790 sq.ft.",
+        "carpetArea": "East Facing",
+        "price": "Price on Request (Base @ ₹7,999/sft + extras)"
+      },
+      {
+        "configuration": "Type D · 3 BHK + Study (West · Towers A & D #1)",
+        "size": "2,820 sq.ft.",
+        "carpetArea": "West Facing",
+        "price": "Price on Request (Base @ ₹7,999/sft + extras)"
+      },
+      {
+        "configuration": "Type D1 · 3 BHK + Study (West · Towers A & D #4)",
+        "size": "2,875 sq.ft.",
+        "carpetArea": "West Facing",
+        "price": "Price on Request (Base @ ₹7,999/sft + extras)"
+      },
+      {
+        "configuration": "Type E1 · 4 BHK (East · Tower B #3)",
+        "size": "3,350 sq.ft.",
+        "carpetArea": "East Facing",
+        "price": "Price on Request (Base @ ₹8,199/sft + extras)"
+      },
+      {
+        "configuration": "Type F · 4 BHK (West · Tower C #1)",
+        "size": "3,355 sq.ft.",
+        "carpetArea": "West Facing",
+        "price": "Price on Request (Base @ ₹8,199/sft + extras)"
+      },
+      {
+        "configuration": "Type E · 4 BHK (East · Tower C #4)",
+        "size": "3,370 sq.ft.",
+        "carpetArea": "East Facing",
+        "price": "Price on Request (Base @ ₹8,199/sft + extras)"
+      },
+      {
+        "configuration": "Type F1 · 4 BHK (West · Tower B #2)",
+        "size": "3,445 sq.ft.",
+        "carpetArea": "West Facing",
+        "price": "Price on Request (Base @ ₹8,199/sft + extras)"
+      },
+      {
+        "configuration": "Type G1 · 4 BHK + Study + Maid (East · Tower C #3)",
+        "size": "4,010 sq.ft.",
+        "carpetArea": "East Facing",
+        "price": "Price on Request (Base @ ₹8,199/sft + extras)"
+      },
+      {
+        "configuration": "Type H1 · 4 BHK + Study + Maid (West · Tower C #2)",
+        "size": "4,015 sq.ft.",
+        "carpetArea": "West Facing",
+        "price": "Price on Request (Base @ ₹8,199/sft + extras)"
+      },
+      {
+        "configuration": "Type H · 4 BHK + Study + Maid (West · Tower B #1)",
+        "size": "4,020 sq.ft.",
+        "carpetArea": "West Facing",
+        "price": "Price on Request (Base @ ₹8,199/sft + extras)"
+      },
+      {
+        "configuration": "Type G · 4 BHK + Study + Maid (East · Tower B #4)",
+        "size": "4,100 sq.ft.",
+        "carpetArea": "East Facing",
+        "price": "Price on Request (Base @ ₹8,199/sft + extras)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Base Price & Floor / Facing Charges (Sep 2026 Sheet)",
+        "value": "Towers A & D: ₹7,999/sq.ft. | Towers B & C: ₹8,199/sq.ft. | Floor Rise (from 5th floor): ₹20/sft per floor | East Facing: ₹200/sft | Corner Unit: ₹200/sft"
+      },
+      {
+        "label": "Amenities, Parking, Corpus & Handover",
+        "value": "Clubhouse, Gym, Pool & Amenities: ₹300/sft | Car Parking (each): ₹3,00,000 | Corpus Fund: ₹75/sft | 2-Yr Maintenance (at handover): ₹120/sft + taxes | Documentation: ₹25,000 + taxes | GST & Registration: As applicable"
+      },
+      {
+        "label": "Transfer & Cancellation Policy",
+        "value": "Flat transfer allowed only 1 year after sale agreement @ ₹250/sft | Cancellation after sale agreement forfeits 10% of the flat's total cost"
+      },
+      {
+        "label": "Construction-Linked Payment Schedule (100%)",
+        "value": "Token: ₹5,00,000 | Booking (within 15 days of token): 10% | Sale Agreement (within 30 days of booking): 10% | Excavation: 10% | 2nd, 5th, 9th, 14th, 19th, 24th, 28th & 33rd Slabs: 7.5% each | Apartment Flooring: 5% | Handover: 5%"
+      },
+      {
+        "label": "Approvals & Possession",
+        "value": "TG RERA No.: P02400009908 | Possession date: Not available"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
   }
 ];

@@ -24,6 +24,10 @@ export const INITIAL_PROPERTIES: Property[] = NXZ_PROJECTS.map((p: NXZProject) =
   headline:
     p.propertyType === 'Commercial'
       ? `${p.name} — Prime Commercial Spaces in ${p.location}`
+      : p.propertyType === 'Plots'
+      ? `${p.name} — DTCP & RERA Approved Open Plots in ${p.location}`
+      : p.propertyType === 'Villas'
+      ? `${p.name} — Ultra-Luxury Villas in ${p.location}`
       : `${p.name} — Exclusive Luxury Living in ${p.location}`,
   description: p.description,
   reraNumber: p.reraNumber,

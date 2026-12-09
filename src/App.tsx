@@ -187,7 +187,9 @@ const MainAppContent: React.FC = () => {
               Verified Projects in Hyderabad
             </h2>
             <p className="text-xs sm:text-sm text-neutral-500 mt-1">
-              {filter.location === 'all'
+              {filter.propertyType === 'Plots' && filter.location === 'all'
+                ? 'Neemsboro plots (Rajadhani, Manavooru & Imperia) are on Mumbai Highway towards Zaheerabad; Urbanrise Galleria Gardens is on Bangalore Highway (NH-44).'
+                : filter.location === 'all'
                 ? 'Showing verified luxury developments across Hyderabad from nxzdigital.com'
                 : `Showing exclusive developments in ${filter.location}`}
             </p>

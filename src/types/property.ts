@@ -15,7 +15,13 @@ export type HyderabadLocation =
   | 'Adibatla'
   | 'Uppal'
   | 'Ghatkesar & Pocharam'
-  | 'RTC X Roads & Central Hyderabad';
+  | 'RTC X Roads & Central Hyderabad'
+  | 'Zaheerabad & NH-65 (Kohir X Roads)'
+  | 'Narayankhed & NH-161B'
+  | 'Shankarampet & NH-161 (Nanded Highway)'
+  | 'Shadnagar & NH-44 (Balanagar)'
+  | 'Kukatpally'
+  | 'Rajendra Nagar';
 
 export interface KeySpec {
   label: string;
