@@ -1,7 +1,11 @@
 import React from 'react';
 import { ShieldCheck, MessageSquare } from 'lucide-react';
 
-export const Footer: React.FC = () => {
+interface FooterProps {
+  onNavigateToProjectDetails?: () => void;
+}
+
+export const Footer: React.FC<FooterProps> = ({ onNavigateToProjectDetails }) => {
   return (
     <footer className="w-full bg-neutral-950 text-neutral-400 border-t border-neutral-800 text-xs">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
@@ -36,6 +40,20 @@ export const Footer: React.FC = () => {
               <li>
                 <a href="#properties" className="hover:text-white transition-colors">
                   All Projects
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/project-details"
+                  onClick={(e) => {
+                    if (onNavigateToProjectDetails) {
+                      e.preventDefault();
+                      onNavigateToProjectDetails();
+                    }
+                  }}
+                  className="hover:text-white transition-colors"
+                >
+                  Project Details Sheet
                 </a>
               </li>
               <li>

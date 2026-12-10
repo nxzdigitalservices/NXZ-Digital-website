@@ -8,6 +8,7 @@ import { EMICalculator } from './components/EMICalculator';
 import { FAQSection } from './components/FAQSection';
 import { Footer } from './components/Footer';
 import { ProjectDetailPage } from './components/ProjectDetailPage';
+import { ProjectDetailsSheetPage } from './components/ProjectDetailsSheetPage';
 import { CompareModal } from './components/CompareModal';
 import { MobileQuickBar } from './components/MobileQuickBar';
 import { FilterState, Property } from './types/property';
@@ -43,15 +44,23 @@ const MainAppContent: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const navigateToProjectDetails = () => {
+    window.history.pushState(null, '', '/project-details');
+    setCurrentSlug('project-details');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const isProjectDetailsPage = currentSlug.toLowerCase() === 'project-details';
+
   // Check if current URL matches any project slug
   const activeProject = useMemo(() => {
-    if (!currentSlug) return null;
+    if (!currentSlug || isProjectDetailsPage) return null;
     const normalized = currentSlug.toLowerCase();
     const targetSlug = normalized === 'godrej-brooklyn-heights' ? 'godrej-brooklyn-avenue' : normalized;
     return properties.find(
       (p) => p.slug.toLowerCase() === targetSlug || p.id.toLowerCase() === targetSlug
     ) || null;
-  }, [currentSlug, properties]);
+  }, [currentSlug, isProjectDetailsPage, properties]);
 
   // Filters State for Homepage
   const [filter, setFilter] = useState<FilterState>({
@@ -141,11 +150,45 @@ const MainAppContent: React.FC = () => {
     }
   };
 
+  // If viewing the master Project Details Google Sheets page (/project-details)
+  if (isProjectDetailsPage) {
+    return (
+      <div className="min-h-screen flex flex-col bg-neutral-50 text-neutral-900 pb-24 md:pb-0 overflow-x-clip">
+        <Navbar
+          onNavigateToHome={navigateToHome}
+          onNavigateToProjectDetails={navigateToProjectDetails}
+          isProjectPage={true}
+          isProjectDetailsPage={true}
+        />
+
+        <main className="flex-1">
+          <ProjectDetailsSheetPage
+            onBackToHome={navigateToHome}
+            onNavigateToProject={navigateToProject}
+          />
+        </main>
+
+        <Footer onNavigateToProjectDetails={navigateToProjectDetails} />
+        <CompareModal onNavigateToProject={navigateToProject} />
+        <MobileQuickBar
+          onNavigateToHome={navigateToHome}
+          onNavigateToProjectDetails={navigateToProjectDetails}
+          isProjectPage={true}
+          isProjectDetailsPage={true}
+        />
+      </div>
+    );
+  }
+
   // If viewing a single project page (e.g. /msn-neopolis, /godrej-epoque)
   if (activeProject) {
     return (
       <div className="min-h-screen flex flex-col bg-neutral-50 text-neutral-900 pb-24 md:pb-0 overflow-x-clip">
-        <Navbar onNavigateToHome={navigateToHome} isProjectPage={true} />
+        <Navbar
+          onNavigateToHome={navigateToHome}
+          onNavigateToProjectDetails={navigateToProjectDetails}
+          isProjectPage={true}
+        />
 
         <main className="flex-1">
           <ProjectDetailPage
@@ -155,9 +198,13 @@ const MainAppContent: React.FC = () => {
           />
         </main>
 
-        <Footer />
+        <Footer onNavigateToProjectDetails={navigateToProjectDetails} />
         <CompareModal onNavigateToProject={navigateToProject} />
-        <MobileQuickBar onNavigateToHome={navigateToHome} isProjectPage={true} />
+        <MobileQuickBar
+          onNavigateToHome={navigateToHome}
+          onNavigateToProjectDetails={navigateToProjectDetails}
+          isProjectPage={true}
+        />
       </div>
     );
   }
@@ -166,7 +213,11 @@ const MainAppContent: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col bg-neutral-50 text-neutral-900 pb-24 md:pb-0 overflow-x-clip">
       {/* 3-Zone Top Bar Navigation */}
-      <Navbar onNavigateToHome={navigateToHome} isProjectPage={false} />
+      <Navbar
+        onNavigateToHome={navigateToHome}
+        onNavigateToProjectDetails={navigateToProjectDetails}
+        isProjectPage={false}
+      />
 
       {/* Hero Section */}
       <Hero onExploreClick={scrollToProperties} />
@@ -246,13 +297,17 @@ const MainAppContent: React.FC = () => {
       <FAQSection />
 
       {/* Legal & Compliance Footer */}
-      <Footer />
+      <Footer onNavigateToProjectDetails={navigateToProjectDetails} />
 
       {/* Modals & Overlays */}
       <CompareModal onNavigateToProject={navigateToProject} />
 
       {/* Mobile Sticky Quick Navigation */}
-      <MobileQuickBar onNavigateToHome={navigateToHome} isProjectPage={false} />
+      <MobileQuickBar
+        onNavigateToHome={navigateToHome}
+        onNavigateToProjectDetails={navigateToProjectDetails}
+        isProjectPage={false}
+      />
     </div>
   );
 };

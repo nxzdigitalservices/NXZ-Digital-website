@@ -4,10 +4,17 @@ import { useProperties } from '../context/PropertyContext';
 
 interface NavbarProps {
   onNavigateToHome?: () => void;
+  onNavigateToProjectDetails?: () => void;
   isProjectPage?: boolean;
+  isProjectDetailsPage?: boolean;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ onNavigateToHome, isProjectPage }) => {
+export const Navbar: React.FC<NavbarProps> = ({
+  onNavigateToHome,
+  onNavigateToProjectDetails,
+  isProjectPage,
+  isProjectDetailsPage,
+}) => {
   const { comparisonList, setIsCompareModalOpen } = useProperties();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -62,7 +69,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigateToHome, isProjectPage 
             </div>
           </a>
 
-          {/* Zone 2: 3–4 concise single-line nav links with hover underlines */}
+          {/* Zone 2: 4 concise single-line nav links with hover underlines */}
           <nav className="hidden lg:flex items-center gap-7 text-sm font-medium text-neutral-600">
             <button
               onClick={() => handleNavClick('#properties')}
@@ -70,6 +77,23 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigateToHome, isProjectPage 
             >
               All Projects
             </button>
+            <a
+              href="/project-details"
+              onClick={(e) => {
+                e.preventDefault();
+                setMobileMenuOpen(false);
+                if (onNavigateToProjectDetails) {
+                  onNavigateToProjectDetails();
+                } else {
+                  window.location.href = '/project-details';
+                }
+              }}
+              className={`hover:text-neutral-900 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                isProjectDetailsPage ? 'text-amber-700 font-bold' : ''
+              }`}
+            >
+              Project Details
+            </a>
             <button
               onClick={() => handleNavClick('#emi-calc')}
               className="hover:text-neutral-900 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
@@ -132,6 +156,23 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigateToHome, isProjectPage 
               >
                 All Projects
               </button>
+              <a
+                href="/project-details"
+                onClick={(e) => {
+                  e.preventDefault();
+                  setMobileMenuOpen(false);
+                  if (onNavigateToProjectDetails) {
+                    onNavigateToProjectDetails();
+                  } else {
+                    window.location.href = '/project-details';
+                  }
+                }}
+                className={`text-left px-3 py-2 rounded-md hover:bg-neutral-100 transition-colors ${
+                  isProjectDetailsPage ? 'bg-amber-50 text-amber-800 font-bold' : ''
+                }`}
+              >
+                Project Details
+              </a>
               <button
                 onClick={() => handleNavClick('#emi-calc')}
                 className="text-left px-3 py-2 rounded-md hover:bg-neutral-100 transition-colors"
