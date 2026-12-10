@@ -11,7 +11,6 @@ export type HyderabadLocation =
   | 'Bachupally'
   | 'Kompally'
   | 'Tukkuguda'
-  | 'Shamshabad & Maheshwaram'
   | 'Adibatla'
   | 'Uppal'
   | 'Ghatkesar & Pocharam'

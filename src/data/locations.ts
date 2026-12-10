@@ -84,15 +84,6 @@ export const HYDERABAD_LOCATIONS: LocationInfo[] = [
     growthScore: 'High Plotting Appreciation',
   },
   {
-    id: 'Shamshabad & Maheshwaram',
-    name: 'Shamshabad & Maheshwaram',
-    tagline: 'Aviation and aerospace hub with vast plotted layouts and luxury ranch villas',
-    distanceToFinancialDistrict: '25 Mins',
-    distanceToAirport: '5 - 10 Mins',
-    keyHighlights: ['Aerospace SEZ & Electronic Park', 'Proposed Hyderabad Airport Metro Express', 'High-return plotting investments', 'Rapid industrial & institutional expansion'],
-    growthScore: 'Strategic Investment',
-  },
-  {
     id: 'Adibatla',
     name: 'Adibatla',
     tagline: 'Hyderabad’s premier aerospace & defence corridor hosting Tata Boeing & TCS',

@@ -94,7 +94,9 @@ const MainAppContent: React.FC = () => {
 
         // Location Filter
         if (filter.location !== 'all') {
-          if (p.location.toLowerCase() !== filter.location.toLowerCase()) {
+          const propLoc = p.location.toLowerCase();
+          const selectedLoc = filter.location.toLowerCase();
+          if (propLoc !== selectedLoc && !propLoc.includes(selectedLoc)) {
             return false;
           }
         }

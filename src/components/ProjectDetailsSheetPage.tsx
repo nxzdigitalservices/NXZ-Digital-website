@@ -323,8 +323,8 @@ export const ProjectDetailsSheetPage: React.FC<ProjectDetailsSheetPageProps> = (
                     <div key={project.id} className="p-4 bg-white space-y-3">
                       <div className="flex items-start justify-between gap-3">
                         <div className="min-w-0">
-                          <div className="text-[11px] font-mono text-neutral-500">
-                            Row {idx + 1} · {project.location}
+                          <div className="text-[11px] font-mono font-medium text-neutral-500">
+                            {idx + 1}
                           </div>
                           <h3 className="font-display text-sm font-bold text-neutral-950 leading-snug">
                             {project.name}
