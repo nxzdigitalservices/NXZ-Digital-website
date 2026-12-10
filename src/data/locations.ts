@@ -182,4 +182,22 @@ export const HYDERABAD_LOCATIONS: LocationInfo[] = [
     keyHighlights: ['Direct PVNR Expressway / Airport Highway frontage', 'ORR Exit 16 just 5 mins away & upcoming metro 5 mins', 'Lush green residential alternative 30 mins from Gachibowli & Financial District', 'Near Rockwell Int’l School (5 mins), Trident Hospital (8 mins) & GMR Business Park (15 mins)'],
     growthScore: 'Airport & PVNR Luxury Corridor',
   },
+  {
+    id: 'Shankarpally',
+    name: 'Shankarpally',
+    tagline: 'West Hyderabad HMDA Master Plan 2031 Residential Zone-I villa belt linked by 4-lane Kokapet–Mokila road',
+    distanceToFinancialDistrict: '30 Mins via Mokila & Kokapet',
+    distanceToAirport: '40 Mins via ORR',
+    keyHighlights: ['Completed 4-lane Shankarpally–Mokila–Kokapet road', '10 mins to Bombay Highway & 20 mins to ORR', '25 mins to Neopolis SEZ & Kokapet', 'Near Indus Int’l School (15 mins), IIT Hyderabad & IBS/IFHE (20 mins)'],
+    growthScore: 'Low-Density Villa Growth Zone',
+  },
+  {
+    id: 'Patancheru (ORR Exit 3 · Muthangi)',
+    name: 'Patancheru (ORR Exit 3 · Muthangi)',
+    tagline: 'West Hyderabad NH-65 Mumbai Highway growth hub right next to ORR Exit 3 Muthangi Junction',
+    distanceToFinancialDistrict: '20 km via ORR',
+    distanceToAirport: '48 km via ORR',
+    keyHighlights: ['ORR Exit 3 Muthangi Junction at doorstep', 'Direct NH-65 Mumbai Highway frontage', 'CANDIIDUS Int’l School (0.5 km) & PIMS Hospital (1.5 km)', 'Near Sandvik, Amazon sort centre & industrial corridor'],
+    growthScore: 'Ready & Growth Highway Corridor',
+  },
 ];

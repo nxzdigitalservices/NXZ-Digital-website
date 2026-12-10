@@ -21,7 +21,9 @@ export type HyderabadLocation =
   | 'Shankarampet & NH-161 (Nanded Highway)'
   | 'Shadnagar & NH-44 (Balanagar)'
   | 'Kukatpally'
-  | 'Rajendra Nagar';
+  | 'Rajendra Nagar'
+  | 'Shankarpally'
+  | 'Patancheru (ORR Exit 3 · Muthangi)';
 
 export interface KeySpec {
   label: string;

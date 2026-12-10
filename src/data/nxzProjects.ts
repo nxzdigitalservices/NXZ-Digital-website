@@ -4064,5 +4064,441 @@ export const NXZ_PROJECTS: NXZProject[] = [
     ],
     "planDiagrams": [],
     "driveDocuments": []
+  },
+  {
+    "id": "the-roots-by-ramky",
+    "slug": "the-roots-by-ramky",
+    "name": "The Roots by Ramky",
+    "tagline": "Where Life Finds Its Roots",
+    "developerName": "Ramky Estates & Farms",
+    "location": "Shankarpally",
+    "specificAddress": "Shankarpally (HMDA Master Plan 2031 Residential Zone-I), West Hyderabad",
+    "propertyType": "Villas",
+    "configurations": [
+      "4 BHK",
+      "4 BHK + AV Room (G+2 Villas)"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 276,
+    "avgPricePerSqFt": "₹8,699/sq.ft. ++ (Pre-Launch Base Price)",
+    "areaRange": "3,175 – 4,630 sq.ft. (275 & 336 sq.yd. Plots)",
+    "carpetAreaRange": "G + 2 Floors (Exact per-plot SBA & floor plans: Not available)",
+    "statusBadge": "Pre-Launch",
+    "statusType": "upcoming",
+    "possessionYear": "Not available",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/the-roots-by-ramky/1.jpg",
+    "gallery": [
+      "/projects/the-roots-by-ramky/1.jpg"
+    ],
+    "description": "The Roots by Ramky Estates is a low-density gated villa community in Shankarpally, West Hyderabad. Spanning 17 acres amidst more than 100 mature trees, the enclave comprises just 138 G+2 villas on 275 and 336 sq.yd. plots with built-up areas from 3,175 to 4,630 sq.ft., designed in 4-bedroom and 4-bedroom + AV (home theatre) room layouts across East and West facings.\n\nResidents enjoy a 26,000 sq.ft. clubhouse, 30+ lifestyle amenities, 10 m wide internal roads, a 3 m wide tree-lined walking track, EV charging provision in every villa, 100% DG power backup, STP, WTP, and rainwater harvesting. Located in the HMDA Master Plan 2031 Residential Zone-I expansion area with direct connectivity to Kokapet via the completed 4-lane Shankarpally–Mokila–Kokapet road (and proposed 6-lane CBIT–Shankarpally road and MMTS expansion), it is backed by Ramky Estates & Farms' nearly three decades of experience, 10 million+ sq.ft. delivered, and 9,500+ happy families.",
+    "reraNumber": "P02400011108",
+    "projectHighlights": [
+      "17 acres | Only 138 G+2 luxury villas surrounded by 100+ mature trees",
+      "275 & 336 sq.yd. plots | Built-up area: 3,175 – 4,630 sq.ft. | East & West facings",
+      "4 bedrooms or 4 bedrooms + AV (home theatre) room layouts",
+      "26,000 sq.ft. clubhouse & 30+ lifestyle amenities",
+      "10 m wide internal roads & 3 m wide tree-lined walking track",
+      "EV charging provision in every villa, 100% DG backup, STP, WTP & rainwater harvesting",
+      "Pre-launch price: ₹8,699/sq.ft. ++ | TG RERA No.: P02400011108 | Possession: Not available"
+    ],
+    "locationHighlights": [
+      "Shankarpally, West Hyderabad — HMDA Master Plan 2031 Residential Zone-I expansion area",
+      "Connected to Kokapet via completed 4-lane Shankarpally–Mokila–Kokapet road",
+      "Proposed 6-lane CBIT–Shankarpally road & MMTS rail expansion",
+      "Bombay Highway 10 mins | Outer Ring Road (ORR) 20 mins",
+      "Neopolis SEZ & Kokapet 25 mins | Financial District 30 mins | Hospitals within 2–5 mins"
+    ],
+    "nearbyLocations": [
+      "Connectivity: Bombay Highway (10 min), Mokila (15 min), Outer Ring Road / ORR (20 min), Neopolis SEZ (25 min), Kokapet (25 min), Financial District (30 min), Gachibowli (35 min), Rajiv Gandhi International Airport (40 min)",
+      "Education: Narayana e-Techno School (10 min), Indus International School (15 min), IIT Hyderabad (20 min), IBS / IFHE (20 min)",
+      "Healthcare: Hospitals (2–5 min — specific hospital names Not available)"
+    ],
+    "locationFeatures": [
+      "Planned growth zone: Shankarpally sits in the HMDA Master Plan 2031 Residential Zone-I expansion area",
+      "Direct link to Kokapet: Completed 4-lane Shankarpally–Mokila–Kokapet road offers a straight run to Kokapet & Financial District",
+      "Future connectivity: Proposed 6-lane CBIT–Shankarpally road and MMTS rail expansion",
+      "Education hub: Indus International School (15 min), IIT Hyderabad & IBS/IFHE (20 min)",
+      "Green, low-density living: 138 villas across 17 acres with 100+ mature trees",
+      "Early-entry value: Pre-launch rate of ₹8,699/sq.ft. ++ in a fast-growing West Hyderabad villa corridor"
+    ],
+    "amenities": [
+      "Clubhouse (26,000 sq.ft.): Swimming Pool, Gym, Squash Court, Futsal Court, Spa & Salon, Business Lounge, Preview Theatre, Guest Rooms & more (full list Not available)",
+      "Outdoor Amenities (30+): Mini Golf, Cricket Nets, Rock Climbing, Amphitheatre, Pet Park, Fruit Forest, Meditation Grove, 3 m Wide Tree-Lined Walking Track & more (full list Not available)",
+      "Infrastructure: 10 m Wide Internal Roads, EV Charging Provision in Every Villa, 100% DG Power Backup, Sewage Treatment Plant (STP), Water Treatment Plant (WTP) & Rainwater Harvesting"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "G+2 Villa · 275 sq.yd. Plot (4 Bed / 4 Bed + AV Room)",
+        "size": "3,175 – 4,630 sq.ft. (range across both plots)",
+        "carpetArea": "East / West Facing (Floor plans: Not available)",
+        "price": "Price on Request (Pre-launch @ ₹8,699/sft ++)"
+      },
+      {
+        "configuration": "G+2 Villa · 336 sq.yd. Plot (4 Bed / 4 Bed + AV Room)",
+        "size": "3,175 – 4,630 sq.ft. (range across both plots)",
+        "carpetArea": "East / West Facing (Floor plans: Not available)",
+        "price": "Price on Request (Pre-launch @ ₹8,699/sft ++)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Pre-Launch Base & Facing Charges",
+        "value": "Base Price (Pre-Launch): ₹8,699/sq.ft. ++ | North-East Facing: ₹450/sft | East Facing: ₹300/sft | Corner Villa: ₹200/sft"
+      },
+      {
+        "label": "Clubhouse, Corpus, Maintenance & Docs",
+        "value": "Clubhouse, Gym, Swimming Pool & Amenities: ₹400/sft | Corpus Fund: ₹50/sft | 2-Yr Maintenance (at handover): ₹120/sft + taxes | Documentation: ₹25,000 + taxes | GST & Registration: As applicable"
+      },
+      {
+        "label": "Transfer, Booking & Cancellation Policy",
+        "value": "Booking advance is non-refundable | Villa transfer allowed only 1 year after sale agreement @ ₹250/sft | Cancellation after sale agreement forfeits 10% of total cost"
+      },
+      {
+        "label": "10-Stage Payment Schedule (100%)",
+        "value": "Token: ₹5,00,000 | Booking (within 15 days, less token): 10% | Sale Agreement (within 30 days of booking): 10% | Foundation: 10% | 1st Floor Slab: 20% | 2nd Floor Slab: 20% | Brick/Block Work: 15% | MEP & Final Painting: 5% | Flooring: 5% | Handover: 5%"
+      },
+      {
+        "label": "Approvals & Unavailable Details",
+        "value": "TG RERA No.: P02400011108 | Possession date, exact built-up area per plot size, detailed floor plans & full amenity list: Not available"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "bhanodayas-crystal",
+    "slug": "bhanodayas-crystal",
+    "name": "Bhanodaya's Crystal",
+    "tagline": "Luxury 2 & 3 BHK Gated Residences Beside Urban Forest",
+    "developerName": "Bhanodaya Constructions Pvt. Ltd.",
+    "location": "Kompally",
+    "specificAddress": "Gundlapochampally / Maisammaguda (Opposite Malla Reddy University), Near Kompally, North Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "2 BHK",
+      "3 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 80,
+    "avgPricePerSqFt": "Not available (Contact agent for current rate sheet)",
+    "areaRange": "1,319 – 1,825 sq.ft.",
+    "carpetAreaRange": "From ~832 sq.ft. (varies by unit plan)",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "2026 – 2028 (Phased by tower)",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/bhanodayas-crystal/1.jpg",
+    "gallery": [
+      "/projects/bhanodayas-crystal/1.jpg"
+    ],
+    "description": "Bhanodaya's Crystal is a luxury high-rise gated residential community developed by Bhanodaya Constructions Pvt. Ltd. (in collaboration with the Neemsboro Group) in the Gundlapochampally / Maisammaguda corridor near Kompally, North Hyderabad, directly opposite Malla Reddy University and adjacent to expansive urban forest land.\n\nSpanning roughly 9.5 acres with abundant landscaped open spaces, the community comprises 6 residential towers (Ground/Stilt + 14 to 15 floors, ~1,170 planned apartments) offering spacious East- and West-facing 2 BHK (~1,319–1,320 sq.ft.) and 3 BHK (1,515–1,825 sq.ft.) homes featuring extended balconies, cross-ventilation, vitrified tile flooring, UPVC windows, and EV charging readiness. Residents benefit from a grand 50,000+ sq.ft. clubhouse and 100+ lifestyle amenities, including swimming and kids' pools, indoor games, mini-theatre, multi-sport courts, supermarket space, healthcare provisions, and a dedicated residential ambulance service, just ~10 minutes from Nehru ORR Exits 5 & 6.",
+    "reraNumber": "P02200007335",
+    "projectHighlights": [
+      "~9.5 acres | 6 residential towers (Stilt / G + 14/15 floors) | ~1,170 planned homes",
+      "Developed by Bhanodaya Constructions Pvt. Ltd. in collaboration with the Neemsboro Group",
+      "2 BHK (~1,319 – 1,320 sq.ft.) & 3 BHK (1,515 – 1,825 sq.ft.) in East & West facings",
+      "50,000+ sq.ft. grand clubhouse with 100+ lifestyle & wellness amenities",
+      "Extended balconies, cross-ventilation, double-charged vitrified flooring & large UPVC windows",
+      "EV charging stations, on-site supermarket, healthcare clinic & dedicated residential ambulance service",
+      "HMDA Approved | TS RERA No.: P02200007335 | Opposite Malla Reddy University & next to urban forest"
+    ],
+    "locationHighlights": [
+      "Gundlapochampally / Maisammaguda near Kompally, right opposite Malla Reddy University",
+      "Adjacent to lush urban forest land off the Kompally–Medchal Highway corridor",
+      "~10 minutes from Nehru Outer Ring Road (ORR Exits 5 & 6) connecting HITEC City, Gachibowli & RGIA Airport",
+      "Close to Kompally's established schools, multi-specialty hospitals & retail hubs"
+    ],
+    "nearbyLocations": [
+      "Education: Malla Reddy University (Opposite the project) & Kompally international schools (Nearby)",
+      "Connectivity: Medchal / Kompally Main Road Corridor (Nearby) & Nehru ORR Exits 5 & 6 (~10 min)",
+      "Employment & Travel: HITEC City, Gachibowli & RGI Airport (Accessible via ORR Exits 5 & 6)"
+    ],
+    "locationFeatures": [
+      "Green forest adjacency: Located right next to expansive urban forest land for cleaner air & open views",
+      "Education doorstep: Directly opposite Malla Reddy University with Kompally schools nearby",
+      "Rapid ORR connectivity: ~10 minutes from ORR Exits 5 & 6 for smooth airport & IT corridor commutes",
+      "Complete community ecosystem: On-site supermarket, healthcare facility, EV charging & dedicated ambulance"
+    ],
+    "amenities": [
+      "Grand Clubhouse (50,000+ sq.ft.): Swimming Pool, Kids' Pool, Gymnasium, Spa & Sauna, Mini-Theatre, Multipurpose Hall & Indoor Games",
+      "Outdoor Sports & Fitness: Squash Court, Badminton Court, Basketball Court, Cricket Pitch, Jogging & Cycling Tracks",
+      "Nature & Wellness: Landscaped Central Gardens, Yoga & Meditation Zones & Children's Play Parks",
+      "Community Conveniences: On-Site Supermarket Space, Healthcare Facility, Dedicated Residential Ambulance, EV Charging Stations, Visitor Parking, High-Speed Lifts, Power Backup & 24/7 CCTV Security"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "2 BHK (East / West Facing)",
+        "size": "1,319 – 1,320 sq.ft.",
+        "carpetArea": "~832 sq.ft. carpet",
+        "price": "Price on Request (Contact agent for live price)"
+      },
+      {
+        "configuration": "3 BHK Compact (East / West Facing)",
+        "size": "1,515 sq.ft.",
+        "carpetArea": "Varies by tower & facing",
+        "price": "Price on Request (Contact agent for live price)"
+      },
+      {
+        "configuration": "3 BHK Classic (East / West Facing)",
+        "size": "1,630 sq.ft.",
+        "carpetArea": "Varies by tower & facing",
+        "price": "Price on Request (Contact agent for live price)"
+      },
+      {
+        "configuration": "3 BHK Large (East / West Facing)",
+        "size": "1,790 – 1,825 sq.ft.",
+        "carpetArea": "Varies by tower & facing",
+        "price": "Price on Request (Contact agent for live price)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Price Sheet & Rate Per Sq.Ft.",
+        "value": "Base rate per sq.ft., floor-rise charges, extra charges & payment schedule: Not available (Contact our agent for the active developer price sheet and inventory)"
+      },
+      {
+        "label": "Approvals & Possession",
+        "value": "HMDA Approved | TS RERA No.: P02200007335 | Phased possession slated across late 2026 – 2028 depending on tower block"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "ramky-one-genext-towers",
+    "slug": "ramky-one-genext-towers",
+    "name": "Ramky One Genext Towers",
+    "tagline": "Modern Gated High-Rise Living in Uppal, East Hyderabad",
+    "developerName": "Ramky Estates",
+    "location": "Uppal",
+    "specificAddress": "Uppal / Habsiguda Corridor (Near Uppal Metro & NSL Arena), East Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "2 BHK",
+      "2.5 BHK",
+      "3 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 95,
+    "avgPricePerSqFt": "Not available (Contact agent for live price sheet)",
+    "areaRange": "1,310 – 1,860 sq.ft.",
+    "carpetAreaRange": "Varies by unit plan",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "2026 – July 2028 (Phased / RERA timeline)",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/ramky-one-genext-towers/1.jpg",
+    "gallery": [
+      "/projects/ramky-one-genext-towers/1.jpg"
+    ],
+    "description": "Ramky One Genext Towers is an upscale gated residential community by Ramky Estates in East Hyderabad's Uppal–Habsiguda corridor. Spanning approximately 5.7 acres, the development comprises 4 contemporary residential towers structured across 2 Basements + Ground + 14 Floors (596 apartments in total) paired with a standalone G+3 clubhouse.\n\nDesigned for abundant daylight and everyday practicality, homes come in 2 BHK (~1,310 sq.ft.), 2.5 BHK (~1,505 sq.ft.), and 3 BHK (1,505 – 1,860 sq.ft.) layouts complemented by 30+ lifestyle amenities — including a swimming pool with toddler pool, AC gymnasium, indoor games and badminton court, landscaped gardens, jogging and cycling avenues, piped gas provision, high-speed automatic lifts, power backup, and 24/7 CCTV-monitored security — with seamless access to the Blue Line Metro, Inner Ring Road, and IT hubs along Uppal.",
+    "reraNumber": "P02200004880",
+    "projectHighlights": [
+      "~5.7 acres | 4 residential towers (2B + G + 14 floors) | 596 apartments",
+      "2 BHK (~1,310 sq.ft.), 2.5 BHK (~1,505 sq.ft.) & 3 BHK (1,505 – 1,860 sq.ft.) layouts",
+      "Standalone G + 3 clubhouse & 30+ indoor and outdoor lifestyle amenities",
+      "High-speed automatic lifts, piped gas provision, dedicated car parking & 100% common-area power backup",
+      "24/7 manned entry/exit security with intercom & CCTV surveillance",
+      "TS RERA No.: P02200004880 | Possession: 2026 – July 2028 (phased / RERA timeline)"
+    ],
+    "locationHighlights": [
+      "Prime Uppal / Habsiguda corridor in East Hyderabad near NSL Arena SEZ",
+      "Convenient access to Uppal & Habsiguda Blue Line Metro stations",
+      "Direct road connectivity via Inner Ring Road & Warangal Highway (NH-163)",
+      "Close to Rajiv Gandhi International Cricket Stadium, Genpact & established hospitals/schools"
+    ],
+    "nearbyLocations": [
+      "Connectivity: Uppal Metro Station & Habsiguda Metro (Blue Line corridor), Inner Ring Road & Warangal Highway (NH-163)",
+      "IT & Commercial: NSL Arena IT SEZ, Genpact & Uppal commercial belt",
+      "Landmarks: Rajiv Gandhi International Cricket Stadium, Habsiguda & Nacharam educational/healthcare hubs"
+    ],
+    "locationFeatures": [
+      "Metro-connected East Hyderabad hub: Quick access to Blue Line Metro stations for cross-city commutes",
+      "Work-live convenience: Proximity to NSL Arena IT SEZ, Genpact & Uppal commercial corridor",
+      "Self-contained gated living: Standalone G+3 clubhouse, 30+ amenities & landscaped gardens within 5.7 acres",
+      "Trusted Ramky Estates execution with nearly three decades of regional delivery track record"
+    ],
+    "amenities": [
+      "Standalone G + 3 Clubhouse: Swimming Pool, Toddler Pool, Air-Conditioned Gymnasium, Indoor Games & Badminton Court",
+      "Outdoor & Wellness: Landscaped Gardens, Open Green Spaces, Children's Play Area & Yoga / Meditation Zone",
+      "Utilities & Security: High-Speed Automatic Lifts, Piped Gas Provision, Dedicated Car Parking, Power Backup, Intercom, CCTV & 24/7 Manned Security"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "2 BHK",
+        "size": "1,310 sq.ft.",
+        "carpetArea": "Varies by tower & unit plan",
+        "price": "Price on Request (Contact agent for live price)"
+      },
+      {
+        "configuration": "2.5 BHK (Convertible)",
+        "size": "1,505 sq.ft.",
+        "carpetArea": "Varies by tower & unit plan",
+        "price": "Price on Request (Contact agent for live price)"
+      },
+      {
+        "configuration": "3 BHK",
+        "size": "1,505 – 1,860 sq.ft.",
+        "carpetArea": "Varies by tower & unit plan",
+        "price": "Price on Request (Contact agent for live price)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Price Sheet & Rate Per Sq.Ft.",
+        "value": "Base rate per sq.ft., floor-rise, extra charges & payment schedule: Not available (Contact our agent for the live developer price sheet and unit availability)"
+      },
+      {
+        "label": "Approvals & Possession Timeline",
+        "value": "TS RERA No.: P02200004880 | Construction milestones targeting 2026 with RERA completion timeline up to July 2028"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "ramky-one-symphony",
+    "slug": "ramky-one-symphony",
+    "name": "Ramky One Symphony",
+    "tagline": "Live A Lot More",
+    "developerName": "Ramky Estates & Farms",
+    "location": "Patancheru (ORR Exit 3 · Muthangi)",
+    "specificAddress": "Mumbai Highway (NH-65), Next to ORR Exit 3 (Muthangi Junction), Patancheru, West Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "2 BHK",
+      "2 BHK + Study",
+      "3 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 93,
+    "avgPricePerSqFt": "Phase 1 Ready: ₹8,899/sq.ft. | Phase 2: ₹8,599/sq.ft. (Box)",
+    "areaRange": "1,040 – 1,585 sq.ft.",
+    "carpetAreaRange": "658 – 1,023 sq.ft. carpet (balcony & utility extra)",
+    "statusBadge": "Phase 1 Ready · Phase 2 Ongoing",
+    "statusType": "ready",
+    "possessionYear": "Phase 1 Ready | Phase 2: Dec 2026 – Jun 2027",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/ramky-one-symphony/1.jpg",
+    "gallery": [
+      "/projects/ramky-one-symphony/1.jpg"
+    ],
+    "description": "Ramky One Symphony is a 13.8-acre gated apartment community by Ramky Estates & Farms at Patancheru, West Hyderabad, situated on the Mumbai Highway (NH-65) right beside ORR Exit 3 (Muthangi Junction). Planned across 9 towers rising G+14 floors with 75% open space, the development brings together a Miyawaki forest, central courtyard, assisted living tower for seniors, spacious clubhouse, and 45+ lifestyle amenities designed by Genesis Planners (Architect), DesignTree Service Consultants (Structural & MEP), and Iammies Landscapes.\n\nEast- and West-facing residences span 1,040 to 1,585 sq.ft. across 2 BHK, 2 BHK + Study, 3 BHK (2T), and 3 BHK (3T) plans with RCC shear-wall construction, 100% DG backup for common areas plus 750 W per flat, WTP with softener, STP recycled water, solar fencing, boom barriers, CCTV, and garbage chutes in every block. Phase 1 (Blocks A, B, G, H & I) is 100% complete and ready to move in, while Phase 2 (Blocks C, D, E & F) is 80–95% complete with possession from December 2026 to June 2027 (+6 months grace).",
+    "reraNumber": "P01100003145",
+    "projectHighlights": [
+      "13.8 acres | 9 towers (G+14 floors) | 75% open space | Miyawaki forest & central courtyard",
+      "Phase 1 (Blocks A, B, G, H, I): 100% complete & ready to move in | Phase 2 (C, D, E, F): 80–95% complete",
+      "2 BHK, 2 BHK + Study, 3 BHK (2T) & 3 BHK (3T) residences (1,040 – 1,585 sq.ft.) in East & West facings",
+      "Assisted living tower for seniors, spacious clubhouse & 45+ indoor/outdoor amenities",
+      "RCC shear-wall build, garbage chute per block, WTP w/ softener, STP recycling & 750 W flat DG backup",
+      "Solar fencing, boom barriers & CCTV | Consultants: Genesis Planners, DesignTree & Iammies Landscapes",
+      "TS RERA No.: P01100003145 | Handover Phase 2: Dec 2026 – Jun 2027 (+6 months grace)"
+    ],
+    "locationHighlights": [
+      "On Mumbai Highway (NH-65), next to ORR Exit 3 (Muthangi Junction) in Patancheru",
+      "CANDIIDUS International School (0.5 km) & PIMS Hospital (1.5 km)",
+      "Metro station & Financial District / Nanakramguda (20 km) | HITEC City (25 km)",
+      "Close to Sandvik, Amazon HYDF sort centre, GVK Novopan, Nuvoco Vistas & D-Mart warehouses | RGIA Airport (48 km)"
+    ],
+    "nearbyLocations": [
+      "Education: CANDIIDUS International School (0.5 km), Narayana IIT Academy (5.8 km), The Gaudium School (7.3 km)",
+      "Healthcare: PIMS / Padmavathi Institute of Medical Sciences (1.5 km), SVS Hospital (4.4 km), Max Care Hospital (5.0 km), ORR Emergency Trauma Centre (Near ORR Exit 3)",
+      "Key Landmarks: ORR Exit 3 – Muthangi Junction (Next to project), Metro Station (20 km), Financial District / Nanakramguda (20 km), HITEC City (25 km), Secunderabad Railway Station (47 km), Rajiv Gandhi International Airport (48 km)",
+      "Nearby Businesses: Sandvik, Amazon HYDF sort centre, GVK Novopan, Nuvoco Vistas & D-Mart warehouses (exact distances Not available)"
+    ],
+    "locationFeatures": [
+      "ORR at the doorstep: Right beside ORR Exit 3 (Muthangi) for direct Financial District & HITEC City access",
+      "Highway frontage: Direct Mumbai Highway (NH-65) address along Hyderabad's western growth corridor",
+      "Ready homes: Phase 1 (5 blocks) is 100% complete and ready for immediate move-in",
+      "Healthcare & schools close by: PIMS hospital 1.5 km & CANDIIDUS International School 0.5 km away",
+      "Employment corridor: Surrounded by Patancheru's industrial, logistics & manufacturing hubs",
+      "Green sanctuary: 75% open space anchored by a Miyawaki forest and landscaped central courtyard"
+    ],
+    "amenities": [
+      "Clubhouse: Swimming Pool, Toddlers' Pool, Air-Conditioned Gym, Meditation & Yoga Zones, Indoor Badminton Court, Multipurpose Hall, Business Lounge, Entrance Lounge, Guest Rooms, Association Office & Provisions for Spa/Salon, Crèche, ATM & Convenience Store",
+      "Outdoor Sports: Tennis Court, Basketball Court, Volleyball Court, Cricket Nets, Mini Soccer / Play Lawn, Rock Climbing, Outdoor Gym, 2 m Pathway / Jogging Track & Bicycle Bay",
+      "Gardens & Wellness: Miyawaki Forest & Dense Plantation, Herbal Garden, Floral Garden, Zen Garden, Outdoor Yoga Lounge & Clubhouse Open Lawns",
+      "Kids & Seniors: Children's Play Areas (1, 2 & 3), Senior Citizens' Activity & Seating Zones & Dedicated Assisted Living Tower",
+      "Social & Community: Open-Air Theatre / Amphitheatre, Gazebo, Focal Seating, Work-From-Nature Zones, Thrift Hut, Space for Sunday Vegetable Market, Grand Activity Entrance Lobbies, Car Wash/Laundry Provisions, Staff Toilets & Garbage Chutes"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "Type 1A · 2 BHK (Ground & 1st Floor · E/W)",
+        "size": "1,040 sq.ft.",
+        "carpetArea": "Carpet 658 | Balcony 36 | Utility 42 sft",
+        "price": "Price on Request (Phase 1 ₹8,899 / Ph 2 ₹8,599 sft)"
+      },
+      {
+        "configuration": "Type 1 · 2 BHK (East / West)",
+        "size": "1,065 sq.ft.",
+        "carpetArea": "Carpet 674 | Balcony 42 | Utility 42 sft",
+        "price": "Ph 1 ₹96.81 L* | Ph 2 ₹98.19 L* (Ramky Sheet)"
+      },
+      {
+        "configuration": "Type 2A · 2 BHK + Study (Ground & 1st Floor · E/W)",
+        "size": "1,235 sq.ft.",
+        "carpetArea": "Carpet 792 | Balcony 50 | Utility 37 sft",
+        "price": "Price on Request (Phase 1 ₹8,899 / Ph 2 ₹8,599 sft)"
+      },
+      {
+        "configuration": "Type 2 · 2 BHK + Study (East / West)",
+        "size": "1,265 sq.ft.",
+        "carpetArea": "Carpet 811 | Balcony 57 | Utility 37 sft",
+        "price": "Ph 1 ₹1.15 Cr* | Ph 2 ₹1.17 Cr* (Ramky Sheet)"
+      },
+      {
+        "configuration": "Type 3A · 3 BHK + 2T (Ground & 1st Floor · E/W)",
+        "size": "1,365 sq.ft.",
+        "carpetArea": "Carpet 885 | Balcony 48 | Utility 48 sft",
+        "price": "Price on Request (Phase 1 ₹8,899 / Ph 2 ₹8,599 sft)"
+      },
+      {
+        "configuration": "Type 3 · 3 BHK + 2T (East / West)",
+        "size": "1,410 sq.ft.",
+        "carpetArea": "Carpet 914 | Balcony 56 | Utility 48 sft",
+        "price": "Ph 1 ₹1.28 Cr* | Ph 2 ₹1.30 Cr* (Ramky Sheet)"
+      },
+      {
+        "configuration": "Type 4A · 3 BHK + 3T (Ground & 1st Floor · E/W)",
+        "size": "1,535 sq.ft.",
+        "carpetArea": "Carpet 1,005 | Balcony 50 | Utility 52 sft",
+        "price": "Price on Request (Phase 1 ₹8,899 / Ph 2 ₹8,599 sft)"
+      },
+      {
+        "configuration": "Type 4 / 4 Variant · 3 BHK + 3T (East / West)",
+        "size": "1,585 sq.ft.",
+        "carpetArea": "Carpet 1,023 | Balcony 69 | Utility 52 sft",
+        "price": "Ph 1 ₹1.44 Cr* | Ph 2 ₹1.46 Cr* (Ramky Sheet)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Phase 1 Ready (Blocks A, B, G, H, I · ₹8,899/sft Box)",
+        "value": "1,065 sft: Unit ₹94,77,435 + Corpus ₹53,250 + 2-Yr Maint ₹1,20,643 + Docs ₹29,500 = ₹96,80,828 | 1,265 sft: Unit ₹1,12,57,235 + Corpus ₹63,250 + Maint ₹1,43,299 + Docs ₹29,500 = ₹1,14,93,284 | 1,410 sft: Unit ₹1,25,47,590 + Corpus ₹70,500 + Maint ₹1,59,725 + Docs ₹29,500 = ₹1,28,07,315 | 1,585 sft: Unit ₹1,41,04,915 + Corpus ₹79,250 + Maint ₹1,79,549 + Docs ₹29,500 = ₹1,43,93,214"
+      },
+      {
+        "label": "Phase 2 Ongoing (Blocks C, D, E, F · ₹8,599/sft Box + 5% GST)",
+        "value": "1,065 sft: Unit ₹91,57,935 + GST ₹4,57,897 + Corpus ₹53,250 + Maint ₹1,20,643 + Docs ₹29,500 = ₹98,19,225 | 1,265 sft: Unit ₹1,08,77,735 + GST ₹5,43,887 + Corpus ₹63,250 + Maint ₹1,43,299 + Docs ₹29,500 = ₹1,16,57,671 | 1,410 sft: Unit ₹1,21,24,590 + GST ₹6,06,230 + Corpus ₹70,500 + Maint ₹1,59,725 + Docs ₹29,500 = ₹1,29,90,544 | 1,585 sft: Unit ₹1,36,29,415 + GST ₹6,81,471 + Corpus ₹79,250 + Maint ₹1,79,549 + Docs ₹29,500 = ₹1,45,99,185"
+      },
+      {
+        "label": "Sheet Charges, Policy & Exclusions",
+        "value": "Corpus Fund: ₹50/sft | 2-Yr Maint: ₹96/sft + 18% GST | Docs: ₹29,500 (incl. 18% GST). Grand totals are Ramky's price-sheet figures; registration & stamp duty are extra. Prices may change and booking amount is non-refundable."
+      },
+      {
+        "label": "Construction Status & Possession Schedule",
+        "value": "Blocks A, B, G, H, I: 100% Ready to Move In | Blocks C, D: 95% (Dec 2026 + 6 months grace) | Block E: 90% (Jun 2027 + 6 months grace) | Block F: 80% (Jun 2027 + 6 months grace)"
+      },
+      {
+        "label": "11-Stage Payment Plan (100%) & Approvals",
+        "value": "Booking (agreement within 7 days): 10% | Excavation: 10% | Foundation: 10% | Basement-1, 2nd, 5th, 8th, 11th & Final Slabs: 10% each | Flooring: 5% | Handover: 5% | TS RERA No.: P01100003145"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
   }
 ];
