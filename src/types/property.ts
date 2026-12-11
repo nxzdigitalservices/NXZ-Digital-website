@@ -22,7 +22,9 @@ export type HyderabadLocation =
   | 'Kukatpally'
   | 'Rajendra Nagar'
   | 'Shankarpally'
-  | 'Patancheru (ORR Exit 3 · Muthangi)';
+  | 'Patancheru (ORR Exit 3 · Muthangi)'
+  | 'Miyapur'
+  | 'Banjara Hills';
 
 export interface KeySpec {
   label: string;

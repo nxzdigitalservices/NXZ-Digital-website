@@ -1813,7 +1813,7 @@ export const NXZ_PROJECTS: NXZProject[] = [
     "id": "radhey-skyverse",
     "slug": "radhey-skyverse",
     "name": "Radhey Skyverse",
-    "tagline": "Life Above Everything | Exclusive 3 BHK Gold Class Living at Osman Nagar, Tellapur",
+    "tagline": "Life Above Everything | Hyderabad's 1st Gold Class Living with Exclusive 3 BHK Homes at Osman Nagar, Tellapur",
     "developerName": "Radhey Group",
     "location": "Narsingi & Tellapur",
     "specificAddress": "Osman Nagar, Tellapur, West Hyderabad",
@@ -1822,12 +1822,13 @@ export const NXZ_PROJECTS: NXZProject[] = [
       "3 BHK"
     ],
     "startingPrice": "Price on Request",
-    "priceNumeric": 180,
-    "avgPricePerSqFt": "Price on Request",
+    "priceNumeric": 134,
+    "avgPricePerSqFt": "₹7,599 – ₹8,399/sq.ft. (Floor-wise Base Rate)",
     "areaRange": "1,758 – 3,060 sq.ft.",
-    "carpetAreaRange": "Varies by facing & layout",
+    "carpetAreaRange": "Not available (Varies by unit plan)",
     "statusBadge": "Under Construction",
     "statusType": "ongoing",
+    "possessionYear": "December 2030",
     "isDetailed": true,
     "isFeatured": true,
     "image": "/projects/radhey-skyverse/1.webp",
@@ -1838,85 +1839,93 @@ export const NXZ_PROJECTS: NXZProject[] = [
       "/projects/radhey-skyverse/4.webp",
       "/projects/radhey-skyverse/5.webp"
     ],
-    "description": "Radhey Skyverse by Radhey Group is conceived as Hyderabad's first Gold Class living community, featuring 24x7 active life spaces at Osman Nagar, Tellapur in West Hyderabad. Planned across 8 acres, the landmark development comprises three 47-floor towers—Nebula, Zenith, and Aurora—offering exclusively 3 BHK residences ranging from 1,758 to 3,060 sq.ft. across East, West, and North facings.\n\nDesigned around a Bali-inspired, resort-style lifestyle, Skyverse devotes an entire double-height stilt level to amenities, tops all three towers with uniquely themed rooftop zones (including a rooftop swimming pool, bar, and sundowner deck), and integrates a grand G+5 clubhouse with swimming pools and water features. With ~70% open green space, HMDA building permission (009683/HMDA/02850/SWBP/SKP2/2025), and possession targeted for December 2030, residents enjoy uninterrupted high-rise views close to leading international schools, Kokapet, and the Financial District IT hubs.",
+    "description": "Skyverse by Radhey Group (Radhey Constructions India Pvt. Ltd.) is a high-rise gated community at Osman Nagar, Tellapur in West Hyderabad, billed as Hyderabad's first \"Gold Class Living\" community built around 24x7 active life spaces. Spread across 8 acres, it comprises three 47-floor towers—Zenith, Nebula, and Aurora—offering exclusively 3 BHK residences from 1,758 to 3,060 sq.ft. across East, West, and North facings.\n\nInspired by Bali-style living with ~70% open green landscape, amenities span three distinct levels: themed rooftops on each tower, a full double-height stilt level of amenities (MOVE, RESET & CONNECT zones), and a G+5 clubhouse featuring a swimming pool, rooftop pool, rooftop bar, and sundowner deck. Each home includes 2 car parks (with 1 EV charging point), backed by official floor-wise base pricing from ₹7,599 to ₹8,399/sq.ft. and possession targeted for December 2030.",
     "reraNumber": "P01100011166 | P01100011167 | P01100011168",
     "projectHighlights": [
-      "8 acres | 3 iconic towers (Nebula, Zenith & Aurora) | 47 floors",
-      "Exclusively 3 BHK residences from 1,758 to 3,060 sq.ft. with East, West & North facings",
-      "Hyderabad's first Gold Class living community with 24x7 amenities & Bali-inspired resort lifestyle",
-      "Double-height stilt level amenities + G+5 Skyverse clubhouse with swimming pool, pool deck & water features",
-      "Themed rooftops on all 3 towers (rooftop swimming pool, rooftop bar & sundowner deck) & ~70% open green space",
-      "HMDA Building Permission: 009683/HMDA/02850/SWBP/SKP2/2025 · Possession: December 2030",
-      "TS RERA Registered: P01100011166 | P01100011167 | P01100011168"
+      "8 acres | 3 towers (Zenith, Nebula & Aurora) | 47 floors",
+      "Exclusively 3 BHK homes (1,758 – 3,060 sq.ft.) in East, West & North facings",
+      "Hyderabad's first Gold Class living with 24x7 amenities, Bali-inspired landscape (~70% open green space) & uninterrupted views",
+      "Themed rooftop amenities in all 3 towers + Double-height stilt level of amenities",
+      "G+5 clubhouse with swimming pool, pool deck, rooftop swimming pool, rooftop bar, sundowner deck & water features",
+      "2 car parks per home, including 1 EV charging point",
+      "Official base rate: ₹7,599 – ₹8,399/sq.ft. (Floors 1–47) | Possession: December 2030",
+      "HMDA Building Permission: 009683/HMDA/02850/SWBP/SKP2/2025 | TS RERA: P01100011166 | P01100011167 | P01100011168"
     ],
     "locationHighlights": [
-      "Osman Nagar, Tellapur in West Hyderabad's high-growth residential corridor",
-      "10 mins to leading international schools & Capgemini Kokapet",
-      "15 mins to Neopolis Kokapet IT SEZ & GAR Infobahn IT SEZ",
-      "20 mins to Google Campus (Financial District) & Wipro Circle",
-      "25 mins to Lingampally MMTS station · 40 mins to Rajiv Gandhi International Airport"
+      "Osman Nagar, Tellapur, West Hyderabad",
+      "10 min to leading international schools & Capgemini Kokapet",
+      "15 min to Neopolis Kokapet IT SEZ & GAR Infobahn IT SEZ",
+      "20 min to Google Campus (Financial District) & Wipro Circle",
+      "25 min to Lingampally MMTS station & ISB | 40 min to Rajiv Gandhi International Airport"
     ],
     "nearbyLocations": [
-      "Within 10 Min: Birla Open Minds, Manthan, Delhi Public School, The Gaudium, Meru, Samashti, Glendale, Green Gables & Capgemini Kokapet",
+      "Within 10 Min: Birla Open Minds, Manthan, Delhi Public School, The Gaudium, Meru, Samashti, Glendale & Green Gables Int'l Schools; Capgemini Kokapet",
       "Within 15 Min: Neopolis Kokapet IT SEZ, GAR Infobahn IT SEZ, Citizens Hospital, Continental Hospital, The Fisherman's Wharf, Sky Zone & ORO Sports Village",
-      "Within 20 Min: Google Campus (Financial District), Wipro Circle, ICFAI Business School, Ocean Park & Emaar Boulder Hills Golf",
-      "Within 25 Min: Indian School of Business (ISB), Amazon Development Center, WaveRock SEZ, Infosys, Lingampally MMTS & AIG Hospital",
+      "Within 20 Min: Wipro Circle, ICFAI Business School, Ocean Park, Emaar Boulder Hills Golf & Google Campus (Financial District)",
+      "Within 25 Min: Indian School of Business (ISB), Amazon Development Center, WaveRock SEZ, Infosys, Lingampally MMTS Railway Station & AIG Hospital",
       "Within 40 Min: Rajiv Gandhi International Airport, DLF Cyber City, Care Hospital, KIMS Hospitals, Inorbit Mall & Sarath City Capital Mall"
     ],
     "locationFeatures": [
-      "8+ top international schools within 10 minutes — ideal for families",
-      "Close to Kokapet, Neopolis, Financial District & Gachibowli IT hubs (10–25 mins)",
-      "Citizens & Continental Hospitals within 15 mins; AIG Hospital within 25 mins",
-      "Nearby leisure at Emaar Boulder Hills Golf, ORO Sports Village, Ocean Park & Fisherman's Wharf",
-      "Quick ORR access (25 mins to Lingampally MMTS, 40 mins to Airport) in Tellapur–Osman Nagar corridor"
+      "Schools nearby: Eight international schools within 10 minutes",
+      "Close to work: Kokapet, Neopolis & Financial District IT hubs 10–20 minutes away",
+      "Healthcare: Citizens & Continental Hospitals within 15 minutes; AIG Hospital within 25 minutes",
+      "Leisure: Emaar Boulder Hills Golf, ORO Sports Village, Ocean Park & The Fisherman's Wharf nearby",
+      "Connectivity & Growth: Lingampally MMTS 25 min, Airport 40 min — fast-developing Tellapur & Osman Nagar belt"
     ],
     "amenities": [
-      "G+5 Skyverse Clubhouse (Swimming Pool, Pool Deck & Water Features)",
-      "All-Tower Rooftops: Rooftop Swimming Pool, Rooftop Bar & Sundowner Deck",
-      "Nebula Rooftop: Reading, Power Nap, Therapeutic, Edible & Co-Working Gardens + Lunch Pathway",
-      "Zenith Rooftop: Meditation & Yoga Garden, Morning Tea Garden, Reflexology Path, Light Exercise & Games",
-      "Aurora Rooftop: BBQ & Dining Area, Star-Viewing Garden, Outdoor Games, Cinema Garden & Yoga Gardens",
-      "MOVE Zone: Outdoor Gym, Jogging Track, Cycling Lane, Mini Golf, Sports Courts & Bouldering Wall",
-      "RESET Zone: Yoga Deck, Therapeutic Gardens, Reading Cocoons, Water Features & Sensory Zones",
-      "CONNECT Zone: Chai Bars, Pool Deck, Outdoor Deck, Lawn Area, Swimming Pool & Pet Park",
-      "Double-Height Stilt Amenities Level & ~70% Open Green Lawns"
+      "G+5 Skyverse Clubhouse (Swimming Pool, Pool Deck, Rooftop Pool, Rooftop Bar, Sundowner Deck, Lawn & Water Features)",
+      "Zenith Rooftop: Meditation & Yoga Garden, Morning Tea Garden, Edible Garden, Light Exercise & Games, Co-Working Garden & Reflexology Pathway",
+      "Nebula Rooftop: Therapeutic Garden, Power Nap Garden, Reading Garden, Edible Garden, Co-Working Garden & Lunch Pathway",
+      "Aurora Rooftop: Barbecue & Dining Area, Star-Viewing Garden, Outdoor Games & Cinema Garden, Co-Working Garden & Yoga Garden",
+      "Double-Height Stilt (MOVE): Outdoor Gym, Jogging Track, Sports Courts, Cycling Lane, Mini Golf & Bouldering Wall",
+      "Double-Height Stilt (RESET): Yoga Deck, Reading Cocoons, Sensory Zones, Therapeutic Gardens & Water Features",
+      "Double-Height Stilt (CONNECT): Chai Bars, Outdoor Deck, Swimming Pool, Pool Deck, Lawn Area & Pet Park",
+      "2 Car Parks per Home with 1 EV Charging Point"
     ],
     "floorPlanRows": [
       {
         "configuration": "3 BHK (East Facing)",
-        "size": "1758, 1904, 1906, 1908, 2058, 2068, 2580, 2581, 3060 sq.ft.",
-        "carpetArea": "Varies by layout",
-        "price": "Price on Request"
+        "size": "1,758 / 1,904 / 1,906 / 1,908 / 2,058 / 2,068 / 2,580 / 2,581 / 3,060 sq.ft.",
+        "carpetArea": "Not available (Varies by layout)",
+        "price": "Base: ₹7,599 – ₹8,399/sft (Floors 1–47)"
       },
       {
         "configuration": "3 BHK (West Facing)",
-        "size": "1758, 2058, 2581, 3060 sq.ft.",
-        "carpetArea": "Varies by layout",
-        "price": "Price on Request"
+        "size": "1,758 / 2,058 / 2,581 / 3,060 sq.ft.",
+        "carpetArea": "Not available (Varies by layout)",
+        "price": "Base: ₹7,599 – ₹8,399/sft (Floors 1–47)"
       },
       {
         "configuration": "3 BHK (North Facing)",
-        "size": "1961, 2201 sq.ft.",
-        "carpetArea": "Varies by layout",
-        "price": "Price on Request"
+        "size": "1,961 / 2,201 sq.ft.",
+        "carpetArea": "Not available (Varies by layout)",
+        "price": "Base: ₹7,599 – ₹8,399/sft (Floors 1–47)"
       }
     ],
     "pricingNotes": [
       {
-        "label": "Price / SFT & Charges",
-        "value": "Official rate per sq.ft., floor rise, facing premium, and parking charges available on WhatsApp"
+        "label": "Base Price (Official Price Sheet)",
+        "value": "Floors 1–6: ₹7,599/sft | Floors 7–16: ₹7,799/sft | Floors 17–26: ₹7,999/sft | Floors 27–36: ₹8,199/sft | Floors 37–47: ₹8,399/sft"
       },
       {
-        "label": "Towers & Possession",
-        "value": "3 Towers (Nebula, Zenith & Aurora) · 47 Floors · Possession: December 2030"
+        "label": "Preferred Location, Clubhouse & Car Parking",
+        "value": "Facing PLC: ₹150/sft | Corner PLC: ₹100/sft | Clubhouse, Amenities & Infra (access to clubhouse, rooftop & all amenities + TGSPDCL, HMWSSB, DG sets, STP, WTP & OWC): ₹500/sft | Car Parking (2 Cars incl. 1 EV charging point): ₹7,50,000"
       },
       {
-        "label": "HMDA Building Permission",
-        "value": "009683/HMDA/02850/SWBP/SKP2/2025"
+        "label": "Corpus, Maintenance, Gas, Docs & Taxes",
+        "value": "Corpus Fund: ₹150/sft | 2-Yr Maintenance: ₹96/sft | Piped Gas: ₹50,000 | Documentation: ₹25,000 + 18% GST | GST: 5% on sale consideration | Stamp duty, registration & mutation: Extra (paid at least 15 days before registration)"
       },
       {
-        "label": "TS RERA Registrations",
-        "value": "P01100011166 | P01100011167 | P01100011168"
+        "label": "Payment & Cancellation Terms",
+        "value": "20% of unit cost must be paid within 25 days of booking | Cancellation attracts a 10% charge on the total unit cost | Prices may change without notice"
+      },
+      {
+        "label": "18-Stage Payment Schedule (100% of Sale + GST)",
+        "value": "On booking: 10% | Within 25 days of booking: 10% | Foundation: 5% | B2 parking slab: 5% | Cellars: 5% | 2nd, 7th, 12th, 17th, 22nd, 27th, 32nd, 37th, 42nd & 47th floor slabs: 5% each | Unit flooring: 5% | Unit finishes: 5% | On handover: 5%"
+      },
+      {
+        "label": "Approvals & Possession",
+        "value": "3 Towers (Zenith, Nebula & Aurora · 47 Floors) | Possession: December 2030 | HMDA: 009683/HMDA/02850/SWBP/SKP2/2025 | TS RERA: P01100011166 | P01100011167 | P01100011168"
       }
     ],
     "planDiagrams": [],
@@ -4496,6 +4505,610 @@ export const NXZ_PROJECTS: NXZProject[] = [
       {
         "label": "11-Stage Payment Plan (100%) & Approvals",
         "value": "Booking (agreement within 7 days): 10% | Excavation: 10% | Foundation: 10% | Basement-1, 2nd, 5th, 8th, 11th & Final Slabs: 10% each | Flooring: 5% | Handover: 5% | TS RERA No.: P01100003145"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "sansa-county-by-auro-realty",
+    "slug": "sansa-county-by-auro-realty",
+    "name": "Sansa County by Auro Realty",
+    "tagline": "An Integrated Learn, Live, Work & Play Destination",
+    "developerName": "Auro Realty",
+    "location": "Patancheru (ORR Exit 3 · Muthangi)",
+    "specificAddress": "Sy. No. 121 (P), Peddakanjarla Village, Patancheru Mandal, Sangareddy District – 502 319",
+    "propertyType": "Villas",
+    "configurations": [
+      "2 BHK",
+      "3 BHK",
+      "4 BHK",
+      "Plots",
+      "Commercial"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 37,
+    "avgPricePerSqFt": "Villas: ₹7,920–₹8,359/sft | Apts: ₹4,350–₹4,500/sft | Office: ₹4,999/sft | Plots: ₹36k–₹38k/sq.yd.",
+    "areaRange": "Villas: 2,500–4,689 sft | Apts: 850 sft | Office: 2,161–4,440 sft | Plots: 200–300 sq.yd.",
+    "carpetAreaRange": "The Apartments (2 BHK): 536.37 sq.ft. | Villas & Office: Not available",
+    "statusBadge": "Ready Options (Sector I / Plots) · Phased Ongoing",
+    "statusType": "ready",
+    "possessionYear": "Sector I & Plots: Ready | Phased: Oct 2027 – Sep 2029",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/sansa-county/1.jpg",
+    "gallery": [
+      "/projects/sansa-county/1.jpg"
+    ],
+    "description": "Sansa County by Auro Realty is a 313-acre integrated township at Peddakanjarla, Patancheru in West Hyderabad, developed by Aurobindo Tattva Township Developers LLP under Auro Realty (formerly Aurobindo Realty). Billed as Hyderabad's first and largest integrated \"Learn, Live, Work & Play\" township surrounded by lush greenery and a tranquil lake, it combines homes with planned primary & secondary schools, a convention centre, 2 sports centres, 2 market complexes, 2 shopping centres, an office block, a temple, and lake recreation.\n\nBuyers can choose across six distinct products: Sector I ready-to-move 3 BHK villas (200 sq.yd. / 2,500 sq.ft.), Sector II 4 BHK triplex villas (300 sq.yd. / 3,900 sq.ft.), Sector IIIA 4 BHK triplex villas (405 sq.yd. / 4,689 sq.ft.), The Apartments 2 BHK homes (850 sq.ft. in 4 G+10 towers), The Office commercial spaces (2,161 – 4,440 sq.ft.), and Auro Land open plots (200 & 300 sq.yd.). All villas are Vaastu-compliant in East and West facings, with 4 BHK triplexes featuring space and provision for an indoor hydraulic lift, 3-phase power with dual meter, WTP, STP, rainwater harvesting, and 100% DG backup for street lighting.",
+    "reraNumber": "Sector II: P01100007329 | Sector IIIA: P01100009342 (Sector I, Apts, Office & Plots: Not available)",
+    "projectHighlights": [
+      "313-acre integrated township by Aurobindo Tattva Township Developers LLP (Auro Realty) with lake views & green surroundings",
+      "6 product zones: Sector I (953), Sector II (437) & Sector IIIA (209) Villas; The Apartments (400); The Office (50 Block A); Auro Land Plots (422)",
+      "Planned inside township: Primary & secondary schools, convention centre, 2 sports centres, 2 market complexes, 2 shopping centres, office block, temple & lake recreation",
+      "Vaastu-compliant East & West villas; 4 BHK triplexes include space & provision for an indoor hydraulic lift",
+      "3-phase power with dual meter, 100% DG backup for street lighting, WTP, STP & rainwater harvesting; approved by leading banks",
+      "Approvals: Sector II TS RERA P01100007329 (HMDA 35/LO/Plg/HMDA/2023) | Sector IIIA TS RERA P01100009342 (HMDA 03/LO/PLG/HMDA/2025)"
+    ],
+    "locationHighlights": [
+      "Sy. No. 121 (P), Peddakanjarla Village, Patancheru Mandal, Sangareddy District – 502 319",
+      "Near ORR Exit 3 (15 min), ORR Exit 4 (16 min) & the Mumbai Highway",
+      "Vignan School (4 min) & TRR Medical College (6 min) away",
+      "Proposed metro station (25 min), Financial District (40 min) & Gachibowli (45 min)",
+      "Rajiv Gandhi International Airport (60 min)"
+    ],
+    "nearbyLocations": [
+      "Education: Insignis Int'l School (3 min), Vignan School (4 min), TRR Medical College (6 min), Bhashyam Blooms / Origin / Cogniboat / Silver Oaks Int'l Schools (15 min), Ellenki College & Genesis School (20 min), DPS (23 min), Prism Int'l (29 min), Gaudium Int'l (32 min)",
+      "Hospitals: TRR Medical College Hospital (5 min), Medistar Hospital (10 min)",
+      "Connectivity: ORR Exit No. 3 (15 min), ORR Exit No. 4 (16 min), Patancheru Bus Terminus (20 min), Proposed Metro Station (25 min), ICRISAT (28 min), Rajiv Gandhi International Airport (60 min)",
+      "Hubs & Retail: Value Hyper Market (20 min), Cinemax Mall (30 min), Financial District (40 min), Bachupally (40 min), Gachibowli (45 min)"
+    ],
+    "locationFeatures": [
+      "Self-contained township: Schools, shopping, sports, offices & convention centre planned inside 313 acres",
+      "Lakeside setting: Tranquil lake and green surroundings offering a calm, open environment",
+      "ORR access: ORR Exits 3 & 4 ~15–16 mins away, linking directly to Financial District & Gachibowli",
+      "Education hub: Multiple international schools and a medical college within 3–15 minutes",
+      "Range of budgets: From 2 BHK apartments (~₹37 L) to 4 BHK triplex villas (over ₹4 Cr) in one township",
+      "Ready options: Sector I 3 BHK villas and Auro Land open plots are ready to move in"
+    ],
+    "amenities": [
+      "Township Infrastructure: Convention Centre, Primary & Secondary Schools, 2 Sports Centres, 2 Market Complexes, 2 Shopping Centres, Office Block, Temple, Lake Recreation & Engineering Services",
+      "Sector II Clubhouse (52,000 sq.ft.): Banquet Hall, Restaurant, Guest Rooms, Convenience Store, Co-Working Space, Clinic & Pharmacy, Badminton, Squash, Billiards, Table Tennis, Yoga/Aerobics, Gym & Spa",
+      "Sector II Outdoor (38 Amenities): Nature Trail, Floral/Aroma/Rock/Herbal/Sensory/Maze Gardens, Fruit Orchard, Community Farm, Multipurpose/Badminton/Basketball Courts, Cricket Pitch, Skating Rink, Outdoor Gym, Aerobic Deck, Yoga Lawn, Pool, Jogging & Reflexology Trail, Kids/Toddlers/Swing/Ludo Zones, Party & Multipurpose Lawns, Amphitheatre/Pods, Gazebos, Senior Citizens' Area & Pets' Park",
+      "Sector IIIA Clubhouse: Swimming Pool & Kids' Pool, Gym/Yoga/Aerobics, Spa & Salon, Badminton Courts, Indoor Games/Billiards/TT, Banquet Hall, Café/Restaurant, Guest Rooms, Work Space, Kids' Play Area & Crèche, Clinic/Pharmacy, ATM, Convenience Store, Laundry, Locker Rooms, CCTV/BMS & Maintenance Office",
+      "Sector IIIA Outdoor: Pickleball & Basketball Courts, Kids' Play Area, Swing Park, Trail Walk, Outdoor Gym, Party Lawn, Elders' Zone, Fruit Orchard, Gazebo with Seating, Lawn, Park & Tree Court",
+      "The Apartments Amenities: Not available (brochure shows township facilities only)"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "Sector I · 3 BHK Villas (Ready · 5 Avail.)",
+        "size": "2,500 sq.ft. BUA (200 sq.yd. Plot)",
+        "carpetArea": "Not available",
+        "price": "₹7,920/sft (~₹1.98 Cr* + 5% GST · 50-50 Plan)"
+      },
+      {
+        "configuration": "Sector II · 4 BHK Triplex Villas (Dec 2027 · 53 Avail.)",
+        "size": "3,900 sq.ft. BUA (300 sq.yd. · 53'×51')",
+        "carpetArea": "Not available",
+        "price": "₹8,230/sft (₹3.21 – ₹3.41 Cr* + 5% GST)"
+      },
+      {
+        "configuration": "Sector IIIA · 4 BHK Triplex Villas (Sep 2029 · 78 Avail.)",
+        "size": "4,689 sq.ft. BUA (405 sq.yd. Plot)",
+        "carpetArea": "Not available",
+        "price": "₹8,359/sft (₹3.92 – ₹4.12 Cr* + 5% GST · 30-30-30-10)"
+      },
+      {
+        "configuration": "The Apartments (Block A) · 2 BHK (Oct 2027 · 63 Avail.)",
+        "size": "850 sq.ft. Saleable (G+10 · 4 Towers)",
+        "carpetArea": "536.37 sq.ft. (+ 51.67 sft Balc/Util)",
+        "price": "₹4,350 & ₹4,500/sft (₹0.37 – ₹0.42 Cr* + 1% GST)"
+      },
+      {
+        "configuration": "The Office (Block A) · Commercial (Oct 2028 · 33 Avail.)",
+        "size": "2,161 – 4,440 sq.ft. BUA",
+        "carpetArea": "Not available",
+        "price": "₹4,999/sft (₹1.04 – ₹3.59 Cr* + 12% GST)"
+      },
+      {
+        "configuration": "Auro Land · Open Plots (Ready · 54 Avail.)",
+        "size": "200 & 300 sq.yd.",
+        "carpetArea": "Not applicable (Open Plots)",
+        "price": "₹36,000 & ₹38,000/sq.yd. (₹0.72 – ₹1.14 Cr* · 50-50 Plan)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Sector-Wise Snapshot (313 Acres)",
+        "value": "Sector I (67.75 acres, 953 units, Ready) | Sector II (47.5 acres, 437 units, Dec 2027) | Sector IIIA (30 acres, 209 units, Sep 2029) | The Apartments (3.13 acres, 4 towers, 400 units, Oct 2027 Block A) | The Office (3.2 acres, 50 units Block A, Oct 2028) | Auro Land (422 plots, Ready)"
+      },
+      {
+        "label": "Price List (Sheet Dated 03-10-2026) & Units Basis",
+        "value": "Sheet labels starting price 'In Rs & Sq.Yd', while villa, apartment & office budgets match per-sq.ft. rate on built-up area and Auro Land plots match per-sq.yd. rate. GST: 5% (Villas), 1% (Apartments), 12% (Office), NA (Plots)."
+      },
+      {
+        "label": "Sector II & The Apartments Floor / Area Breakup",
+        "value": "Sector II East (3,900 sft): G 1,542 | 1st 1,453 | 2nd 905 sft. Sector II West (3,900 sft): G 1,592 | 1st 1,472 | 2nd 836 sft. The Apartments 2 BHK (850 sft): Carpet 536.37 sft + Balcony/Utility 51.67 sft (Living, Dining, Kitchen, Utility, 2 Beds, 2 Toilets, Balcony; 10 units/floor E/W)."
+      },
+      {
+        "label": "Payment Plans & Offers (One Offer at a Time)",
+        "value": "Sector I: 50-50 plan | Sector II: Special 50-50 plan (19 corner villas only) | Sector IIIA: Special annual 30-30-30-10 plan | Apartments: Launch price | Office: Launch price, lockable spaces & assured rental offer | Auro Land: 50-50 plan. Corpus fund, adv. maintenance & legal charges payable on demand + GST."
+      },
+      {
+        "label": "Approvals (HMDA & TS RERA)",
+        "value": "Sector II: TS RERA P01100007329, HMDA 35/LO/Plg/HMDA/2023 | Sector IIIA: TS RERA P01100009342, HMDA 03/LO/PLG/HMDA/2025 | Sector I, The Apartments, The Office & Auro Land RERA numbers: Not available."
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "radhey-raaga",
+    "slug": "radhey-raaga",
+    "name": "Radhey Raaga",
+    "tagline": "The Luxurious Melody of Life",
+    "developerName": "Radhey Group",
+    "location": "Narsingi & Tellapur",
+    "specificAddress": "100 Feet Road, Velimela, West Hyderabad",
+    "propertyType": "Villas",
+    "configurations": [
+      "4 BHK",
+      "5 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 551,
+    "avgPricePerSqFt": "₹14,999/sq.ft. (Basic Price)",
+    "areaRange": "3,673 – 6,877 sq.ft. (220 – 800 sq.yd. Plots)",
+    "carpetAreaRange": "Not available (G + 2 Garden Villas)",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "Not available",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/radhey-raaga/1.jpg",
+    "gallery": [
+      "/projects/radhey-raaga/1.jpg"
+    ],
+    "description": "Radhey Raaga is a 28-acre luxury gated villa community on the 100 Feet Road at Velimela, West Hyderabad, built by Radhey Constructions India Pvt. Ltd. (developer of Radhey Skyverse). Comprising 292 Vaastu-compliant 4 and 5 BHK garden villas on plots from 220 to 800 sq.yd. (brochure built-up areas ~3,756 to 6,500 sq.ft.; availability up to 6,877 sq.ft.), every villa features its own private front yard and a 13'6\" wide backyard for outdoor relaxation, gardening, and entertaining.\n\nThese G+2 villas include a lounge, home theatre, and structural provision for a private lift (lift purchase in buyer's scope), supported by DG backup up to 8 kVA per villa, solar boundary fencing, prepaid utility billing, WTP, STP, and rainwater harvesting. Residents enjoy a 50,000 sq.ft. multi-storey clubhouse with swimming pool, gym, squash and badminton courts, banquet halls, 4 guest rooms, and co-working spaces alongside 50+ outdoor landscape amenities near the ORR, airport, Financial District, and leading international schools.",
+    "reraNumber": "P01100006135",
+    "projectHighlights": [
+      "28 acres | 292 Vaastu-compliant 4 & 5 BHK garden villas on 100 Feet Road, Velimela",
+      "Plot sizes: 220 – 800 sq.yd. | Built-up area: ~3,756 – 6,500 sq.ft. (availability up to 6,877 sq.ft.)",
+      "Private front yard and 13'6\" wide backyard for every villa",
+      "G+2 villas with lounge, home theatre & structural provision for private lift (lift purchase in buyer's scope)",
+      "50,000 sq.ft. multi-storey clubhouse & 50+ landscape and outdoor amenities",
+      "Solar boundary fencing, prepaid billing (electricity, DG, water & maintenance), DG backup up to 8 kVA/villa, WTP, STP & rainwater harvesting",
+      "Basic price: ₹14,999/sq.ft. | TS RERA No.: P01100006135 | Possession: Not available"
+    ],
+    "locationHighlights": [
+      "Velimela, West Hyderabad, directly on the 100 Feet Road",
+      "Close to the Outer Ring Road (ORR) & short drive to Rajiv Gandhi International Airport",
+      "Close to Financial District, Gachibowli & major IT employers (Microsoft, Wipro, Amazon)",
+      "Close to top international schools (The Gaudium, Keystone, Candiidus, Birla Open Minds, Samashti & ISB)",
+      "Green, peaceful surroundings with planned infrastructure (exact distances & travel times: Not available)"
+    ],
+    "nearbyLocations": [
+      "IT & Business: Financial District, Microsoft, Wipro & Amazon (exact distance: Not available)",
+      "Education: ISB, The Gaudium School, Keystone School, Candiidus School, Birla Open Minds School & Samashti International School (exact distance: Not available)",
+      "Hotels & Leisure: Sheraton Hotels, Hyatt Hotels, Gachibowli Stadium & Osman Sagar (exact distance: Not available)",
+      "Connectivity: Outer Ring Road (ORR), Rajiv Gandhi International Airport & 100 Feet Road (exact distance: Not available)"
+    ],
+    "locationFeatures": [
+      "Nature with city links: Peaceful green setting in Velimela connected to West Hyderabad business hubs",
+      "ORR & airport access: Close to the Outer Ring Road with a short drive to RGIA",
+      "Near IT employers: Financial District, Microsoft, Wipro & Amazon in the surrounding belt",
+      "Top education: The Gaudium, Birla Open Minds, Samashti, Keystone & ISB nearby",
+      "Future-ready corridor: Planned infrastructure on 100 Feet Road driving Velimela growth",
+      "Private garden living: Every villa includes a private front yard and 13'6\" wide backyard"
+    ],
+    "amenities": [
+      "Clubhouse (50,000 sq.ft., Multi-Storey) Fitness & Wellness: Swimming Pool, Gym, Yoga / Meditation Hall & Spa / Salon",
+      "Clubhouse Sports & Indoor Games: Squash Court, 2 Badminton Courts, Billiards, Table Tennis, Air Hockey, Football, Indoor Games & Playing Deck",
+      "Clubhouse Social, Work & Services: Banquet Hall 1 (150 cap.) & Hall 2 (100 cap.), Multipurpose Hall, Coffee Shop / Bakery, Terrace Party Area & Landscape, Co-Working Space, Conference Room, 2 Online Class Rooms, Toddlers' Space, 4 Guest Rooms, Pharmacy, ATM, Grocery Store, Reception & Admin Office",
+      "Outdoor Sports & Pool: Tennis Court, Basketball & Futsal Court, Beach-Style Volleyball Court, Cricket Practice Nets, Skating Rink, Jogging Track, Outdoor Fitness Stations, Adults & Kids Swimming Pool & Cabana",
+      "Outdoor Social, Kids & Nature (50+ Amenities): Children's Play Area, Mound Garden w/ Play Equipment, Party Lawns 1 & 2, Stage w/ Backdrop Wall, Amphitheatre, Terraced & Pavilion Seating, Shaded & Elders' Seating Plazas, Picnic Spot, Yoga Pavilion & Lawn, Community Farming, Pet Park, Meandering Pathways, Avenue/Palm Plantation, Main Entrance Sculpture Island, Security Cabin, Bus Bay/Stop & Rain Shelter"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "W2 · 220 sq.yd. Villa (West Facing)",
+        "size": "3,778 sq.ft. (Park 167.81 | G 1,127.53 | F 1,351.42 | S 1,131.51)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹14,999/sft + extras"
+      },
+      {
+        "configuration": "E2 · 220 sq.yd. Villa (East Facing)",
+        "size": "3,792 sq.ft. (Park 168.24 | G 1,126.45 | F 1,337.53 | S 1,160.14)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹14,999/sft + ₹300/sft East + extras"
+      },
+      {
+        "configuration": "W1 · 305 sq.yd. Villa (West Facing)",
+        "size": "4,596 sq.ft. (Park 221.63 | G 1,352.07 | F 1,639.36 | S 1,383.28)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹14,999/sft + extras"
+      },
+      {
+        "configuration": "E1 · 305 sq.yd. Villa (East Facing)",
+        "size": "4,591 sq.ft. (Park 225.29 | G 1,417.94 | F 1,740.32 | S 1,207.40)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹14,999/sft + ₹300/sft East + extras"
+      },
+      {
+        "configuration": "Larger Villas (320 – 800 sq.yd. Plots)",
+        "size": "4,069 – 6,877 sq.ft. (Larger floor plans: Not available)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹14,999/sft + ₹90,000/sq.yd. addl. land"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Price Sheet Rates & Extras (May Change Without Notice)",
+        "value": "Basic Price: ₹14,999/sq.ft. | Additional Land Area: ₹90,000/sq.yd. | East Facing Premium: ₹300/sq.ft. | Garden Premium: ₹300/sq.ft. | Corner Premium: ₹500/sq.ft. | Infrastructure & Clubhouse: ₹300/sq.ft. | Legal & Documentation: ₹25,000 | Corpus Fund, 1-Yr Adv. Maintenance, GST, Stamp Duty & Registration: As applicable"
+      },
+      {
+        "label": "8-Stage Payment Schedule (100%)",
+        "value": "On booking: 10% + GST | Within 30 days of booking: 15% + GST | Plinth completed: 15% + GST | Ground floor slab completed: 15% + GST | Structure completed: 15% + GST | Brickwork completed: 15% + GST | Flooring completed: 10% + GST | Finishes & handover: 5% + corpus + maintenance + GST + registration"
+      },
+      {
+        "label": "Villa Availability Breakdown (29 Total Available)",
+        "value": "220 sq.yd. (W/E · 3,778–3,792 sft): 8 | 231–239 sq.yd. (E/W · 3,673–3,778 sft): 2 | 305 sq.yd. incl. corner & garden (E/W · 4,591–4,596 sft): 10 (7 marked 'Mortg' mortgaged) | 320–455 sq.yd. (W · 4,069–4,606 sft): 6 | 615–634 sq.yd. (W · 6,277–6,877 sft): 3. Villa no. 138 is marked 'Block'."
+      },
+      {
+        "label": "Approvals & Unavailable Details",
+        "value": "TS RERA No.: P01100006135 | Possession date, floor plans for >305 sq.yd. villas & nearby travel distances: Not available"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "urbanrise-on-cloud-33",
+    "slug": "urbanrise-on-cloud-33",
+    "name": "Urbanrise On Cloud 33",
+    "tagline": "Own Luxury. Earn Monthly.",
+    "developerName": "Urbanrise",
+    "location": "Bachupally",
+    "specificAddress": "200 ft Miyapur–Bachupally Main Road (Next to Mamata Academy of Medical Sciences), Bachupally – 500090, Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "2.5 BHK",
+      "3 BHK",
+      "4 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 92,
+    "avgPricePerSqFt": "₹92 Lakhs – ₹1.75 Cr (All-Inclusive; Rate/sft Not available)",
+    "areaRange": "1,110 – 2,021 sq.ft.",
+    "carpetAreaRange": "Not available (Varies by unit plan)",
+    "statusBadge": "Ready to Move",
+    "statusType": "ready",
+    "possessionYear": "Ready to Move In",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/urbanrise-on-cloud-33/1.jpg",
+    "gallery": [
+      "/projects/urbanrise-on-cloud-33/1.jpg"
+    ],
+    "description": "Urbanrise On Cloud 33 is a ready-to-move high-rise gated community on the 200 ft Miyapur–Bachupally Main Road in Bachupally, next to Mamata Academy of Medical Sciences. Built by Urbanrise (22,000+ homes delivered) across 9.16 acres with 70% open space, its 5 towers rise 33 floors each—inspired by Singapore's skyline—using Mivan construction for 2.5 BHK (1,110 sq.ft.), 3 BHK (1,353 & 1,617 sq.ft.), and 4 BHK (1,914 & 2,021 sq.ft.) residences.\n\nResidents enjoy 85,000 sq.ft. of Moroccan-themed clubhouses, a 1.3-acre central park, 105+ lifestyle amenities, and 10 sky lounges (2 in each tower—with yoga/zero-gravity yoga rooms, co-working spaces, and kitty-party zones) plus landscaped rooftops with barbeque areas, a private cinema, and viewing decks. Families also benefit from Urbanrise Genius (an in-house children's learning hub), 5-star tower lobbies, Kohler/Grohe/American Standard bathroom fittings, 100% DG backup (common areas + flats excl. ACs, geysers & 16 A sockets), and an assured rental return offer of up to ₹36,000* per month for 12 months.",
+    "reraNumber": "P02200003724",
+    "projectHighlights": [
+      "9.16 acres | 5 towers | 33 floors each | 70% open space | Ready to move in",
+      "2.5 BHK (1,110 sq.ft.), 3 BHK (1,353 & 1,617 sq.ft.) & 4 BHK (1,914 & 2,021 sq.ft.) built with Mivan construction",
+      "On the 200 ft Miyapur–Bachupally Main Road, next to Mamata Academy of Medical Sciences",
+      "85,000 sq.ft. Moroccan-themed clubhouses, 1.3-acre central park & 105+ lifestyle amenities",
+      "10 sky lounges (2 per tower — first in Hyderabad), landscaped rooftops w/ private cinema & Urbanrise Genius children's learning hub",
+      "5-star tower lobbies, Kohler/Grohe/American Standard fittings, boom barriers, intercom, CCTV & 100% DG backup (excl. ACs, geysers & 16 A sockets)",
+      "Offer: Assured rental returns up to ₹36,000*/month for 12 months | TS RERA No.: P02200003724",
+      "Consultants: Architect FHD Consultants | Landscape Ecode | Structural Designtree Service Consultants"
+    ],
+    "locationHighlights": [
+      "On the 200 ft Miyapur–Bachupally Main Road, Bachupally – 500090",
+      "Next to Mamata Academy of Medical Sciences Hospital (1 min)",
+      "Kennedy Global School (1 min) & Silver Oaks School (2 min) away",
+      "Miyapur Metro Station (12 min) & Outer Ring Road / ORR (15 min) away",
+      "HITEC City (25 min) & Gachibowli (30 min) away"
+    ],
+    "nearbyLocations": [
+      "Education: Kennedy Global School (1 min), Silver Oaks School (2 min), Creek School (9 min), Ganges Valley School (10 min), Oakridge Int'l School (11 min), Delhi Public School (12 min), Unicent School (12 min)",
+      "Hospitals: Mamata Academy of Medical Sciences Hospital (1 min), SLG Hospital (5 min), Rainbow Hospital (15 min), Apollo Hospital (20 min), Care Hospital (20 min)",
+      "Shopping: Manjeera Mall (15 min), Asian GPR Mall (15 min), Sujana Forum Mall (20 min), AMD Mall (20 min), Inorbit Mall (30 min), IKEA (30 min)",
+      "IT Hubs & Connectivity: Miyapur Metro (12 min), ORR (15 min), JNTU (15 min), Lingampally Railway Station (20 min), Kondapur (20 min), HITEC City (25 min), Gachibowli (30 min)"
+    ],
+    "locationFeatures": [
+      "Main-road address: Right on the 200 ft Miyapur–Bachupally Main Road",
+      "Schools at the doorstep: Kennedy Global & Silver Oaks 1–2 mins away; DPS & Oakridge ~11–12 mins",
+      "Hospital next door: Mamata Academy of Medical Sciences Hospital right beside the project",
+      "Metro & ORR: Miyapur Metro 12 mins and ORR 15 mins away",
+      "Close to IT hubs: Kondapur, HITEC City & Gachibowli 20–30 mins away",
+      "Move in now: Ready-to-move homes with zero construction wait in fast-growing Bachupally"
+    ],
+    "amenities": [
+      "Moroccan-Themed Clubhouses (85,000 sq.ft.): Swimming Pool w/ Palm Trees, Pool Deck & Kids' Pool, Gym, Billiards & Snooker, Table Tennis, Board Games & Games Room, Kitty Party Rooms, Cafeteria, Co-Working Spaces, Children's Play Area, Rooftop Barbeque & Party Area, Clubhouse Rooftop Gaming Zone",
+      "10 Sky Lounges (2 Per Tower): Yoga Rooms, Zero-Gravity Yoga Rooms, Co-Working Spaces & Kitty Party Spaces",
+      "Landscaped Rooftops: Barbeque & Party Bar, Rooftop Green Dining, Private Cinema / Mini Theatre & Amphitheatre, Viewing Deck & Lounge, Yoga Deck, Games Zone, Interactive Lounge, Sky Co-Working Space & Terraces w/ Carpet Grass",
+      "1.3-Acre Central Park: Great Lawn, Hammock Park, Sensory Pathway, Sunken Lounge, Pavilions & Gazebo, Park Co-Working Spaces, Ladies' Kitty Party Corner, Senior Citizens' Plaza, Hangout Plazas, Trampoline Park, Half Basketball Court, Outdoor Table Tennis, Kids' Play & Young Hangout Areas, Spill-Over Water Body & Dining with Nature",
+      "Urbanrise Genius (Children's Learning Hub): Crèche & Day Care, Tuition, Dance, Music, Arts & Crafts, Cooking, Martial Arts / Karate & Robotics Classes"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "2.5 BHK (2 Bed + Home Office · E/W)",
+        "size": "1,110 sq.ft. (Living/Dining 21'8\"×10', Kitchen, Utility, Balcony)",
+        "carpetArea": "Not available",
+        "price": "₹92 Lakhs (All-Inclusive)"
+      },
+      {
+        "configuration": "3 BHK + 2 Toilets (East / West)",
+        "size": "1,353 sq.ft. (Living/Dining 27'11\"×10', Puja, Utility, Balcony)",
+        "carpetArea": "Not available",
+        "price": "₹1.20 Cr (All-Inclusive)"
+      },
+      {
+        "configuration": "3 BHK (Facing: Not available)",
+        "size": "1,617 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "₹1.43 Cr (All-Inclusive)"
+      },
+      {
+        "configuration": "4 BHK + 3 Toilets (East Facing)",
+        "size": "1,914 sq.ft. (Drawing, Family, Home Office, Puja, Crockery, Sit-Out)",
+        "carpetArea": "Not available",
+        "price": "₹1.68 Cr (All-Inclusive)"
+      },
+      {
+        "configuration": "4 BHK + 3 Toilets (East / West)",
+        "size": "2,021 sq.ft. (Drawing, Family/Dining, Home Office, Puja, 2 Balconies)",
+        "carpetArea": "Not available",
+        "price": "₹1.75 Cr (All-Inclusive)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "All-Inclusive Unit Pricing & Rental Offer",
+        "value": "2.5 BHK (1,110 sft): ₹92 Lakhs | 3 BHK (1,353 sft): ₹1.20 Cr | 3 BHK (1,617 sft): ₹1.43 Cr | 4 BHK (1,914 sft): ₹1.68 Cr | 4 BHK (2,021 sft): ₹1.75 Cr | Offer: Assured rental returns up to ₹36,000* per month for 12 months."
+      },
+      {
+        "label": "Unavailable Price Sheet Items",
+        "value": "Price per sq.ft., detailed breakup of charges, carpet areas & payment plan: Not available in the files (contact our agent for live unit breakdown)."
+      },
+      {
+        "label": "Approvals, Status & Consultants",
+        "value": "Ready to Move In | TS RERA No.: P02200003724 | Architect: FHD Consultants | Landscape: Ecode | Structural: Designtree Service Consultants"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "urbanrise-codename-sky-habitat",
+    "slug": "urbanrise-codename-sky-habitat",
+    "name": "Urbanrise Codename Sky Habitat",
+    "tagline": "Sky is not the Limit. It is the Habit. | Pay When You Live",
+    "developerName": "Urbanrise",
+    "location": "Miyapur",
+    "specificAddress": "Lakefront Enclave, Miyapur (5 Mins to Miyapur Metro Terminus & ORR Exit 4A), West Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "3 BHK",
+      "4 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 131,
+    "avgPricePerSqFt": "₹1.31 Cr* – ₹1.56 Cr* (3 BHK All-Incl.; 4 BHK & Rate/sft Not available)",
+    "areaRange": "1,509 – 2,339 sq.ft.",
+    "carpetAreaRange": "Not available (Floor plans & room layouts: Not available)",
+    "statusBadge": "Under Construction · Postpaid Homes",
+    "statusType": "ongoing",
+    "possessionYear": "December 2026 – May 2027",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/urbanrise-codename-sky-habitat/1.jpg",
+    "gallery": [
+      "/projects/urbanrise-codename-sky-habitat/1.jpg"
+    ],
+    "description": "Urbanrise Codename Sky Habitat is a high-rise lakefront gated community at Miyapur, West Hyderabad, launched as \"Hyderabad's First Postpaid Homes\" under the \"Pay When You Live\" plan—where buyers pay 10% now on booking and nothing more until handover. Spanning 5 towers rising 42 floors each with Mivan construction, it offers luxurious 3 BHK and 4 BHK apartments from 1,509 to 2,339 sq.ft.\n\nBuilt around elevated lakefront living, Sky Habitat delivers 1 lakh+ sq.ft. of clubhouse spaces, 70,000 sq.ft. of rooftop amenities, a 500 m interconnected sky walk linking all towers, 15 sky lounges (3 per tower), and 200+ lifestyle amenities across ground, podium, and rooftop levels—including 6 water bodies (infinity pool, wave pool, paddle pool, koi pond, lily pond & sunset pool), a tropical forest walk, Urbanrise Genius children's learning hub, and Urbanrise Pickleball Academy (billed as India's first inside a gated community). Miyapur Metro Terminus and ORR Exit 4A are just 5 minutes away.",
+    "reraNumber": "P01100006655",
+    "projectHighlights": [
+      "5 towers | 42 floors each | Lakefront gated community at Miyapur",
+      "Luxurious 3 BHK & 4 BHK residences (1,509 – 2,339 sq.ft.) with Mivan construction",
+      "\"Pay When You Live\" Postpaid Homes: 10% on booking, nothing till handover",
+      "1 lakh+ sq.ft. clubhouse spaces, 70,000 sq.ft. rooftop amenities & 500 m interconnected sky walk",
+      "15 sky lounges (3 per tower) & 200+ lifestyle amenities with 6 water bodies (infinity, wave & paddle pools, koi & lily ponds)",
+      "Urbanrise Genius children's learning hub & Urbanrise Pickleball Academy (India's first in a gated community)",
+      "Grohe / American Standard / Jaquar fittings, 100% DG backup (common areas & lifts) + 1 kVA backup inside each flat",
+      "TS RERA: P01100006655 | HMDA: 047109/SKP/R1/U6/HMDA12072021 | Possession: Dec 2026 – May 2027",
+      "Consultants: Architect FHD | Landscape Ecode | Structural Designtree"
+    ],
+    "locationHighlights": [
+      "Miyapur, West Hyderabad, overlooking a tranquil lake",
+      "Miyapur Metro Terminus & ORR Exit 4A: 5 minutes away",
+      "Sentia Global School & Mirra Hospital: 3 minutes away",
+      "Cyber Towers (20 min), Financial District (30 min) & RGIA Airport (45 min)",
+      "Upcoming growth catalysts nearby: 490-acre IT parks, Twin IT towers (30,000+ employees) & 310-acre electronics cluster"
+    ],
+    "nearbyLocations": [
+      "Schools: Sentia Global School (3 min), Vikas Concept School (5 min), Oakridge Int'l (10 min), Delhi Public School (10 min), Creek Int'l (10 min)",
+      "Hospitals: Mirra Hospital (3 min), Vijaya Hospital (10 min), Shankar Nethralaya (10 min), SLG Hospital (10 min), Malla Reddy Hospital (25 min), Usha Mullapudi Hospital (30 min)",
+      "Malls: GSM Mall (15 min), Manjeera Mall (15 min), Forum Sujana Mall (15 min), Sarath City Capital Mall (20 min)",
+      "Corporate Parks & Connectivity: Miyapur Metro Terminus (5 min), ORR Exit 4A (5 min), Miyapur Bus Stand (10 min), Cyber Towers (20 min), Raheja Mindspace (25 min), Financial District (30 min), RGIA Airport (45 min)"
+    ],
+    "locationFeatures": [
+      "Metro & ORR at the doorstep: Miyapur Metro Terminus and ORR Exit 4A both 5 minutes away",
+      "Lakefront views: 42-storey towers overlooking a lake with open sky and water vistas",
+      "Close to IT hubs: Cyber Towers, Mindspace & Financial District 20–30 minutes away",
+      "Everyday convenience: Top schools & hospitals 3–10 minutes away; major malls 15–20 minutes away",
+      "Future growth: Nearby 490-acre IT parks, twin IT towers & 310-acre electronics cluster",
+      "Easy postpaid entry: Pay 10% now and nothing until handover under \"Pay When You Live\""
+    ],
+    "amenities": [
+      "Clubhouse (1 Lakh+ Sq.Ft.) & Terrace: Swimming Pool, Spa, Hydrotherapy, Gym, Salon, Squash, Badminton, Billiards, Board Games, Grocery Store, Café, ATM, Pharmacy, Terrace Sunset Pool, Bar & Lounge & Interactive Space",
+      "Rooftops (70,000 Sq.Ft.) & 15 Sky Lounges (3/Tower): 500 m Elevated Sky Walk, Yoga & Meditation Zone, Interactive Lounge, Private BBQ w/ Party Lounge, Dining with Nature, Sky-View Co-Working, Mini Theatre / Open-Air Private Cinema, Swings & Game Zone",
+      "Ground Level: Urbanrise Pickleball Academy & Court, Tennis Court, Half Basketball Court, Cricket Nets, Outdoor TT, Skating Rink, Outdoor Gym, Wave Pool, Kids' Play & Sand Pit, Elevated Deck, Seating Plaza, Banquet Lawn, Outdoor Café Lounge & Tree-House BBQ",
+      "Podium Level: Infinity Pool, Sky Pool, Paddle Pool w/ Jumping Fountain, Koi & Lily Ponds, Hammock Park, Great Lawn, Zen Garden, Loft Net, Sunken Gazebo & Seating, Yoga/Meditation Decks, Bookworm Pavilion, Tropical Forest Walk, Tree-Desk Garden, Elevated Tree Walk & Stepped Plaza",
+      "Urbanrise Genius (Children's Hub): Tuition (Grades 4–10), Classical & Modern Dance (Bharatanatyam, Kuchipudi, Odissi, Hip-Hop), Music, Arts, AI & Robotics & Martial Arts"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "3 BHK + 2 Toilets (East / West)",
+        "size": "1,509 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "₹1.31 Cr* (All-Inclusive · T&C apply)"
+      },
+      {
+        "configuration": "3 BHK + 3 Toilets (East / North)",
+        "size": "1,839 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "₹1.56 Cr* (All-Inclusive · T&C apply)"
+      },
+      {
+        "configuration": "4 BHK + 3 Toilets (East Facing)",
+        "size": "2,309 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Not available (Contact agent for live price)"
+      },
+      {
+        "configuration": "4 BHK + 3 Toilets (West Facing)",
+        "size": "2,339 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Not available (Contact agent for live price)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Payment Plan – \"Pay When You Live\" (Postpaid Homes)",
+        "value": "Now (on booking): 10% | Till handover: Nothing | Balance: At handover (detailed handover terms, price per sq.ft., breakup of charges, floor plans & room layouts: Not available in the files)"
+      },
+      {
+        "label": "All-Inclusive Poster Pricing (T&C Apply)",
+        "value": "3 BHK + 2T (1,509 sft · E/W): ₹1.31 Cr* | 3 BHK + 3T (1,839 sft · E/N): ₹1.56 Cr* | 4 BHK + 3T (2,309 sft E & 2,339 sft W): Price Not available"
+      },
+      {
+        "label": "Approvals, Possession & Consultants",
+        "value": "TS RERA No.: P01100006655 | HMDA Building Approval: 047109/SKP/R1/U6/HMDA12072021 | Possession: December 2026 – May 2027 | Architect: FHD | Landscape: Ecode | Structural: Designtree"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "mpm-barsana",
+    "slug": "mpm-barsana",
+    "name": "MPM Barsana",
+    "tagline": "Royalty is an Art. Make it Your Address.",
+    "developerName": "MPM Group",
+    "location": "Banjara Hills",
+    "specificAddress": "Road No. 12, Banjara Hills, Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "4 BHK",
+      "4 BHK + Home Theatre"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 598,
+    "avgPricePerSqFt": "₹14,999/sq.ft. (Base Price)",
+    "areaRange": "3,987 – 5,049 sq.ft.",
+    "carpetAreaRange": "Not available (Varies by unit plan)",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "Not available",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/mpm-barsana/1.jpg",
+    "gallery": [
+      "/projects/mpm-barsana/1.jpg"
+    ],
+    "description": "MPM Barsana is an exclusive boutique collection of 69 luxury 4 BHK residences on Road No. 12, Banjara Hills, developed by MPM Group (a Girish Mallpani initiative). Inspired by the palatial heritage of Barsana and the story of Radha and Krishna—expressed through the tulsi leaf and Krishna's flute—it pairs modern architectural elegance with traditional artistic poise across 1.4 acres, rising 10 residential levels above 3 basement parking levels.\n\nOffering six expansive configurations from 3,987 to 5,049 sq.ft. (8 homes per floor across Wing A and Wing B, including East/West 4 BHK + Home Theatre suites and North-facing 4 BHK layouts), every home features 3 included car parks, imported marble flooring, engineered wood in the master suite and home theatre, Grohe/Kohler fittings, DGU windows, VRV/VRF AC provision, biometric smart locks, basic home automation, EV charging provision, and 100% DG backup (excl. EV). Multi-level amenities span landscaped outdoors, indoor club facilities (including a temperature-controlled pool, podcast studio, and banquet hall), and a landscaped terrace.",
+    "reraNumber": "P02500011423",
+    "projectHighlights": [
+      "1.4 acres | Only 69 luxury residences | 10 levels over 3 basement parking levels",
+      "Exclusively 4 BHK & 4 BHK + Home Theatre configurations (3,987 – 5,049 sq.ft.) with 8 homes/floor across Wing A & Wing B",
+      "3 car parks included with every home + EV charging provision & drivers' lounge with toilet",
+      "Multi-level experiences: Landscaped outdoors, indoor club (temperature-controlled pool, podcast studio, conference/business centre) & landscaped terrace",
+      "Imported marble flooring, engineered wood (master bedroom & home theatre), Grohe/Kohler fittings & designer main door w/ biometric lock",
+      "Double-glazed windows (DGU), VRV/VRF AC provision, basic home automation, Mitsubishi/Schindler AC lifts & ANPR/access-card security",
+      "100% DG backup per apartment (except EV charging) | Base price: ₹14,999/sq.ft.",
+      "Approvals: GHMC Permit 4490/GHMC/SWBP/KHB1/2026 | TG RERA No.: P02500011423 | Possession: Not available"
+    ],
+    "locationHighlights": [
+      "Road No. 12, Banjara Hills — one of Hyderabad's most prestigious established neighbourhoods",
+      "Omega Hospitals (2 km), Renova Hospitals (2.5 km) & Care Hospitals (3.5 km)",
+      "Meridian School (2.5 km), Bharatiya Vidya Bhavan (4 km) & DAV Public School (6 km)",
+      "City Center Mall (3.5 km), GVK One (4 km), Taj Krishna (4 km) & Hyatt Place (4 km)",
+      "KBR National Park (5 km) & Vengal Rao Park (4 km)"
+    ],
+    "nearbyLocations": [
+      "Hospitals: Omega Hospitals (2 km), Renova Hospitals (2.5 km), Care Hospitals (3.5 km)",
+      "Schools: Meridian School (2.5 km), Bharatiya Vidya Bhavan (4 km), DAV Public School (6 km)",
+      "Malls: City Center Mall (3.5 km), GVK One (4 km)",
+      "Hotels & Parks: Taj Krishna (4 km), Hyatt Place (4 km), Park Hyatt (6 km), Vengal Rao Park (4 km), KBR National Park (5 km)"
+    ],
+    "locationFeatures": [
+      "Prestigious address: Road No. 12, Banjara Hills is among Hyderabad's most sought-after luxury addresses",
+      "Healthcare close by: Omega, Renova & Care hospitals all within 2–3.5 km",
+      "Top schools: Meridian, Bharatiya Vidya Bhavan & DAV within 2.5–6 km",
+      "Shopping & hospitality: City Center, GVK One, Taj Krishna, Hyatt Place & Park Hyatt within 6 km",
+      "Green escapes: KBR National Park (5 km) and Vengal Rao Park (4 km) nearby",
+      "Quiet & exclusive: Low-density enclave of only 69 residences on 1.4 acres"
+    ],
+    "amenities": [
+      "Social & Business: Banquet Hall w/ Dining/Multipurpose Area & Kitchen, Café / Coffee Lounge, Library Lounge, Cards Room, Podcast Studio, Conference & Business Centre, Guest Rooms / Suites & Society Office",
+      "Wellness: Temperature-Controlled Swimming Pool w/ Deck, Kids' / Toddlers' Pool, Gymnasium, Yoga / Dance Studio & Multipurpose Room",
+      "Sports: Pickleball Court, Half Basketball Court, Box Cricket, Indoor Badminton Courts w/ Viewing Gallery & Indoor Games",
+      "Other & Utility: Landscaped Terrace Amenities, Landscaped Open Areas, Grand Entrance Lobby & Porch, Drivers' Lounge w/ Toilet, Ironing / Laundry Room & Car Wash Provision"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "Units 04, 05 · 4 BHK (North Facing)",
+        "size": "3,987 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base ₹14,999/sft + ₹100/sft North + extras"
+      },
+      {
+        "configuration": "Units 01, 08 · 4 BHK (North Facing)",
+        "size": "4,482 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base ₹14,999/sft + ₹100/sft North + extras"
+      },
+      {
+        "configuration": "Unit 06 · 4 BHK + Home Theatre (East Facing)",
+        "size": "4,491 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base ₹14,999/sft + ₹200/sft East + extras"
+      },
+      {
+        "configuration": "Unit 03 · 4 BHK + Home Theatre (West Facing)",
+        "size": "4,491 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base ₹14,999/sft + extras"
+      },
+      {
+        "configuration": "Unit 02 · 4 BHK + Home Theatre (East Facing)",
+        "size": "5,049 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base ₹14,999/sft + ₹200/sft East + extras"
+      },
+      {
+        "configuration": "Unit 07 · 4 BHK + Home Theatre (West Facing)",
+        "size": "5,049 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base ₹14,999/sft + extras"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Base Price, Amenities & Premiums (Per Sq.Ft. unless stated)",
+        "value": "Base Price: ₹14,999/sft | Clubhouse (incl. terrace), Infra & 3 Car Parks: ₹750/sft | Floor Rise (from 4th floor): ₹75/sft per floor | East Facing: ₹200/sft | North Facing: ₹100/sft | Additional Car Park (subject to avail.): ₹5,00,000"
+      },
+      {
+        "label": "Corpus, Maintenance, Deposits & Statutory Taxes",
+        "value": "Token Advance: ₹10,00,000 + GST | Corpus Fund: ₹100/sft | 12-Month Adv. Maint.: ₹72/sft (₹6/sft/mo; payable 15 days before regn.) | Legal & Docs: ₹30,000 | Flat Handling (non-refundable): ₹30,000 | Caution Deposit (refundable): ₹1,00,000 | GST: 5% sale + 18% other charges | 1% TDS deducted by buyer | Stamp duty, regn. & mutation extra"
+      },
+      {
+        "label": "12-Stage Payment Schedule (100% of Sale + GST)",
+        "value": "On booking: 10% | Agreement of sale (within 15 days): 10% | Foundation: 10% | Ground floor slab: 10% | 3rd, 6th, 9th & Terrace slabs: 10% each | Blockwork & plastering: 5% | Doors & windows: 5% | Flooring: 5% | Registration or handover (whichever earlier): 5%"
+      },
+      {
+        "label": "Approvals & Possession",
+        "value": "GHMC Building Permission: 4490/GHMC/SWBP/KHB1/2026 | TG RERA No.: P02500011423 | Possession: Not available"
       }
     ],
     "planDiagrams": [],

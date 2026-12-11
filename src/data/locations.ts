@@ -191,4 +191,22 @@ export const HYDERABAD_LOCATIONS: LocationInfo[] = [
     keyHighlights: ['ORR Exit 3 Muthangi Junction at doorstep', 'Direct NH-65 Mumbai Highway frontage', 'CANDIIDUS Int’l School (0.5 km) & PIMS Hospital (1.5 km)', 'Near Sandvik, Amazon sort centre & industrial corridor'],
     growthScore: 'Ready & Growth Highway Corridor',
   },
+  {
+    id: 'Miyapur',
+    name: 'Miyapur',
+    tagline: 'West Hyderabad Red Line Metro terminus & ORR Exit 4A corridor overlooking scenic lakes',
+    distanceToFinancialDistrict: '30 Mins via ORR',
+    distanceToAirport: '45 Mins via ORR',
+    keyHighlights: ['Miyapur Metro Terminus & ORR Exit 4A within 5 mins', 'Sentia Global School & Mirra Hospital within 3 mins', '20 mins to Cyber Towers & 25 mins to Raheja Mindspace', 'Upcoming 490-acre IT parks, twin IT towers & 310-acre electronics cluster'],
+    growthScore: 'Metro & Future IT Corridor',
+  },
+  {
+    id: 'Banjara Hills',
+    name: 'Banjara Hills',
+    tagline: 'Hyderabad’s premier heritage ultra-luxury neighbourhood anchored by Road No. 12 & KBR Park',
+    distanceToFinancialDistrict: '20 – 25 Mins',
+    distanceToAirport: '35 – 40 Mins',
+    keyHighlights: ['Prestigious Road No. 12 address near KBR National Park (5 km)', 'Omega (2 km), Renova (2.5 km) & Care Hospitals (3.5 km)', 'City Center Mall (3.5 km) & GVK One (4 km)', 'Taj Krishna, Hyatt Place (4 km) & Park Hyatt (6 km)'],
+    growthScore: 'Ultra-Luxury Heritage Core',
+  },
 ];
