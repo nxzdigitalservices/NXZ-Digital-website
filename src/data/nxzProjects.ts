@@ -5113,5 +5113,482 @@ export const NXZ_PROJECTS: NXZProject[] = [
     ],
     "planDiagrams": [],
     "driveDocuments": []
+  },
+  {
+    "id": "dev-vanam",
+    "slug": "dev-vanam",
+    "name": "Dev Vanam",
+    "tagline": "Residential Gated Villa Plots at Patancheru, near ORR Exits 3 & 4",
+    "developerName": "M/s Devansh Infra LLP",
+    "location": "Patancheru (ORR Exit 3 · Muthangi)",
+    "specificAddress": "Between Muttangi (ORR Exit 3) & Sultanpur (ORR Exit 4), Patancheru, Sangareddy District",
+    "propertyType": "Plots",
+    "configurations": [
+      "Plots"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 45,
+    "avgPricePerSqFt": "Not available (Contact agent for rate per sq.yd.)",
+    "areaRange": "149.72 – 284.82 sq.yd. (Most plots ~179 – 185 sq.yd.)",
+    "carpetAreaRange": "Not applicable (Gated Villa Plots)",
+    "statusBadge": "Upcoming · Draft Layout Approved",
+    "statusType": "upcoming",
+    "possessionYear": "Not available",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/dev-vanam/1.jpg",
+    "gallery": [
+      "/projects/dev-vanam/1.jpg"
+    ],
+    "description": "Dev Vanam is a low-density gated villa-plot community by M/s Devansh Infra LLP in Patancheru, Sangareddy District, positioned between Muttangi (ORR Exit 3) and Sultanpur (ORR Exit 4) in Hyderabad's fast-growing western corridor. Spanning about 8 acres (33,993.33 sq.m net layout), it offers just 101 Vaastu-compliant plots from 149.72 to 284.82 sq.yd. across East (52) and West (49) facings, with most plots measuring ~179 – 185 sq.yd.\n\nOver a quarter of the net layout (~2.35 acres / 27.95%) is dedicated to open spaces featuring ~2 acres of landscaped gardens, a running track, reflexology path, yoga & meditation zone, outdoor gym, clubhouse, temple, party lawn, multi-purpose festival/market plaza, kids' zone, and net cricket, badminton & pickleball courts. Planned infrastructure includes CC and paver roads, underground drainage, water lines, a grand entrance arch, 24/7 security, and proposed 100 ft roads on two sides linking toward Patancheru and ORR Exit 4.",
+    "reraNumber": "Awaiting (GHMC Draft Permit: 4230/GHMC/SWDL/SLP1/2026)",
+    "projectHighlights": [
+      "About 8 acres (33,993.33 sq.m net layout) | Only 101 Vaastu-compliant villa plots",
+      "Plot sizes ~150 – 285 sq.yd. (149.72 – 284.82 sq.yd.; most ~179 – 185 sq.yd.) | East: 52 | West: 49",
+      "~2.35 acres of open space (27.95% of layout) with clubhouse, party lawn, temple & multi-purpose plaza",
+      "CC & paver roads, underground drainage, water line, grand entrance arch & 24/7 security",
+      "Proposed 100 ft roads on two sides linking towards Patancheru & ORR Exit 4 | 100% clear title (per developer)",
+      "GHMC / CMC Tentative (Draft) Layout Permit: 4230/GHMC/SWDL/SLP1/2026 (dated 22-07-2026) | File: 013621/GHMC/06190/SWDL/SLP1/2026",
+      "TG RERA: Awaiting (Not available) | Pricing & payment plan: Not available"
+    ],
+    "locationHighlights": [
+      "Patancheru, Sangareddy District — between Muttangi (ORR Exit 3) & Sultanpur (ORR Exit 4)",
+      "~10 minutes from Patancheru, Mumbai Highway & Medical Device Park",
+      "~20 minutes from ICRISAT, BHEL & IIT Hyderabad",
+      "~30 minutes from Financial District, Gachibowli, HITEC City & Airport (per developer)",
+      "Proposed 100 ft roads on two sides towards Patancheru & ORR Exit 4"
+    ],
+    "nearbyLocations": [
+      "Within 10 Min: Patancheru, Mumbai Highway & Medical Device Park",
+      "Within 20 Min: ICRISAT, BHEL & IIT Hyderabad",
+      "Within 30 Min: Financial District, Gachibowli, HITEC City & Airport (per developer)",
+      "Schools & Colleges (Distance Not available): DWPS, Genesis, Rainbow, Chaitanya & Ellenki College",
+      "Shopping & Healthcare (Distance Not available): D-Mart, Bhavani, Raj Lakshmi, Max, Medicover, Apollo & MedPlus"
+    ],
+    "locationFeatures": [
+      "Two ORR exits nearby: Positioned between Muttangi (Exit 3) and Sultanpur (Exit 4) for fast ORR access",
+      "Highway access: Close to Mumbai Highway (NH-65) and Patancheru town",
+      "Growing job hub: Near Medical Device Park (~10 min), BHEL, ICRISAT & IIT Hyderabad (~20 min)",
+      "Future roads: Proposed 100 ft roads on two sides enhancing connectivity and appreciation",
+      "Everyday needs: Schools, D-Mart & multi-specialty hospitals in the surrounding belt",
+      "Low density: Only 101 plots with over a quarter of the net layout preserved as open space"
+    ],
+    "amenities": [
+      "Clubhouse & Community: Clubhouse, Party Lawn, Temple & Multi-Purpose Plaza for Festivals, Markets & Fairs",
+      "Wellness & Fitness: ~2 Acres of Garden, Yoga & Meditation Zone, Reflexology Path, Running Track & Outdoor Gym",
+      "Sports: Net Cricket, Badminton Court & Pickleball Court",
+      "Kids' Zone: Active Recreation Area, Sand Pit & Board-Games Seating",
+      "Infrastructure: Grand Entrance Arch, 24/7 Security, CC & Paver Roads, Underground Drainage & Water Line"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "Below 175 sq.yd. (2 Plots · Incl. Smallest Plot 99 East)",
+        "size": "149.72 – <175 sq.yd.",
+        "carpetArea": "Not applicable (Open Villa Plot)",
+        "price": "Not available (Contact agent)"
+      },
+      {
+        "configuration": "175 – 200 sq.yd. (87 Plots · Most ~179 – 185 sq.yd.)",
+        "size": "175 – 200 sq.yd.",
+        "carpetArea": "Not applicable (Open Villa Plot)",
+        "price": "Not available (Contact agent)"
+      },
+      {
+        "configuration": "200 – 250 sq.yd. (7 Plots)",
+        "size": "200 – 250 sq.yd.",
+        "carpetArea": "Not applicable (Open Villa Plot)",
+        "price": "Not available (Contact agent)"
+      },
+      {
+        "configuration": "Above 250 sq.yd. (5 Plots · Incl. Largest Plot 70 East)",
+        "size": "250 – 284.82 sq.yd.",
+        "carpetArea": "Not applicable (Open Villa Plot)",
+        "price": "Not available (Contact agent)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Pricing & Payment Plan",
+        "value": "Price per sq.yd., extra charges & payment plan: Not available (contact our agent for pre-launch/launch pricing)"
+      },
+      {
+        "label": "101-Plot Inventory & Facing Breakdown",
+        "value": "East Facing: 52 plots | West Facing: 49 plots | Smallest: 149.72 sq.yd. (Plot 99, East) | Largest: 284.82 sq.yd. (Plot 70, East) | Most plots ~179 – 185 sq.yd. | 100% Vaastu-compliant & 100% clear title (per developer)"
+      },
+      {
+        "label": "Draft Layout Area Split (33,993.33 sq.m / ~8 Acres Net)",
+        "value": "Plotted area: 15,974.60 sq.m (46.99%) | Open space: 9,502.54 sq.m (27.95% · ~2.35 acres) | Roads: 7,216.97 sq.m (21.23%) | Social infrastructure: 932.62 sq.m (2.74%) | Utility area: 366.60 sq.m (1.08%)"
+      },
+      {
+        "label": "Approvals (GHMC Draft Layout & RERA Status)",
+        "value": "GHMC / CMC Tentative (Draft) Layout Permit No.: 4230/GHMC/SWDL/SLP1/2026 (dated 22-07-2026) | File No.: 013621/GHMC/06190/SWDL/SLP1/2026 | TG RERA: Awaiting (Not available)"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "vertex-florenza",
+    "slug": "vertex-florenza",
+    "name": "Vertex Florenza",
+    "tagline": "Live the 4th Dimension of Living",
+    "developerName": "Vertex Viva & Kedar Homes",
+    "location": "Tukkuguda",
+    "specificAddress": "Tukkuguda, Srisailam Highway, near ORR Exit 14, South Hyderabad",
+    "propertyType": "Villas",
+    "configurations": [
+      "4 BHK",
+      "5 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 696,
+    "avgPricePerSqFt": "₹13,000/sq.ft. (Base Price)",
+    "areaRange": "5,353 – 6,873 sq.ft. (355 & 468 sq.yd. Plots; layout up to 492 sq.yd.)",
+    "carpetAreaRange": "Not available (G + 2 Triplex Villas)",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "Not available",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/vertex-florenza/1.jpg",
+    "gallery": [
+      "/projects/vertex-florenza/1.jpg"
+    ],
+    "description": "Vertex Florenza is a 16.5-acre luxury gated triplex villa community at Tukkuguda on the Srisailam Highway near ORR Exit 14 in South Hyderabad, jointly developed by Vertex Viva and Kedar Homes (backed by Vertex's 30+ years of experience). Marketed as \"4D Homes\"—adding imagination to luxury, lifestyle, and location—it comprises 105 G+2 villas: 4 BHK homes on 355 sq.yd. plots and 5 BHK homes on 468 sq.yd. plots with total saleable areas from 5,353 to 6,873 sq.ft. (with larger plots of 400, 436, and 492 sq.yd. also shown in the site layout).\n\nDesigned by Local Origin Studio with landscaping by Studio Confluence, every villa offers a double-height living space, home theatre, imported marble in drawing, living and dining areas, and provision for an internal elevator, alongside 100% DG backup, hydropneumatic water supply, STP, rainwater harvesting, intercom, and EV charging provision. Anchored by the 35,000 sq.ft. Club Florenza, outdoor sports arena, and banyan-tree kids' zone beside a protected reserved forest and walkable golf course, it sits 3 minutes from ORR Exit 14 and 5 minutes from Rajiv Gandhi International Airport in the Fourth City growth corridor.",
+    "reraNumber": "P02400009023",
+    "projectHighlights": [
+      "16.5 acres | 105 triplex villas (G+2) — 4D Homes at Tukkuguda, ORR Exit 14",
+      "4 & 5 BHK villas on 355 & 468 sq.yd. plots (layout also shows 400, 436 & 492 sq.yd.) | 5,353 – 6,873 sq.ft.",
+      "35,000 sq.ft. clubhouse (Club Florenza) | 150 ft entrance road | Golf course within walking distance",
+      "Adjacent to protected green forest area | Double-height living space & home theatre in every villa",
+      "Provision for internal elevator | Imported marble in drawing, living & dining areas",
+      "100% DG backup, hydropneumatic water supply, STP, rainwater harvesting, intercom & EV charging provision",
+      "Developer: Vertex Viva & Kedar Homes | Architecture: Local Origin Studio | Landscape: Studio Confluence",
+      "HMDA approved (per project details) | TG RERA No.: P02400009023 | Possession: Not available"
+    ],
+    "locationHighlights": [
+      "Tukkuguda, on the Srisailam Highway (600 m away), near ORR Exit 14",
+      "ORR Exit 14 is 3 minutes away | Hardware Park is 4 minutes away",
+      "Rajiv Gandhi International Airport (and 1,500-acre Aerocity) is 5 minutes away",
+      "Fab City (E-City) is 8 minutes away | Wonderla is 10 minutes away",
+      "Gateway to the planned Fourth City growth corridor"
+    ],
+    "nearbyLocations": [
+      "3 Min: ORR (Exit 14) | 600 m: Srisailam Highway | Walking Distance: Golf Course",
+      "4 – 5 Min: Hardware Park (4 min) & Rajiv Gandhi International Airport (5 min)",
+      "8 – 10 Min: Fab City / E-City (8 min) & Wonderla (10 min)",
+      "20 – 30 Min: DRDO (20 min) & Gachibowli (30 min)",
+      "Nearby (Time Not available): TCS Adibatla & RR District Collectorate"
+    ],
+    "locationFeatures": [
+      "Airport next door: RGI Airport is 5 minutes away alongside the growing 1,500-acre Aerocity",
+      "Seamless ORR access: ORR Exit 14 is 3 minutes away linking directly to Gachibowli and the city",
+      "Fourth City gateway: Positioned right at the entrance to South Hyderabad's planned Fourth City",
+      "Major employment hubs: Hardware Park, Fab City (E-City), TCS Adibatla & DRDO close by",
+      "Protected forest & golf: Borders a protected green forest area with a golf course at walking distance",
+      "Weekend leisure: Wonderla amusement park just 10 minutes away"
+    ],
+    "amenities": [
+      "Club Florenza (35,000 sq.ft.): Grand Entrance Lobby, Banquet Hall, Crèche, Indoor Games, Billiards, Conference Room, Badminton Courts, Gym, Yoga / Meditation Space, Swimming Pool with Seating Deck & Guest Suites",
+      "Sports Arena Amidst the Greens: Full Basketball Court, Futsal Court, Pickleball Court & Multi-Sport Court",
+      "Landscape & Community: Kids' Play Area Under the Banyan Tree, Multipurpose Pavilion, Celebration Zone, Party Lawn, Seating Pods, Shaded Pathways, 4.5 m Wide Pedestrian Pathways, Green Pockets & Entry Plaza with Waiting Lounge",
+      "Infrastructure & Specs: 150 ft Entrance Road, 100% DG Power Backup, Hydropneumatic Water Supply, STP, Rainwater Harvesting, Intercom & EV Charging Provision"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "4 BHK Triplex Villa · East Facing (355 sq.yd. | 49'3\" × 65')",
+        "size": "5,402 sq.ft. (G 2,154 | F 1,775 | S 1,473)",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹13,000/sft + ₹750/sft East + extras"
+      },
+      {
+        "configuration": "4 BHK Triplex Villa · West Facing (355 sq.yd. | 49'3\" × 65')",
+        "size": "5,353 sq.ft. (G 2,144 | F 1,840 | S 1,369)",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹13,000/sft + extras"
+      },
+      {
+        "configuration": "5 BHK Triplex Villa · East Facing (468 sq.yd. | 55.7' × 75.4')",
+        "size": "6,873 sq.ft. (G 2,571 | F 2,293 | S 2,009)",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹13,000/sft + ₹750/sft East + extras"
+      },
+      {
+        "configuration": "5 BHK Triplex Villa · West Facing (468 sq.yd. | 55.7' × 75.4')",
+        "size": "6,572 sq.ft. (G 2,543 | F 2,167 | S 1,862)",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹13,000/sft + extras"
+      },
+      {
+        "configuration": "Larger Layout Plots (400, 436 & 492 sq.yd.)",
+        "size": "Floor plans: Not available in brochure",
+        "carpetArea": "Not available",
+        "price": "Contact agent for availability & pricing"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Price Structure & Facing / Location Premiums",
+        "value": "Base price: ₹13,000/sq.ft. | Corner villa: ₹300/sq.ft. | East facing: ₹750/sq.ft. | North-east corner: ₹1,500/sq.ft. | Park view / club facing: ₹300/sq.ft. (Prices may change without notice)"
+      },
+      {
+        "label": "Clubhouse, Corpus, Maintenance & Statutory Charges",
+        "value": "Clubhouse construction & membership, amenities & infrastructure: ₹20,00,000 | Corpus fund: ₹70/sq.ft. | Maintenance – 1st yr: ₹5/sq.ft./mo | 2nd yr: ₹6/sq.ft./mo (paid 15 days before registration) | Legal & documentation: ₹30,000 | Caution deposit: ₹20,000 | Debris removal & misc (non-refundable): ₹20,000 | GST, stamp duty & statutory fees: As applicable | 1% TDS deducted from each payment by buyer"
+      },
+      {
+        "label": "8-Stage Payment Schedule (100%)",
+        "value": "On booking: ₹10,00,000 | Within 15 days of booking (incl. booking amount): 25% + GST | Start of footing: 25% + GST | 1st slab completed: 13% + GST | 2nd slab completed: 13% + GST | 3rd slab completed: 14% + GST | Flooring completed: 5% + GST | At registration: 5% + GST"
+      },
+      {
+        "label": "Consultants, Approvals & Inventory Note",
+        "value": "Architecture: Local Origin Studio | Landscape: Studio Confluence | HMDA Approved (per project brief) & TG RERA: P02400009023 | Possession: Not available | Site layout also includes 400, 436 & 492 sq.yd. plots; brochure floor plans are for 355 & 468 sq.yd."
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "vertex-calista",
+    "slug": "vertex-calista",
+    "name": "Vertex Calista",
+    "tagline": "Where Luxury Meets Legacy",
+    "developerName": "Vertex Viva",
+    "location": "Tukkuguda",
+    "specificAddress": "Tukkuguda, near ORR Exit 14 & Srisailam Highway (next to Vertex Florenza), South Hyderabad",
+    "propertyType": "Villas",
+    "configurations": [
+      "3 BHK",
+      "4 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 443,
+    "avgPricePerSqFt": "₹12,000/sq.ft. (Base Price)",
+    "areaRange": "3,690 – 4,445 sq.ft. (226 – 387.5 sq.yd. Plots)",
+    "carpetAreaRange": "Not available (G + 2 Triplex Cluster Villas)",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "Not available",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/vertex-calista/1.jpg",
+    "gallery": [
+      "/projects/vertex-calista/1.jpg"
+    ],
+    "description": "Vertex Calista is an ~10.67-acre gated villa community by Vertex Viva at Tukkuguda near ORR Exit 14 in South Hyderabad, situated right next to Vertex Florenza. Planned as a dual-cluster \"cluster community\" across Calista North and Calista South with separate gated entries and a grand 150 ft entrance road, it offers 123 triplex (G+2) 3 and 4 BHK villas on plots ranging from 226 to 387.5 sq.yd., with main brochure villa saleable areas from 3,690 to 4,445 sq.ft.\n\nEach G+2 villa is crafted with an internal lift, courtyard and open-to-sky areas, family living and dining spaces, staff room, puja room, and a second floor featuring a bedroom/home theatre, gym space, bar counter (in 280 sq.yd. villas), and terrace. Residents enjoy landscaped pocket parks between villa rows, 12 m and 10.5 m wide internal roads, and a modern clubhouse with a rooftop swimming pool, just 3 minutes from ORR Exit 14 and 5 minutes from Rajiv Gandhi International Airport.",
+    "reraNumber": "P02400010884 (North) | P02400010887 (South)",
+    "projectHighlights": [
+      "About 10.67 acres | 123 triplex villas (G+2) in 3 & 4 BHK layouts across Calista North & Calista South",
+      "Plots from 226 sq.yd. (up to 387.5 sq.yd. on site layout) | Main villa types: 3,690 – 4,445 sq.ft.",
+      "Clubhouse with rooftop swimming pool & deck | 150 ft grand entrance road",
+      "Internal lift provision, courtyard & open-to-sky spaces, home theatre / lounge, gym & terrace in every villa",
+      "12 m and 10.5 m wide internal roads | Separate entries for Calista North & South | Next to Vertex Florenza",
+      "Developer: Vertex Viva | TG RERA (North): P02400010884 | TG RERA (South): P02400010887 | Possession: Not available"
+    ],
+    "locationHighlights": [
+      "Tukkuguda, near ORR Exit 14 and Srisailam Highway (right next to Vertex Florenza)",
+      "ORR Exit 14 is 3 minutes away | Rajiv Gandhi International Airport is 5 minutes away",
+      "Close to the airport's 1,500-acre Aerocity",
+      "Easy access to Fab City, Financial District, Future City & Pharma City (exact time: Not available)",
+      "Close to Aga Khan Academy, Sancta Maria & Manchester Global School (minutes away per project details)"
+    ],
+    "nearbyLocations": [
+      "3 Min: ORR (Exit 14) | 5 Min: Rajiv Gandhi International Airport",
+      "\"Minutes Away\": Aga Khan Academy, Sancta Maria & Manchester Global School",
+      "Nearby (Time Not available): Tukkuguda Bus Stand, Delhi Public School, Novotel & World Trade Center",
+      "Nearby (Time Not available): Hardware Park, DRDO, DRDL, Wonderla, Ravirala Lake & TCS Adibatla",
+      "Regional Links (Time Not available): Fab City, Financial District, Future City & Pharma City (Golf course at Vertex Giga City promoted in brochure)"
+    ],
+    "locationFeatures": [
+      "Airport next door: RGI Airport is ~5 minutes away alongside the growing 1,500-acre Aerocity",
+      "ORR connectivity: ORR Exit 14 is 3 minutes away linking smoothly to Financial District & Hyderabad",
+      "Future growth: Positioned close to the planned Future City and Pharma City corridors",
+      "Employment hubs: Hardware Park, Fab City, TCS Adibatla, DRDO & DRDL within the surrounding zone",
+      "Leading schools: DPS, Aga Khan Academy, Sancta Maria & Manchester Global School close by",
+      "Established villa belt: Adjacent to Vertex Florenza in Tukkuguda's growing luxury villa cluster"
+    ],
+    "amenities": [
+      "Clubhouse: Rooftop Swimming Pool with Deck (Full list of clubhouse facilities: Not available — brochure shows images only)",
+      "Community & Streets: 150 ft Grand Entrance Road, Separate Entries for Calista North & Calista South, Landscaped Green Pockets & Parks Between Villa Rows, 12 m & 10.5 m Wide Internal Roads",
+      "Inside Each G+2 Villa: Internal Lift, Home Theatre / Lounge, Gym Space, Bar Counter (280 sq.yd. villas), Courtyard, Open-to-Sky Areas & Terrace",
+      "Nearby Lifestyle (Brochure): Golf Course at Vertex Giga City"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "226 sq.yd. Triplex Villa · East Facing (3 / 4 BHK)",
+        "size": "3,690 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹12,000/sft + ₹750/sft East + extras"
+      },
+      {
+        "configuration": "226 sq.yd. Triplex Villa · West Facing (3 / 4 BHK)",
+        "size": "3,705 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹12,000/sft + extras"
+      },
+      {
+        "configuration": "280 sq.yd. Triplex Villa · West Facing (4 BHK)",
+        "size": "4,310 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹12,000/sft + extras"
+      },
+      {
+        "configuration": "280 sq.yd. Triplex Villa · East Facing (4 BHK)",
+        "size": "4,445 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹12,000/sft + ₹750/sft East + extras"
+      },
+      {
+        "configuration": "Other Layout Plots (South: 228–271 | North: 258–387.5 sq.yd.)",
+        "size": "Floor plans: Not available (given only for 226 & 280 sq.yd.)",
+        "carpetArea": "Not available",
+        "price": "Contact agent for pricing"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Price Sheet & Facing / Location Premiums (May Change Without Notice)",
+        "value": "Base price: ₹12,000/sq.ft. | Corner villa: ₹300/sq.ft. | East facing: ₹750/sq.ft. | North-east corner: ₹1,500/sq.ft. | Park view / club facing: ₹300/sq.ft."
+      },
+      {
+        "label": "Clubhouse, Corpus, Maintenance & Statutory Charges",
+        "value": "Clubhouse construction & membership, amenities & infrastructure: ₹20,00,000 | Corpus fund: ₹70/sq.ft. | Maintenance – 1st yr: ₹5/sq.ft./mo | 2nd yr: ₹6/sq.ft./mo (paid 15 days before registration) | Legal & documentation: ₹30,000 | Caution deposit: ₹20,000 | Debris removal & misc (non-refundable): ₹20,000 | GST, stamp duty & statutory fees: As applicable | 1% TDS deducted from each payment by buyer"
+      },
+      {
+        "label": "8-Stage Payment Schedule (100%)",
+        "value": "On booking: ₹10,00,000 | Within 15 days of booking (incl. booking amount): 25% + GST | Start of footing: 25% + GST | 1st slab completed: 13% + GST | 2nd slab completed: 13% + GST | 3rd slab completed: 14% + GST | Flooring completed: 5% + GST | At registration: 5% + GST"
+      },
+      {
+        "label": "Cluster Plot Sizes, Villa Floor Layout & RERA",
+        "value": "Calista South plots (TG RERA P02400010887): 226, 228, 229, 231, 238, 239, 269, 271 sq.yd. | Calista North plots (TG RERA P02400010884): 258, 280, 285, 387.5 sq.yd. | Ground: Verandah, family living, dining, kitchen, utility, guest/parents' bedroom, staff room, courtyard, parking, lift | First: Lounge, balcony, puja, 2 bedrooms incl. master bedroom w/ toilets, open-to-sky space | Second: Bedroom/home theatre, powder room, gym, bar counter (280 sq.yd.), terrace | Possession: Not available"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "vertex-kingston-park",
+    "slug": "vertex-kingston-park",
+    "name": "Vertex Kingston Park",
+    "tagline": "Address. Architecture. Amenities.",
+    "developerName": "Vertex Viva",
+    "location": "Gachibowli",
+    "specificAddress": "Nallagandla, Gachibowli (100 ft road next to Nallagandla Flyover), West Hyderabad",
+    "propertyType": "Villas",
+    "configurations": [
+      "Ultra-Luxury Villas (East & West)",
+      "307, 340 & 460 sq.yd. (BHK Not available)"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 945,
+    "avgPricePerSqFt": "₹23,500/sq.ft. (Base Price)",
+    "areaRange": "4,020 – 5,720 sq.ft. (Brochure up to 7,400 sq.ft. | 171 – 634 sq.yd. Plots)",
+    "carpetAreaRange": "Not available (East & West Facing Villas)",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "Not available",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/vertex-kingston-park/1.jpg",
+    "gallery": [
+      "/projects/vertex-kingston-park/1.jpg"
+    ],
+    "description": "Vertex Kingston Park is an ultra-luxury 40-acre gated villa community by Vertex Viva (building since 1994) at Nallagandla, Gachibowli, entered directly from the existing 100 ft road beside the Nallagandla flyover. Highlighted in the brochure as the largest ultra-luxury villa gated community in Hyderabad's western corridor, half of the masterplan (~20 acres) is preserved as open green space bordering the 2,400-acre Hyderabad Central University (HCU) green belt with a lake nearby.\n\nMain villas sit on ~307, 340, and 460 sq.yd. plots in east and west facings with built-up areas starting from ~4,020 sq.ft. upward (brochure range 4,159 – 7,400 sq.ft.; odd and corner plots from ~171 to 634 sq.yd.), featuring double-height spaces, tall glass windows, and generous sit-outs. Anchored by the 50,000 sq.ft. Club Royale and a central park with a water body, mist plaza, putting green, and serpentine walking paths, it is 5 minutes from Gachibowli and 10 minutes from Wipro Circle and HITEC City.",
+    "reraNumber": "P02400002807",
+    "projectHighlights": [
+      "40 acres with ~20 acres open green space — largest ultra-luxury villa community in West Hyderabad (per brochure)",
+      "Ultra-luxury east- & west-facing villas | Main plot sizes: ~307, 340 & 460 sq.yd. (odd/corner plots ~171 – 634 sq.yd.)",
+      "Built-up area: ~4,020 sq.ft. upward (brochure range 4,159 – 7,400 sq.ft.) with double-height living spaces",
+      "50,000 sq.ft. clubhouse (Club Royale) | Central park with water body, mist plaza & putting green",
+      "Borders the 2,400-acre Hyderabad Central University (HCU) green belt with a lake nearby",
+      "50 ft & 40 ft wide internal roads | Entry on existing 100 ft road next to Nallagandla flyover",
+      "Developer: Vertex Viva | TG RERA No.: P02400002807 | Possession: Not available"
+    ],
+    "locationHighlights": [
+      "Nallagandla, Gachibowli, on the existing 100 ft road next to the Nallagandla flyover",
+      "Gachibowli is 5 minutes away | Wipro Circle and HITEC City are 10 minutes away",
+      "Jubilee Hills is 20 minutes away",
+      "Borders the 2,400-acre Hyderabad Central University green belt, with a lake nearby",
+      "Described in project literature as the \"prime nerve centre of the city\""
+    ],
+    "nearbyLocations": [
+      "Adjacent: Hyderabad Central University (2,400-acre Green Belt)",
+      "5 Min: Gachibowli",
+      "10 Min: Wipro Circle & HITEC City",
+      "20 Min: Jubilee Hills",
+      "Time Not available: Financial District, IT Hubs, Schools, Hospitals & Malls (shown on brochure map without distances)"
+    ],
+    "locationFeatures": [
+      "Central West Hyderabad address: Gachibowli is 5 minutes away; Wipro Circle & HITEC City are 10 minutes away",
+      "Green lung next door: Borders the 2,400-acre HCU green belt for fresh air and expansive views",
+      "Rare land parcel: 40 contiguous acres this close to the IT corridor is exceptionally uncommon",
+      "Low-density living: Half of the entire 40-acre layout (~20 acres) is dedicated open green space",
+      "Direct arterial entry: Access from the existing 100 ft road right beside the Nallagandla flyover"
+    ],
+    "amenities": [
+      "Club Royale (50,000 sq.ft.): Swimming Pool with Deck, Kids' Pool & Change Rooms, Spa & Salon, Gym, Yoga / Aerobics Room, Two Squash Courts, Two Badminton Courts, Billiards, Preview Theatre, Multi-Purpose Hall, Library, Business Lounge, Cafeteria, Guest Rooms, Supermarket, Clinic, Crèche & Crèche Play Area, Senior Citizens' Space",
+      "Sports Arena: Lawn Tennis Court, Basketball Court with Viewing Gallery, Practice Cricket Pitch, Skating & Multi-Use Plaza, Outdoor Gym, Putting Green & Lawn, Walking / Jogging Trail",
+      "Central Park & Landscape: Tropical Drive, Island with Water Body, Water Body & Plaza with Reed-Inspired Features, Mist Plaza with Interactive Misters & Fountains, Serpentine Pathway in Central Greens, Meditation / Exercise Decks, Lawn Plaza, Pavilion & Seating Court, Poolside Party Lawn, Children's Play Area",
+      "Entry & Infrastructure: Gateway with Security, Vendor Check Facility, Covered Waiting Lounge, Club Drop-Off, 50 ft & 40 ft Wide Internal Roads"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "307 sq.yd. Villa · East Facing",
+        "size": "4,159 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹23,500/sft + ₹750/sft East + extras"
+      },
+      {
+        "configuration": "307 sq.yd. Villa · West Facing",
+        "size": "4,020 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹23,500/sft + extras"
+      },
+      {
+        "configuration": "340 sq.yd. Villa · East Facing",
+        "size": "4,397 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹23,500/sft + ₹750/sft East + extras"
+      },
+      {
+        "configuration": "340 sq.yd. Villa · West Facing",
+        "size": "4,353 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹23,500/sft + extras"
+      },
+      {
+        "configuration": "460 sq.yd. Villa · East Facing",
+        "size": "5,720 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹23,500/sft + ₹750/sft East + extras"
+      },
+      {
+        "configuration": "460 sq.yd. Villa · West Facing",
+        "size": "5,471 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹23,500/sft + extras"
+      },
+      {
+        "configuration": "Odd-Sized & Corner Plots (~171 – 634 sq.yd.)",
+        "size": "Brochure range: 4,159 – 7,400 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Contact agent for unit quote"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Price Sheet & Maintenance / Statutory Charges",
+        "value": "Base price: ₹23,500/sq.ft. | East facing premium: ₹750/sq.ft. | Amenities charges: ₹25,00,000 | Corpus fund: ₹50,000 | Maintenance – 1st yr: ₹4/sq.ft. | Maintenance – 2nd yr: ₹4.50/sq.ft. + 18% GST | Legal & documentation: ₹30,000 | Payment schedule: Not available"
+      },
+      {
+        "label": "Available Villas Inventory (17 Units · April 2026 Layout)",
+        "value": "Total Available: 17 (Plots 256, 257, 258, 264 & 265 are in Phase 2) | West Facing (10): 79 (307.21), 80 (307.21), 92 (339.93), 96 (307.21), 167 (339.93), 182 (329.18), 234 (295.44), 256 (503), 257 (468), 258 (569) sq.yd. | East Facing (7): 99 (478.62), 100 (390.93), 118 (348.42), 135 (307.21), 203 (326.37), 264 (331), 265 (344) sq.yd."
+      },
+      {
+        "label": "Approvals & Possession",
+        "value": "TG RERA No.: P02400002807 | Developer: Vertex Viva (since 1994) | Possession: Not available"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
   }
 ];
