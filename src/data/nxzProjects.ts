@@ -5590,5 +5590,269 @@ export const NXZ_PROJECTS: NXZProject[] = [
     ],
     "planDiagrams": [],
     "driveDocuments": []
+  },
+  {
+    "id": "muppas-indraprastha",
+    "slug": "muppas-indraprastha",
+    "name": "Muppa's Indraprastha",
+    "tagline": "Luxury Villas. Timeless Living.",
+    "developerName": "Muppa Projects India Pvt. Ltd.",
+    "location": "Narsingi & Tellapur",
+    "specificAddress": "Between Gopanpally–Tellapur Road & Outer Ring Road (Osman Nagar / Tellapur), West Hyderabad",
+    "propertyType": "Villas",
+    "configurations": [
+      "4 BHK",
+      "G+2 Triplex Villas (235 – 800+ sq.yd.)"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 650,
+    "avgPricePerSqFt": "Basic ₹650 Lakhs (235 sq.yd.) | ₹770 Lakhs (300 sq.yd.)",
+    "areaRange": "3,410 – 4,600 sq.ft. (235, 300 & 400 sq.yd. Standard Plots; layout 235 – 800+ sq.yd.)",
+    "carpetAreaRange": "Not available (G + 2 Triplex Villas)",
+    "statusBadge": "Limited Inventory (9 Villas)",
+    "statusType": "ongoing",
+    "possessionYear": "Not available",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/muppas-indraprastha/1.jpg",
+    "gallery": [
+      "/projects/muppas-indraprastha/1.jpg"
+    ],
+    "description": "Muppa's Indraprastha is a luxury gated villa community by Muppa Projects India Pvt. Ltd. (IGBC member developer) in the Osman Nagar / Tellapur area of West Hyderabad, positioned between the Gopanpally–Tellapur Road and the Outer Ring Road with proposed 100 ft roads along two sides. Comprising about 300 G+2 triplex villas on plots ranging from ~235 to 800+ sq.yd., standard villas sit on 235, 300, and 400 sq.yd. plots across east, west, and north facings with built-up areas from 3,410 to 4,600 sq.ft.\n\nEach standard villa features a lift, second-floor home theatre, double-height cut-out, family lounge, puja room, servant room, open terrace, and covered parking. Residents enjoy a grand clubhouse with a half-lap Olympic-size pool, spa with steam and sauna, AC gym, indoor badminton, mini theatre, and guest rooms, plus tennis, basketball, mini soccer, 2 cricket practice pitches, a skating rink, amphitheatre, net-metered solar power, and solar-fenced perimeter security—with only 9 villas currently available.",
+    "reraNumber": "P01100000141",
+    "projectHighlights": [
+      "About 300 luxury triplex villas (G+2) on plots from ~235 to 800+ sq.yd. | Only 9 villas available",
+      "Standard plots: 235, 300 & 400 sq.yd. | Built-up area: 3,410 – 4,600 sq.ft. | East, West & North facings",
+      "Lift and second-floor home theatre in every standard villa | Double-height cut-out & puja room",
+      "Grand clubhouse with half-lap Olympic-size pool, spa (steam, sauna & massage/physiotherapy rooms), mini theatre & guest rooms",
+      "Tennis, basketball, mini soccer, 2 cricket practice pitches, skating rink & amphitheatre",
+      "Net-metered solar power, high perimeter wall with solar fence, boom barriers & CCTV with gate intercom",
+      "Proposed 100 ft roads on two sides | IGBC member developer (Muppa Projects India Pvt. Ltd.)",
+      "Approvals: TS RERA No. P01100000141 | Possession: Not available"
+    ],
+    "locationHighlights": [
+      "Osman Nagar / Tellapur area, West Hyderabad — between Gopanpally–Tellapur Road & Outer Ring Road",
+      "Proposed 100 ft roads on two sides of the layout",
+      "Close to Gachibowli, Financial District, Nallagandla & Kokapet",
+      "Near The Gaudium, Samashti, Manthan & Open Minds international schools",
+      "Near Hyderabad Central University, IIIT & ISB (exact distances & travel times: Not available)"
+    ],
+    "nearbyLocations": [
+      "Schools (Distance Not available): The Gaudium, Samashti Int'l, Manthan Int'l, Open Minds, Chirec Public, Oakridge Int'l & Delhi Public School",
+      "Universities (Distance Not available): Hyderabad Central University (HCU), IIIT & ISB",
+      "Hospitals (Distance Not available): Citizens Hospital & Continental Hospitals",
+      "IT & Business (Distance Not available): Wipro, Infosys, Microsoft, TCS, Tech Mahindra, HCL, DLF, Financial District & Wave Rock SEZ",
+      "Connectivity & Leisure (Distance Not available): Outer Ring Road, Gopanpally Junction, Lingampally MMTS, NH-65, Gachibowli Stadium, Botanical Garden, Boulder Hills & ICRISAT"
+    ],
+    "locationFeatures": [
+      "Close to the IT corridor: Near Gachibowli, Financial District and Wipro / Infosys / Microsoft campuses",
+      "Education hub: Top international schools alongside HCU, IIIT & ISB in the surrounding belt",
+      "ORR access: Layout opens towards the Outer Ring Road with proposed 100 ft roads on two sides",
+      "Healthcare access: Citizens and Continental multi-specialty hospitals in the neighbourhood",
+      "High-demand corridor: Osman Nagar, Tellapur & Gopanpally among West Hyderabad's premier residential pockets",
+      "Full-scale gated living: ~300 triplex villas with landscaped open spaces, clubhouse & multi-sport courts"
+    ],
+    "amenities": [
+      "Clubhouse – Pool & Wellness: Half-Lap Olympic-Size Pool, Toddler Pool & Jacuzzi, Poolside Juice Bar / Cafeteria, Massage / Physiotherapy Room, Steam & Sauna Room, Unisex Salon / Contemporary Spa",
+      "Clubhouse – Indoor Sports & Games: Air-Conditioned Gym, Indoor Shuttle Badminton Court, Billiards / Pool Table, Indoor Golf Putting, Foosball, Table Tennis, Chess, Cards & Carrom, Exclusive Indoor Children's Play Area",
+      "Clubhouse – Social & Services: Party Lawn w/ Split-Level Gardens, Party / Multipurpose Hall, Cafeteria, AC Guest Rooms, Mini Theatre, Yoga / Meditation / Aerobics Hall, Meeting Hall & Admin Office, Convenience Store, Crèche, Maintenance Kiosk & Guest Parking",
+      "Outdoor Amenities: Tennis Court, Basketball Court, Mini Soccer / Multipurpose Court, 2 Cricket Practice Pitches, Skating Rink / Skateboard Park, Outdoor Gym, Walking / Jogging Track, Kids' Play Areas w/ Adventure Games & Sand Pit, Amphitheatre, Stage / Gazebo, Stepped Garden / Party Lawn, Pavilions & Sit-Outs, Medicinal Plants, Feature Wall w/ Sculpture, Parks w/ Seating & Arrival Plaza w/ Drop-Off Lounge",
+      "Security & Sustainability: High Perimeter Wall w/ Solar Fence, Security Gates & Boom Barriers, CCTV Integrated w/ Gate Intercom, Net-Metered Solar Power & Boulder Strips / Bio-Swales"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "235 sq.yd. (40' × 53') · East Facing",
+        "size": "3,410 sq.ft. (G 1,210 | F 1,299 | S 727 | Park 174)",
+        "carpetArea": "Not available",
+        "price": "Basic ₹650 Lakhs + extras"
+      },
+      {
+        "configuration": "235 sq.yd. (40' × 53') · West Facing",
+        "size": "3,530 sq.ft. (G 1,157 | F 1,332 | S 849 | Park 192 · Price list: 3,470 sft)",
+        "carpetArea": "Not available",
+        "price": "Basic ₹650 Lakhs + extras"
+      },
+      {
+        "configuration": "300 sq.yd. (45' × 60') · East Facing",
+        "size": "4,055 sq.ft. (G 1,478 | F 1,527 | S 873 | Park 177)",
+        "carpetArea": "Not available",
+        "price": "Basic ₹770 Lakhs + extras"
+      },
+      {
+        "configuration": "300 sq.yd. (45' × 60') · West Facing",
+        "size": "4,045 sq.ft. (G 1,410 | F 1,464 | S 994 | Park 177)",
+        "carpetArea": "Not available",
+        "price": "Basic ₹770 Lakhs + extras"
+      },
+      {
+        "configuration": "300 sq.yd. (45' × 60') · North Facing",
+        "size": "4,095 sq.ft. (G 1,470 | F 1,497 | S 972 | Park 156)",
+        "carpetArea": "Not available",
+        "price": "Basic ₹770 Lakhs + extras"
+      },
+      {
+        "configuration": "400 sq.yd. (50' × 72') · East Facing",
+        "size": "4,535 sq.ft. (G 1,682 | F 1,708 | S 962 | Park 183)",
+        "carpetArea": "Not available",
+        "price": "Basic price: Not available (Contact agent)"
+      },
+      {
+        "configuration": "400 sq.yd. (50' × 72') · West Facing",
+        "size": "4,600 sq.ft. (G 1,673 | F 1,700 | S 1,070 | Park 157)",
+        "carpetArea": "Not available",
+        "price": "Basic price: Not available (Contact agent)"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Basic Price List (Dated 1-9-2026) & Extra Charges",
+        "value": "235 sq.yd. (40'×53' · 3,470/3,410 sft W/E): ₹650 Lakhs | 300 sq.yd. (45'×60' · 4,045/4,055/4,095 sft W/E/N): ₹770 Lakhs | Club & infra (STP, drainage, WTP, power backup): ₹20.00 Lakhs (with instalments) | Corner west: ₹20.00 Lakhs | Corner east/north: ₹25.00 Lakhs | View premium (club & park): ₹20.00 Lakhs | Extra plot area: ₹1,50,000/sq.yd. | Corpus fund: ₹2.00 Lakhs (before possession) | Maintenance: ₹3.50/sq.ft./mo + taxes | Legal & docs: ₹20,000 + GST (at reg.) | Property tax: Actual from OC date | GST & registration: As per govt rules"
+      },
+      {
+        "label": "Payment Schedule (20% / 80%)",
+        "value": "At booking: 20% (on basic cost + club & infra charges) | Within 30 days of booking: 80% | Registration happens after 100% payment; registration charges are extra"
+      },
+      {
+        "label": "Available Villas Inventory (9 Villas · Availability Poster)",
+        "value": "East: V-244 (288 sq.yd. · 3,382 sft), V-216 (320 sq.yd. · 4,055 sft), V-218 (335 sq.yd. · 4,055 sft) | West: V-41 (315 sq.yd. · 4,045 sft · Special discount, single car parking), V-63 (237 sq.yd. · 3,204 sft · Special discount, single car parking), V-85 (289 sq.yd. · 3,470 sft), V-98 (279 sq.yd. · 3,470 sft) | North: V-116 (300 sq.yd. · 4,095 sft), V-130 (300 sq.yd. · 4,095 sft)"
+      },
+      {
+        "label": "Villa Floor Layout & Approvals",
+        "value": "Ground: Living, drawing, dining, kitchen, utility, guest bedroom, servant room, lift, car parking | First: Master bedroom w/ dress area, bedroom, family lounge, puja, balcony, double-height cut-out | Second: Home theatre, bedroom, laundry, open terrace | TS RERA No.: P01100000141 | Possession: Not available"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "mahaveer-crystal-garden",
+    "slug": "mahaveer-crystal-garden",
+    "name": "Mahaveer Crystal Garden",
+    "tagline": "Experience the Luxurious Living",
+    "developerName": "Mahaveer Constructions",
+    "location": "Attapur",
+    "specificAddress": "Pillar No. 86/87, PVNR Expressway, Attapur, Hyderabad – 500 028",
+    "propertyType": "Apartment",
+    "configurations": [
+      "3 BHK",
+      "4 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 128,
+    "avgPricePerSqFt": "₹7,800 (OTP) | ₹8,300 (50% Plan) | ₹8,800/sq.ft. (CLP)",
+    "areaRange": "1,640 – 5,345 sq.ft.",
+    "carpetAreaRange": "Not available (All Corner 3 & 4 BHK Flats)",
+    "statusBadge": "Under Construction · Possession 2027",
+    "statusType": "ongoing",
+    "possessionYear": "2027",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/mahaveer-crystal-garden/1.jpg",
+    "gallery": [
+      "/projects/mahaveer-crystal-garden/1.jpg"
+    ],
+    "description": "Mahaveer Crystal Garden is a 5-acre landmark high-rise gated community by Mahaveer Constructions (\"Finest Homes & Honest Practices\"), designed by SEP architects at Attapur, Pillar No. 86/87 beside the PVNR Expressway (airport route) overlooking a 150 ft main road. Comprising 3 towers rising G+35 floors with 782 luxury corner 3 and 4 BHK apartments from 1,640 to 5,345 sq.ft.—including exclusive 5,345 sq.ft. 4 BHK + servant room sky residences in Tower 1 with just 4 homes per floor—the master plan dedicates 73% of the land to open space.\n\nConstructed with Mivan aluminium formwork and an RCC shear-wall structure, homes offer floor-to-ceiling windows, spacious balconies, VRF AC provision, piped gas, EV charging provision, and 100% DG backup, complemented by a Jain temple and Shyam Baba temple inside the community. Residents enjoy the 60,000 sq.ft. Club Kohinoor featuring a rooftop swimming pool, spa, private theatre, squash and badminton courts, banquet hall, supermarket, and crèche, alongside outdoor pools, tennis and basketball courts, cricket nets, jogging and cycling tracks, an open-air theatre, and a pet play area.",
+    "reraNumber": "P02500004287",
+    "projectHighlights": [
+      "5 acres | 3 towers | G+35 floors | 782 luxury corner homes | 73% open space",
+      "3 BHK (1,640 – 2,680 sq.ft.) & 4 BHK + servant room (5,345 sq.ft., Tower 1 with 4 homes/floor)",
+      "All corner flats (per project details) overlooking a 150 ft main road beside PVNR Expressway",
+      "60,000 sq.ft. Club Kohinoor with rooftop swimming pool, private theatre, squash, badminton & supermarket",
+      "Jain temple & Shyam Baba temple inside the community (per project details)",
+      "Aluminium formwork (Mivan) & RCC shear-wall structure | 100% DG power backup | VRF AC, EV charging & piped gas provisions",
+      "Developer: Mahaveer Constructions | Architect: SEP | TG RERA No.: P02500004287 | Expected Possession: 2027"
+    ],
+    "locationHighlights": [
+      "Pillar No. 86/87, PVNR Expressway (airport route), Attapur, Hyderabad – 500 028",
+      "Mythri Hospital is 500 m away",
+      "Jubilee Hills is 15 km away & Jubilee Hills Public School is 18 km away",
+      "Financial District and Nampally Railway Station are 25 km away",
+      "Rajiv Gandhi International Airport is 30 km away | Easy access to Mehdipatnam, Banjara Hills & Old City"
+    ],
+    "nearbyLocations": [
+      "Beside Project: PVNR Expressway | 500 m: Mythri Hospital",
+      "15 – 18 km: Jubilee Hills (15 km) & Jubilee Hills Public School (18 km)",
+      "25 km: Financial District & Nampally Railway Station",
+      "30 km: Rajiv Gandhi International Airport",
+      "Distance Not available (Brochure Map): Asian Cinemas, Mehdipatnam & Golconda Fort"
+    ],
+    "locationFeatures": [
+      "Expressway address: Directly beside the PVNR Expressway with seamless airport corridor access",
+      "Central connectivity: Links quickly to Mehdipatnam, Banjara Hills, Jubilee Hills & the Old City",
+      "Healthcare at doorstep: Mythri Hospital just 500 m away",
+      "Landmark skyline views: G+35 towers overlooking a 150 ft main road with wide city panoramas",
+      "Cultural harmony: Jain temple and Shyam Baba temple planned within the community"
+    ],
+    "amenities": [
+      "Club Kohinoor (60,000 sq.ft.) – Fitness & Wellness: Rooftop Swimming Pool, Gymnasium, Sauna / Spa & Unisex Salon",
+      "Club Kohinoor – Sports & Games: Squash Court, Indoor Badminton, Table Tennis, Snooker & Pool, Entertainment / Games Room",
+      "Club Kohinoor – Social, Work & Services: Lounge, Banquet Hall, Multipurpose Hall, Private Theatre, Conference Hall, Business Lounge, Meeting Rooms / Library, Cafeteria & Restaurant, Supermarket, Clinic, ATM & Crèche",
+      "Outdoor Amenities: Entrance & Exit Plaza, Water Feature w/ Sculpture, Security Kiosk, Drop-Off Zones, Swimming Pool & Kids' Pool, Tennis Court, Basketball Half Court, Net Cricket Pitch, Jogging Track, Cycling Track, Skating Rink, Water Fountain, Children's Play Area w/ Sandpit, Elders' Seating Zone, Party Zone, Open-Air Theatre, Pet Play Area & Cabana",
+      "Community & Engineering Specs: Jain Temple & Shyam Baba Temple, Mivan + RCC Shear-Wall Structure, 100% DG Power Backup, VRF AC Provision, EV Charging Provision & Piped Gas Connection"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "Tower 1 · 4 BHK + Servant Room (East / West · 4 Flats/Floor)",
+        "size": "5,345 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "₹7,800 (OTP) / ₹8,300 (50%) / ₹8,800 (CLP) per sft + extras"
+      },
+      {
+        "configuration": "Tower 2 & 3 · 3 BHK (East Facing)",
+        "size": "2,680 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "₹7,800 (OTP) / ₹8,300 (50%) / ₹8,800 (CLP) per sft + extras"
+      },
+      {
+        "configuration": "Tower 2 & 3 · 3 BHK (West Facing)",
+        "size": "2,380 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "₹7,800 (OTP) / ₹8,300 (50%) / ₹8,800 (CLP) per sft + extras"
+      },
+      {
+        "configuration": "Tower 3 · 3 BHK (East Facing)",
+        "size": "2,100 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "₹7,800 (OTP) / ₹8,300 (50%) / ₹8,800 (CLP) per sft + extras"
+      },
+      {
+        "configuration": "Tower 3 · 3 BHK (West Facing)",
+        "size": "1,865 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "₹7,800 (OTP) / ₹8,300 (50%) / ₹8,800 (CLP) per sft + extras"
+      },
+      {
+        "configuration": "Tower 3 · 3 BHK (East Facing)",
+        "size": "1,840 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "₹7,800 (OTP) / ₹8,300 (50%) / ₹8,800 (CLP) per sft + extras"
+      },
+      {
+        "configuration": "Tower 3 · 3 BHK (West Facing)",
+        "size": "1,640 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "₹7,800 (OTP) / ₹8,300 (50%) / ₹8,800 (CLP) per sft + extras"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Base Pricing Options (CLP / 50% Plan / OTP)",
+        "value": "Construction-linked plan (CLP): ₹8,800/sq.ft. | 50% payment plan: ₹8,300/sq.ft. | One-time payment (OTP): ₹7,800/sq.ft."
+      },
+      {
+        "label": "Extra Charges (Same for All Plans)",
+        "value": "Infrastructure (electricity, water, DG, STP, piped gas, etc.): ₹400/sq.ft. | Car parking (each): ₹4,00,000 | Club membership: ₹4,00,000 | EV charging point (one): ₹1,25,000 | Floor premium (from 6th floor): ₹35/sq.ft./floor | Corpus fund: ₹100/sq.ft. | Maintenance (2 yrs): ₹120/sq.ft. | Debris removal + interior power: ₹50,000 | GST & registration: Extra"
+      },
+      {
+        "label": "14-Stage Construction-Linked Payment Schedule (100%)",
+        "value": "On booking: ₹10,00,000 | Within 1 month (incl. booking): 20% | Basement 4 & 3: 10% | Basement 2 & 1: 10% | 3rd slab: 10% | 6th slab: 10% | 11th, 16th, 21st, 26th, 31st & 35th slabs: 5% each | Doors, windows, flooring & painting: 5% | Registration: 5%"
+      },
+      {
+        "label": "Developer, Architect, RERA & Possession",
+        "value": "Developer: Mahaveer Constructions | Architect: SEP | TG RERA No.: P02500004287 | Expected Possession: 2027 (per project details)"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
   }
 ];

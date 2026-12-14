@@ -209,4 +209,13 @@ export const HYDERABAD_LOCATIONS: LocationInfo[] = [
     keyHighlights: ['Prestigious Road No. 12 address near KBR National Park (5 km)', 'Omega (2 km), Renova (2.5 km) & Care Hospitals (3.5 km)', 'City Center Mall (3.5 km) & GVK One (4 km)', 'Taj Krishna, Hyatt Place (4 km) & Park Hyatt (6 km)'],
     growthScore: 'Ultra-Luxury Heritage Core',
   },
+  {
+    id: 'Attapur',
+    name: 'Attapur',
+    tagline: 'Central PVNR Expressway residential corridor linking Mehdipatnam, Banjara Hills, Financial District & Airport',
+    distanceToFinancialDistrict: '25 km via PVNR & ORR',
+    distanceToAirport: '30 km via PVNR Expressway',
+    keyHighlights: ['Direct PVNR Expressway frontage (Pillar 86/87)', 'Mythri Hospital at 500 m & Mehdipatnam nearby', '15 km to Jubilee Hills & smooth Banjara Hills access', 'Landmark G+35 gated communities overlooking 150 ft road'],
+    growthScore: 'Expressway Central Corridor',
+  },
 ];

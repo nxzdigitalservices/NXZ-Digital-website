@@ -24,7 +24,8 @@ export type HyderabadLocation =
   | 'Shankarpally'
   | 'Patancheru (ORR Exit 3 · Muthangi)'
   | 'Miyapur'
-  | 'Banjara Hills';
+  | 'Banjara Hills'
+  | 'Attapur';
 
 export interface KeySpec {
   label: string;
