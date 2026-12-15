@@ -4079,7 +4079,7 @@ export const NXZ_PROJECTS: NXZProject[] = [
     "slug": "the-roots-by-ramky",
     "name": "The Roots by Ramky",
     "tagline": "Where Life Finds Its Roots",
-    "developerName": "Ramky Estates & Farms",
+    "developerName": "Ramky Sarasven Pvt. Ltd. (Ramky Estates)",
     "location": "Shankarpally",
     "specificAddress": "Shankarpally (HMDA Master Plan 2031 Residential Zone-I), West Hyderabad",
     "propertyType": "Villas",
@@ -4091,7 +4091,7 @@ export const NXZ_PROJECTS: NXZProject[] = [
     "priceNumeric": 276,
     "avgPricePerSqFt": "₹8,699/sq.ft. ++ (Pre-Launch Base Price)",
     "areaRange": "3,175 – 4,630 sq.ft. (275 & 336 sq.yd. Plots)",
-    "carpetAreaRange": "Not available (G + 2 Villas)",
+    "carpetAreaRange": "Not available (G + 2 Triplex 4 BHK Villas)",
     "statusBadge": "Pre-Launch",
     "statusType": "upcoming",
     "possessionYear": "Not available",
@@ -4101,76 +4101,111 @@ export const NXZ_PROJECTS: NXZProject[] = [
     "gallery": [
       "/projects/the-roots-by-ramky/1.jpg"
     ],
-    "description": "The Roots by Ramky Estates is a low-density gated villa community in Shankarpally, West Hyderabad. Spanning 17 acres amidst more than 100 mature trees, the enclave comprises just 138 G+2 villas on 275 and 336 sq.yd. plots with built-up areas from 3,175 to 4,630 sq.ft., designed in 4-bedroom and 4-bedroom + AV (home theatre) room layouts across East and West facings.\n\nResidents enjoy a 26,000 sq.ft. clubhouse, 30+ lifestyle amenities, 10 m wide internal roads, a 3 m wide tree-lined walking track, EV charging provision in every villa, 100% DG power backup, STP, WTP, and rainwater harvesting. Located in the HMDA Master Plan 2031 Residential Zone-I expansion area with direct connectivity to Kokapet via the completed 4-lane Shankarpally–Mokila–Kokapet road (and proposed 6-lane CBIT–Shankarpally road and MMTS expansion), it is backed by Ramky Estates & Farms' nearly three decades of experience, 10 million+ sq.ft. delivered, and 9,500+ happy families.",
+    "description": "The Roots by Ramky is a low-density gated villa community at Shankarpally, West Hyderabad, developed by Ramky Sarasven Pvt. Ltd. (\"a wellbeing residence company\"). Spanning ~17 acres (17.02 acres total; 16.15 acres net layout) with 138 East- and West-facing 4 BHK G+2 villas, the master plan comprises 59 plots of 275 sq.yd. (3,175 sq.ft. standard; 3,475 sq.ft. with AV room), 45 plots of 336 sq.yd. (4,225 sq.ft. standard; 4,630 sq.ft. with AV room), and 34 other plot sizes.\n\nDesigned around 1.60 acres of organised open space, a 0.77-acre 3 m wide tree-lined walkway, 50 ft and 33 ft wide internal roads, a ~1-acre central courtyard park with century-old trees, and a preserved Lord Ganesha statue found on site, the community offers a 26,000 sq.ft. clubhouse, 30+ lifestyle amenities, and 34 master-plan landscape features—backed by 100% DG backup, EV charging in every villa, three-phase prepaid power, Kohler/Duravit/Grohe (or equivalent) fittings, STP, WTP, and rainwater harvesting.",
     "reraNumber": "P02400011108",
     "projectHighlights": [
-      "17 acres | Only 138 G+2 luxury villas surrounded by 100+ mature trees",
-      "275 & 336 sq.yd. plots | Built-up area: 3,175 – 4,630 sq.ft. | East & West facings",
-      "4 bedrooms or 4 bedrooms + AV (home theatre) room layouts",
-      "26,000 sq.ft. clubhouse & 30+ lifestyle amenities",
-      "10 m wide internal roads & 3 m wide tree-lined walking track",
-      "EV charging provision in every villa, 100% DG backup, STP, WTP & rainwater harvesting",
-      "Pre-launch price: ₹8,699/sq.ft. ++ | TG RERA No.: P02400011108 | Possession: Not available"
+      "17.02 acres total (16.15 acres net) | 138 low-density East & West facing 4 BHK G+2 villas",
+      "275 sq.yd. (3,175 / 3,475 sq.ft. w/ AV room) & 336 sq.yd. (4,225 / 4,630 sq.ft. w/ AV room)",
+      "Plot mix: 59 plots of 275 sq.yd., 45 plots of 336 sq.yd. & 34 other sizes | 24 units marked available",
+      "26,000 sq.ft. clubhouse | 30+ lifestyle amenities | 34 landscape features on master plan",
+      "1.60 acres organised open space, 0.77-acre 3 m wide tree-lined walkway & 50 ft / 33 ft internal roads",
+      "~1-acre central courtyard park with century-old trees & preserved Lord Ganesha statue",
+      "100% DG backup, EV charging point per villa, 3-phase prepaid power, Kohler/Duravit/Grohe fittings, STP, WTP & rainwater harvesting",
+      "Developer: Ramky Sarasven Pvt. Ltd. | TG RERA No.: P02400011108 | HMDA approval no. & Possession: Not available"
     ],
     "locationHighlights": [
       "Shankarpally, West Hyderabad — HMDA Master Plan 2031 Residential Zone-I expansion area",
-      "Connected to Kokapet via completed 4-lane Shankarpally–Mokila–Kokapet road",
-      "Proposed 6-lane CBIT–Shankarpally road & MMTS rail expansion",
-      "Bombay Highway 10 mins | Outer Ring Road (ORR) 20 mins",
-      "Neopolis SEZ & Kokapet 25 mins | Financial District 30 mins | Hospitals within 2–5 mins"
+      "Completed 4-lane Shankarpally–Mokila–Kokapet corridor",
+      "Proposed 6-lane CBIT–Shankarpally road, 66 ft road widening & 33 ft approved approach road",
+      "Proposed MMTS rail expansion",
+      "Neopolis SEZ and ORR are 25 minutes away; Financial District is 30 minutes away"
     ],
     "nearbyLocations": [
-      "Connectivity: Bombay Highway (10 min), Mokila (15 min), Outer Ring Road / ORR (20 min), Neopolis SEZ (25 min), Kokapet (25 min), Financial District (30 min), Gachibowli (35 min), Rajiv Gandhi International Airport (40 min)",
-      "Education: Narayana e-Techno School (10 min), Indus International School (15 min), IIT Hyderabad (20 min), IBS / IFHE (20 min)",
-      "Healthcare: Hospitals (2–5 min — specific hospital names Not available)"
+      "Connectivity: Bombay Highway (10 min), Mokila (15 min), Shankarpally Railway Station (15 min), ORR / Neopolis SEZ / Kokapet (25 min), Financial District (30 min), Gachibowli (35 min), Tech Hubs & Airport (40 min)",
+      "Hospitals: Lifecare Hospitals (2 min), Pranaah Hospitals (4 min), Megha Hospitals (5 min) & AIG / Continental Hospitals (30 min)",
+      "Schools: Narayana e-Techno School (10 min), Indus International School (15 min) & The Gaudium School (30 min)",
+      "Colleges: IBS Hyderabad, IIT Hyderabad & ICFAI IFHE (20 min) & ISB Hyderabad (40 min)"
     ],
     "locationFeatures": [
-      "Planned growth zone: Shankarpally sits in the HMDA Master Plan 2031 Residential Zone-I expansion area",
-      "Direct link to Kokapet: Completed 4-lane Shankarpally–Mokila–Kokapet road offers a straight run to Kokapet & Financial District",
-      "Future connectivity: Proposed 6-lane CBIT–Shankarpally road and MMTS rail expansion",
-      "Education hub: Indus International School (15 min), IIT Hyderabad & IBS/IFHE (20 min)",
-      "Green, low-density living: 138 villas across 17 acres with 100+ mature trees",
-      "Early-entry value: Pre-launch rate of ₹8,699/sq.ft. ++ in a fast-growing West Hyderabad villa corridor"
+      "Planned growth zone: Shankarpally sits in Residential Zone-I of the HMDA Master Plan 2031",
+      "Direct corridor: Completed 4-lane Shankarpally–Mokila–Kokapet corridor to West Hyderabad hubs",
+      "Upcoming upgrades: Proposed 6-lane CBIT–Shankarpally road, 66 ft widening & MMTS expansion",
+      "Healthcare next door: Lifecare (2 min), Pranaah (4 min) & Megha Hospitals (5 min) within 5 minutes",
+      "Education hub: IIT Hyderabad, IBS & IFHE (20 min) and Indus International School (15 min)",
+      "Nature-rooted living: Century-old trees, 1.60 acres open space & low-density 138-villa layout"
     ],
     "amenities": [
-      "Clubhouse (26,000 sq.ft.): Swimming Pool, Gym, Squash Court, Futsal Court, Spa & Salon, Business Lounge, Preview Theatre, Guest Rooms & more (full list Not available)",
-      "Outdoor Amenities (30+): Mini Golf, Cricket Nets, Rock Climbing, Amphitheatre, Pet Park, Fruit Forest, Meditation Grove, 3 m Wide Tree-Lined Walking Track & more (full list Not available)",
-      "Infrastructure: 10 m Wide Internal Roads, EV Charging Provision in Every Villa, 100% DG Power Backup, Sewage Treatment Plant (STP), Water Treatment Plant (WTP) & Rainwater Harvesting"
+      "Clubhouse (26,000 sq.ft.): Essentials (Convenience Store, Pharmacy) | Wellness (Spa & Salon, Physio Clinic) | Work & Leisure (Business Lounge, Cafeteria, Guest Rooms, 25-Seat Preview Theatre, Multipurpose Hall, Party Lawn w/ BBQ Terrace) | Active Living (AC Gym, Swimming Pool, Futsal Court, Hobby Room, Indoor Badminton Court, Squash Court)",
+      "Outdoor Arrival & Calm / Nature: Grand Entrance & Drop-Off, Arrival Boulevard, Focal Sculpture, Clock Tower Plaza, Meditation Deck & Pavilion, Meditation Grove, Tree Lounge, Hammocks & Swings, Herbal Garden, Butterfly Garden, Fragrance Garden, Fruit Orchard, Plumeria Walkway & Devotional Spine",
+      "Outdoor Social, Sports & Family: Amphitheatre, Performance Deck, Social & Club Party Lawns, Barbecue Arena, Book Nook, Rachabanda Courtyard, Work-From-Nature Gazebo, Tennis Court, Badminton Court, Half Basketball Court, Cricket Net, Golf Putting Green, Calisthenics, Outdoor Gym, Rock Climbing Wall, Reflexology Path, 3 m Tree-Lined Walking Track, Children's & Interactive Play Areas, Kids/Youth/Active Adult Corners & Pet Park",
+      "Specifications & Infrastructure: 50 ft & 33 ft Wide Internal Roads, 100% DG Backup, EV Charging Point in Each Villa, Three-Phase Power w/ Prepaid Meter, Kohler / Duravit / Grohe (or Equiv.) Fittings, STP, WTP & Rainwater Harvesting"
     ],
     "floorPlanRows": [
       {
-        "configuration": "G+2 Villa · 275 sq.yd. Plot (4 Bed / 4 Bed + AV Room)",
-        "size": "3,175 – 4,630 sq.ft. (range across both plots)",
-        "carpetArea": "East / West Facing (Floor plans: Not available)",
-        "price": "Price on Request (Pre-launch @ ₹8,699/sft ++)"
+        "configuration": "E2 · 275 sq.yd. · East Facing (4 BHK)",
+        "size": "3,175 sq.ft. (G 1,302 | 1st 1,240 | 2nd 633)",
+        "carpetArea": "Not available",
+        "price": "Pre-launch @ ₹8,699/sft ++ + ₹300/sft East + extras"
       },
       {
-        "configuration": "G+2 Villa · 336 sq.yd. Plot (4 Bed / 4 Bed + AV Room)",
-        "size": "3,175 – 4,630 sq.ft. (range across both plots)",
-        "carpetArea": "East / West Facing (Floor plans: Not available)",
-        "price": "Price on Request (Pre-launch @ ₹8,699/sft ++)"
+        "configuration": "E2A · 275 sq.yd. Extra Land · East Facing (4 BHK + AV Room)",
+        "size": "3,475 sq.ft. (G 1,302 | 1st 1,240 | 2nd 932)",
+        "carpetArea": "Not available",
+        "price": "Pre-launch @ ₹8,699/sft ++ + ₹300/sft East + extras"
+      },
+      {
+        "configuration": "W2 · 275 sq.yd. · West Facing (4 BHK)",
+        "size": "3,175 sq.ft. (G 1,302 | 1st 1,240 | 2nd 633)",
+        "carpetArea": "Not available",
+        "price": "Pre-launch @ ₹8,699/sft ++ + extras"
+      },
+      {
+        "configuration": "W2A · 275 sq.yd. Extra Land · West Facing (4 BHK + AV Room)",
+        "size": "3,475 sq.ft. (G 1,302 | 1st 1,240 | 2nd 932)",
+        "carpetArea": "Not available",
+        "price": "Pre-launch @ ₹8,699/sft ++ + extras"
+      },
+      {
+        "configuration": "E1 · 336 sq.yd. · East Facing (4 BHK)",
+        "size": "4,225 sq.ft. (G 1,822 | 1st 1,692 | 2nd 712)",
+        "carpetArea": "Not available",
+        "price": "Pre-launch @ ₹8,699/sft ++ + ₹300/sft East + extras"
+      },
+      {
+        "configuration": "E1A · 336 sq.yd. Extra Land · East Facing (4 BHK + AV Room)",
+        "size": "4,630 sq.ft. (G 1,822 | 1st 1,692 | 2nd 1,116)",
+        "carpetArea": "Not available",
+        "price": "Pre-launch @ ₹8,699/sft ++ + ₹300/sft East + extras"
+      },
+      {
+        "configuration": "W1 · 336 sq.yd. · West Facing (4 BHK)",
+        "size": "4,225 sq.ft. (G 1,822 | 1st 1,737 | 2nd 666)",
+        "carpetArea": "Not available",
+        "price": "Pre-launch @ ₹8,699/sft ++ + extras"
+      },
+      {
+        "configuration": "W1A · 336 sq.yd. Extra Land · West Facing (4 BHK + AV Room)",
+        "size": "4,630 sq.ft. (G 1,822 | 1st 1,737 | 2nd 1,071)",
+        "carpetArea": "Not available",
+        "price": "Pre-launch @ ₹8,699/sft ++ + extras"
       }
     ],
     "pricingNotes": [
       {
-        "label": "Pre-Launch Base & Facing Charges",
-        "value": "Base Price (Pre-Launch): ₹8,699/sq.ft. ++ | North-East Facing: ₹450/sft | East Facing: ₹300/sft | Corner Villa: ₹200/sft"
+        "label": "Pre-Launch Base Price, Preferences & Statutory Charges",
+        "value": "Base Price: ₹8,699++ /sq.ft. | North-East preference: ₹450/sq.ft. | East preference: ₹300/sq.ft. | Corner preference: ₹200/sq.ft. | Amenities & infrastructure (clubhouse, gym, pool, etc.): ₹400/sq.ft. | Corpus fund: ₹50/sq.ft. | Maintenance (2 yrs, at handover): ₹120/sq.ft. + taxes | Documentation: ₹25,000 + taxes | GST: At actuals w/ each instalment | Registration: Extra after 100% payment"
       },
       {
-        "label": "Clubhouse, Corpus, Maintenance & Docs",
-        "value": "Clubhouse, Gym, Swimming Pool & Amenities: ₹400/sft | Corpus Fund: ₹50/sft | 2-Yr Maintenance (at handover): ₹120/sft + taxes | Documentation: ₹25,000 + taxes | GST & Registration: As applicable"
+        "label": "10-Stage Payment Schedule (100% of Agreement Value)",
+        "value": "Token amount: ₹5,00,000 | Booking amount (less token, within 15 days): 10% | Agreement of sale (within 30 days): 10% | Foundation: 10% | 1st floor slab: 20% | 2nd floor slab: 20% | Brick / block work: 15% | MEP & final coat painting: 5% | Flooring: 5% | On handover: 5%"
       },
       {
-        "label": "Transfer, Booking & Cancellation Policy",
-        "value": "Booking advance is non-refundable | Villa transfer allowed only 1 year after sale agreement @ ₹250/sft | Cancellation after sale agreement forfeits 10% of total cost"
+        "label": "Key Terms, Transfer & Cancellation Policy",
+        "value": "20% of total cost (incl. amenities) payable within 30 days | Transfer allowed only 1 year after sale agreement @ ₹250/sq.ft. | 10% of total cost forfeited on cancellation after sale agreement | Booking advance is non-refundable | Prices can change without notice"
       },
       {
-        "label": "10-Stage Payment Schedule (100%)",
-        "value": "Token: ₹5,00,000 | Booking (within 15 days, less token): 10% | Sale Agreement (within 30 days of booking): 10% | Foundation: 10% | 1st Floor Slab: 20% | 2nd Floor Slab: 20% | Brick/Block Work: 15% | MEP & Final Painting: 5% | Flooring: 5% | Handover: 5%"
-      },
-      {
-        "label": "Approvals & Unavailable Details",
-        "value": "TG RERA No.: P02400011108 | Possession date, exact built-up area per plot size, detailed floor plans & full amenity list: Not available"
+        "label": "Available Villas (24 Green-Marked Units) & Approvals",
+        "value": "Available Unit Nos. (24): 3, 10, 13, 17, 26, 50, 59, 60, 66, 80, 84, 90, 95, 96, 97, 98, 104, 105, 124, 125, 126, 127, 128, 134 | TG RERA No.: P02400011108 | HMDA approval number & Possession: Not available"
       }
     ],
     "planDiagrams": [],
@@ -5850,6 +5885,162 @@ export const NXZ_PROJECTS: NXZProject[] = [
       {
         "label": "Developer, Architect, RERA & Possession",
         "value": "Developer: Mahaveer Constructions | Architect: SEP | TG RERA No.: P02500004287 | Expected Possession: 2027 (per project details)"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
+  },
+  {
+    "id": "the-spectrum-by-ramky",
+    "slug": "the-spectrum-by-ramky",
+    "name": "The Spectrum by Ramky",
+    "tagline": "Experience Luxury in Every Hue",
+    "developerName": "Ramky Viha Properties Pvt. Ltd. (Ramky Estates)",
+    "location": "Ghatkesar & Pocharam",
+    "specificAddress": "Korremula, near Narapally (ORR Exits 9 & 10), East Hyderabad",
+    "propertyType": "Villas",
+    "configurations": [
+      "4 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 208,
+    "avgPricePerSqFt": "₹8,199/sq.ft. (Basic Price)",
+    "areaRange": "2,457 – 2,913 sq.ft. (181 – 467 sq.yd. Plots)",
+    "carpetAreaRange": "Not available (G + 2 Triplex 4 BHK Villas)",
+    "statusBadge": "Under Construction · HMDA Approved",
+    "statusType": "ongoing",
+    "possessionYear": "Not available",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/the-spectrum-by-ramky/1.jpg",
+    "gallery": [
+      "/projects/the-spectrum-by-ramky/1.jpg"
+    ],
+    "description": "The Spectrum by Ramky is a 13.38-acre gated villa community developed by Ramky Viha Properties Pvt. Ltd. (part of Ramky Estates) at Korremula, near Narapally in East Hyderabad. Comprising 151 Vaastu-compliant 4 BHK triplex (G+2) villas on plots from 181 to 467 sq.yd. with super built-up areas from 2,457 to 2,913 sq.ft. (brochure highlights 2,472 – 2,913 sq.ft. across standard East/West layouts), every villa features 10 ft ceilings on each floor, a portico with 2-car parking, and a second-floor home office alongside an open terrace.\n\nSupported by 80, 40, and 33 ft wide internal roads, 1 kW DG backup per villa, and solar power provision, the community centres around a 16,830 sq.ft. clubhouse (swimming pool, gym, banquet hall, indoor badminton, indoor games, business centre & guest rooms) and 14 themed parks featuring tennis, pickleball, volleyball, half basketball, cricket practice net, mini golf, outdoor gym, pet park, and vegetable, herbal, and zen gardens—just 5 minutes from the Outer Ring Road (Exits 9 & 10) and close to the Warangal Highway and Uppal / Pocharam IT hubs.",
+    "reraNumber": "Not available (HMDA Layout: 001516/LO/HMDA/0424/GHT/2025)",
+    "projectHighlights": [
+      "13.38 acres | 151 Vaastu-compliant 4 BHK triplex (G+2) villas with dedicated 2-car portico parking",
+      "Plot sizes: 181 – 467 sq.yd. | Super built-up area: 2,457 – 2,913 sq.ft. | East & West facings",
+      "10 ft ceiling height on every floor & dedicated second-floor home office",
+      "16,830 sq.ft. clubhouse & 14 themed parks with tennis, pickleball, volleyball, mini golf & pet park",
+      "80, 40 & 33 ft wide internal roads | 1 kW DG power backup for all villas & solar power provision",
+      "Developer: Ramky Viha Properties Pvt. Ltd. (Ramky Estates) | HMDA Layout: 001516/LO/HMDA/0424/GHT/2025",
+      "TG RERA No.: Not available (brochure shows logo without number) | Possession: Not available"
+    ],
+    "locationHighlights": [
+      "Korremula, near Narapally, East Hyderabad (near ORR Exits 9 & 10)",
+      "Outer Ring Road is 5 minutes away | MJR Square Mall is 5 minutes away",
+      "Close to the Uppal flyover and Warangal Highway (NH-163)",
+      "Uppal Metro Station is 20 minutes away | DSL Virtual Mall is 20 minutes away",
+      "Rajiv Gandhi International Airport is 45 minutes away"
+    ],
+    "nearbyLocations": [
+      "Accessibility: Outer Ring Road (5 min), Uppal Metro Station (20 min), RGI Airport (45 min) & Uppal Flyover (close by)",
+      "Retail & Entertainment: MJR Square Mall (5 min), Vijayadurga Asian Mall (18 min) & DSL Virtual Mall (20 min)",
+      "IT Hubs (Time Not available): Infosys SEZ (Pocharam), Raheja Mindspace, NSL Arena & Genpact (Uppal)",
+      "Schools (Time Not available): Rotterdam Int'l, Regalford Int'l, Akshara Int'l, JRS Int'l & Global Indian Int'l",
+      "Colleges (Time Not available): Anurag University, Siddhartha Institute, Aurora University, Nalla Narasimha Reddy Engg. & Sreenidhi University"
+    ],
+    "locationFeatures": [
+      "ORR at hand: Just 5 minutes from the Outer Ring Road, with ORR Exits 9 and 10 nearby",
+      "East Hyderabad IT corridor: Close to Infosys SEZ (Pocharam), Raheja Mindspace & Genpact (Uppal)",
+      "Education hub: Surrounded by international schools and major engineering universities",
+      "Shopping nearby: MJR Square Mall is 5 minutes away alongside Vijayadurga Asian & DSL Virtual malls",
+      "Green and calm: Large open spaces across 14 themed parks away from city congestion",
+      "Value luxury villas: Ramky-branded 4 BHK triplex villas at an accessible entry point vs. West Hyderabad"
+    ],
+    "amenities": [
+      "Clubhouse (16,830 sq.ft.): Gymnasium, Swimming Pool, Multipurpose Banquet Hall, Indoor Games (Billiards, Table Tennis, Foosball), Yoga / Aerobics Room, Indoor Badminton Court, Guest Rooms, Business Centre, Provision for Library & Grocery Store, Association Room & Facility Manager Room",
+      "Sports Facilities: Tennis Court, Pickleball Court, Volleyball Court, Half Basketball Court, Provision for Cricket Net, Mini Golf, Outdoor Gym & Children's Fitness Area",
+      "14 Themed Parks: Park 1 Adult Active Zone | Park 2 & 13 Open Lawns | Park 3 Veg Garden & Fruit Orchard | Park 4 Half Basketball | Park 5 Tennis, Pickleball, Volleyball, BBQ Corner, Outdoor Gym, Open & Party Lawns, Kids' Play, Pet Park & Reflexology Path | Park 6 & 10 Seasonal Gardens | Park 7 Kids' Play | Park 8 Yoga Lawn, Kids' Fitness & Senior Zone | Park 9 Outdoor Play | Park 11 Veg & Herbal Garden | Park 12 Party Lawn | Park 14 Cricket Net, Fruit/Veg & Zen Garden",
+      "Infrastructure & Utilities: 80, 40 & 33 ft Wide Internal Roads, 1 kW DG Power Backup for All Villas & Solar Power Provision"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "Type 1 (39'6\" × 50' · 220 sq.yd.) · East Facing",
+        "size": "2,913 sq.ft. (G 1,173 | F 1,173 | S 567)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹8,199/sft + ₹200/sft East + extras"
+      },
+      {
+        "configuration": "Type 1 (39'6\" × 50' · 220 sq.yd.) · West Facing",
+        "size": "2,856 sq.ft. (G 1,173 | F 1,173 | S 510)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹8,199/sft + extras"
+      },
+      {
+        "configuration": "Type 1A (Odd 239 – 327 sq.yd.) · East Facing",
+        "size": "2,913 sq.ft. (G 1,173 | F 1,173 | S 567)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹8,199/sft + ₹200/sft East + extras"
+      },
+      {
+        "configuration": "Type 1A (Odd 239 – 323 sq.yd.) · West Facing",
+        "size": "2,856 sq.ft. (G 1,173 | F 1,173 | S 510)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹8,199/sft + extras"
+      },
+      {
+        "configuration": "Type 2 (36' × 50' · 200 sq.yd.) · East Facing",
+        "size": "2,602 sq.ft. (G 1,042 | F 1,042 | S 518)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹8,199/sft + ₹200/sft East + extras"
+      },
+      {
+        "configuration": "Type 2 (36' × 50' · 200 sq.yd.) · West Facing",
+        "size": "2,639 sq.ft. (G 1,042 | F 1,042 | S 555)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹8,199/sft + extras"
+      },
+      {
+        "configuration": "Type 2A (Odd 239 – 333 sq.yd.) · East Facing",
+        "size": "2,602 sq.ft. (G 1,042 | F 1,042 | S 518)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹8,199/sft + ₹200/sft East + extras"
+      },
+      {
+        "configuration": "Type 2A (Odd 239 – 467 sq.yd.) · West Facing",
+        "size": "2,639 sq.ft. (G 1,042 | F 1,042 | S 555)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹8,199/sft + extras"
+      },
+      {
+        "configuration": "Type 3 (32'6\" × 50' · 181 sq.yd.) · East Facing",
+        "size": "2,472 sq.ft. (G 1,001 | F 1,001 | S 470)",
+        "carpetArea": "Not available",
+        "price": "Sample Villa 34: ₹2,07,62,328 basic (₹2,31,14,969 grand total)"
+      },
+      {
+        "configuration": "Type 3 (32'6\" × 50' · 181 sq.yd.) · West Facing",
+        "size": "2,457 sq.ft. (G 957 | F 957 | S 543)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹8,199/sft + extras"
+      },
+      {
+        "configuration": "Type 3A (Odd 216 sq.yd.) · East Facing",
+        "size": "2,472 sq.ft. (G 1,001 | F 1,001 | S 470)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹8,199/sft + ₹200/sft East + extras"
+      },
+      {
+        "configuration": "Type 3A (Odd 190 – 239 sq.yd.) · West Facing",
+        "size": "2,457 sq.ft. (G 957 | F 957 | S 543)",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹8,199/sft + extras"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Cost Sheet Rates, Charges & Sample Villa 34 Breakdown",
+        "value": "Basic price: ₹8,199/sq.ft. | East facing: ₹200/sq.ft. | Clubhouse & amenities: ₹8,00,000 | Maintenance (2 yrs, before handover): ₹84/sq.ft. + 18% GST | Corpus fund (before handover): ₹2,00,000 | Legal & docs (before handover): ₹25,000 + 18% GST | GST: 5% on unit value | Reg. & mutation: Extra | Corner / garden / NE / extra land: Not filled on sample sheet | Sample Villa 34 (East, 181 sq.yd., 2,472 sft): Basic ₹2,07,62,328 + Club ₹8,00,000 = Unit Value ₹2,15,62,328; Grand Total incl. all charges & taxes (excl. reg./mutation): ₹2,31,14,969"
+      },
+      {
+        "label": "10-Stage Payment Schedule (100% + 5% GST)",
+        "value": "Booking advance: ₹5,00,000 | Within 15 days (incl. token): 10% | Agreement (within 30 days): 10% | Ground floor slab (foundation): 15% | 1st slab: 15% | 2nd slab: 15% | 3rd slab: 10% | Brickwork: 10% | Flooring of all floors: 10% | At registration: 5% | 1% TDS deducted per instalment by buyer; PDCs given at agreement; maintenance, corpus & legal due 15 days before handover"
+      },
+      {
+        "label": "Villa Floor Layout & Approvals",
+        "value": "Ground: Living, dining, kitchen, utility, guest bedroom w/ dress & toilet, portico w/ 2-car parking, lawn | First: Master bedroom w/ dress & toilet, children's bedroom w/ toilet, family lounge, balcony | Second: Guest bedroom w/ toilet, home office, open terrace | HMDA Layout Approval: 001516/LO/HMDA/0424/GHT/2025 | TG RERA: Not available (logo shown, no number) | Possession: Not available"
       }
     ],
     "planDiagrams": [],
