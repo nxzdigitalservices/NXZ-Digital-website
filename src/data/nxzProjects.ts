@@ -6045,5 +6045,116 @@ export const NXZ_PROJECTS: NXZProject[] = [
     ],
     "planDiagrams": [],
     "driveDocuments": []
+  },
+  {
+    "id": "sage-by-raghava",
+    "slug": "sage-by-raghava",
+    "name": "SAGE by Raghava",
+    "tagline": "The Address of Distinction",
+    "developerName": "Ventura Estate Developers – Raghava",
+    "location": "Kollur",
+    "specificAddress": "Sy. No. 267, 268 & 271, Kollur Village, Ramachandrapuram Mandal, Sangareddy District, Telangana – 502300",
+    "propertyType": "Villas",
+    "configurations": [
+      "4 BHK",
+      "4 BHK + 2 Domestic Help Rooms + Private Pool"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 960,
+    "avgPricePerSqFt": "₹17,000/sq.ft. (Basic Price)",
+    "areaRange": "5,648 – 6,371 sq.ft. (335 & 400 sq.yd. Plots)",
+    "carpetAreaRange": "Not available (G + 2 Triplex Pool Villas)",
+    "statusBadge": "Under Construction",
+    "statusType": "ongoing",
+    "possessionYear": "Not available",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/sage-by-raghava/1.jpg",
+    "gallery": [
+      "/projects/sage-by-raghava/1.jpg"
+    ],
+    "description": "SAGE by Raghava is an ultra-luxury 20.86-acre gated villa community at Kollur in West Hyderabad, developed by Ventura Estate Developers – Raghava (makers of IRIS and WAVE). Featuring just 169 East- and West-facing G+2 triplex villas on 335 sq.yd. (5,648 sq.ft.) and 400 sq.yd. (6,371 sq.ft.) plots, every residence includes 4 bedrooms (with his-and-her walk-in closets in the master suite), 2 domestic-help rooms with toilets, its own private swimming pool with deck, 3-car parking with EV charging provision, lift provision, home theatre lounge with bar counter, kitchen plus service kitchen, imported marble in drawing and living rooms, and wired smart home automation.\n\nSet along 40 ft wide BT internal roads with 100% DG backup, WTP, STP, CCTV, boom barriers, and a BMS with prepaid meters, the community is anchored by a five-level 28,500 sq.ft. clubhouse (pool, banquet hall, badminton and squash courts, mini bowling alley, gym, spa, salon, gentleman's lounge & rooftop open-air theatre with bar) and 44 outdoor landscape features—5 minutes from Kollur SEZ, 9 minutes from Neopolis, and 20 minutes from the Financial District.",
+    "reraNumber": "P01100008686",
+    "projectHighlights": [
+      "20.86 acres | Only 169 G+2 triplex villas in East & West facings",
+      "335 sq.yd. plots (5,648 sq.ft.) & 400 sq.yd. plots (6,371 sq.ft.)",
+      "4 bedrooms (master suite w/ his-and-her walk-in closets) + 2 domestic-help rooms in every villa",
+      "Private swimming pool, 3-car parking, EV charging point provision & lift provision per villa",
+      "Home theatre / lounge, separate drawing room, kitchen + service kitchen & pooja room",
+      "28,500 sq.ft. 5-level clubhouse & 44 landscape features | 40 ft wide BT internal roads",
+      "Imported marble (drawing/living), wired smart home automation, smart video door phone, 100% DG backup, WTP, STP, CCTV, boom barriers & BMS w/ prepaid meters",
+      "Developer: Ventura Estate Developers – Raghava | TS RERA No.: P01100008686 | Possession: Not available"
+    ],
+    "locationHighlights": [
+      "Kollur, West Hyderabad — on the Janwada–Kollur and Shankarpally–Mokila corridor (ORR Exits 1 & 2 ~10 min)",
+      "Kollur SEZ is 5 minutes away | Neopolis is 9 minutes away",
+      "Kokapet SEZ is 15 minutes away | Financial District is 20 minutes away",
+      "Google, Amazon, Wipro, Infosys & Microsoft campuses are within 22 – 25 minutes",
+      "RGI Airport is 43 minutes away"
+    ],
+    "nearbyLocations": [
+      "Business & IT: Kollur SEZ (5 min), Neopolis (9 min), Kokapet SEZ (15 min), Financial District (20 min), Wave Rock (21 min), Google (22 min), Amazon / Wipro / Infosys (23 min) & Accenture / Microsoft (25 min)",
+      "Schools & Colleges: Delhi Public School & Birla Open Minds (5 min), Samasthi Int'l & ICFAI Business School (10 min), Rockwell Int'l (15 min)",
+      "Healthcare: Continental Hospital (18 min), Sunshine Hospital (22 min) & AIG Hospital (25 min)",
+      "Shopping, Hotels & Leisure: Skyzone & Gandipet Lake (10 min), Golkonda Resorts & Spa (15 min), Hyatt / Sheraton / Oakwood (20 min), Sarath City Capital Mall & Radisson (30 min)",
+      "Transport & Others: ORR (10 min), US Consulate (17 min) & RGI Airport (43 min)"
+    ],
+    "locationFeatures": [
+      "West Hyderabad luxury corridor: Kollur sits next to Neopolis, Kokapet and Narsingi",
+      "Near major IT jobs: Kollur SEZ (5 min), Neopolis (9 min), Financial District (20 min) & Big Tech campuses within 25 min",
+      "ORR access: ORR Exits 1 and 2 are ~10 minutes away for fast travel across Hyderabad and to RGIA",
+      "Top schools nearby: DPS & Birla Open Minds (5 min), with Indus Int'l and Gaudium close by",
+      "Scenic lakes: Gandipet Lake, Osman Sagar and Tellapur Lake in the immediate vicinity",
+      "Healthcare access: Continental (18 min), Sunshine (22 min) & AIG Hospital (25 min)"
+    ],
+    "amenities": [
+      "Clubhouse (28,500 sq.ft., 5 Levels): Ground (Swimming Pool, Banquet Hall, Pre-Function Area, Crèche, Provision Store) | First (Indoor Games incl. Table Tennis, Badminton Court, Squash Court, Outdoor Café) | Second (Mini Bowling Alley, Activity Room) | Third (Gym, Spa, Salon, Gentleman's Lounge, Yoga Deck) | Terrace (Open-Air Theatre, Bar, Seating Area)",
+      "Landscape – Arrival & Pool Zone: Entry/Exit Arch w/ Security Cabin, Water Feature w/ Bubblers, Driveway, Pedestrian Pathway, Bus Bay w/ Shelter, Feature Wall, Plaza w/ Seating, Main Pool, Kids' Pool, Shallow Pool, Pool Deck w/ Loungers, Pool Plaza, Stepped Seating & Outdoor Shower Room",
+      "Landscape – Sports, Kids & Social: Mini Soccer, Multi-Purpose Courts (Tennis, Basketball; Volleyball, Pickleball, Kabaddi), Cricket Practice Net, Skate Park, Rock Climbing Wall & Slide, Outdoor Gym, Children's Play Area, Trampoline, Elevated Walk, Elders' Court, Party Lawn, Social Plaza, Co-Work Zone, Hobby Corner, Informal Seating & Spill-Over Seating",
+      "Landscape – Wellness & Gardens (44 Features Total): Yoga / Meditation Deck, Reflexology Pathway, Therapeutic Garden, Zen Garden w/ Water Feature, Aromatic Garden w/ Mound, Butterfly Garden, Herb Garden, Edible Garden, Fruit Orchard w/ Mound, Tree Court, Deck w/ Pebble Seating & Water Features w/ Sculpture & Wall",
+      "Villa Specs & Infrastructure: 40 ft Wide BT Internal Roads, Private Swimming Pool & 3-Car Parking w/ EV Charging Point per Villa, Lift Provision, Imported Marble (Drawing/Living), Wired Smart Home Automation, Smart Video Door Phone, 100% DG Backup, WTP, STP, CCTV, Boom Barriers & BMS w/ Prepaid Meters"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "335 sq.yd. Villa · East Facing (4 Bed + 2 Help + Private Pool · G+2)",
+        "size": "5,648 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹17,000/sft + ₹1,000/sft East + extras"
+      },
+      {
+        "configuration": "335 sq.yd. Villa · West Facing (4 Bed + 2 Help + Private Pool · G+2)",
+        "size": "5,648 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹17,000/sft + extras"
+      },
+      {
+        "configuration": "400 sq.yd. Villa · East Facing (4 Bed + 2 Help + Private Pool · G+2)",
+        "size": "6,371 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹17,000/sft + ₹1,000/sft East + extras"
+      },
+      {
+        "configuration": "400 sq.yd. Villa · West Facing (4 Bed + 2 Help + Private Pool · G+2)",
+        "size": "6,371 sq.ft.",
+        "carpetArea": "Not available",
+        "price": "Basic @ ₹17,000/sft + extras"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Price Sheet Rates, Premiums & Statutory Charges",
+        "value": "Basic price: ₹17,000/sq.ft. | East facing: ₹1,000/sq.ft. | North-east: ₹2,000/sq.ft. | Corner: ₹500/sq.ft. | Garden (park/clubhouse view): ₹500/sq.ft. | Extra plot area: ₹1,50,000/sq.yd. | Amenities & infra (clubhouse, pool, water, electricity, drainage, WTP, STP, hydro-pneumatic): ₹850/sq.ft. | Maintenance (2 yrs): ₹5/sq.ft./mo + GST | Corpus fund (at reg.): ₹100/sq.ft. | Legal & docs (at reg.): ₹50,000 | GST: Extra on each instalment"
+      },
+      {
+        "label": "9-Stage Payment Schedule (100% + GST) & Cancellation Policy",
+        "value": "Booking advance: ₹50,00,000 | Within 15–30 days (incl. booking advance): 20% + GST | Footings: 20% + GST | Ground floor slab: 15% + GST | 1st floor slab: 15% + GST | 2nd floor slab: 15% + GST | Brickwork: 5% + GST | Flooring: 5% + GST | Fittings, fixtures & handover or OC (whichever earlier): 5% + GST | Cancellation fee: 5% of total villa cost (incl. amenities & taxes)"
+      },
+      {
+        "label": "Villa Floor Layout (335 sq.yd. East Plan) & Approvals",
+        "value": "Ground: Home theatre/lounge w/ bar counter, drawing room, private swimming pool w/ deck, 2 maid rooms w/ toilets, lift, storage, 3-car parking | First: Living, dining, kitchen + service kitchen, utility, pooja, Bedroom 1 w/ dress & toilet, powder room, 2 balconies | Second: Master bedroom w/ his-and-her dress & toilet, Bedrooms 2 & 3 w/ dress & toilets, balcony | Developer: Ventura Estate Developers – Raghava | TS RERA No.: P01100008686 | Possession: Not available"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
   }
 ];

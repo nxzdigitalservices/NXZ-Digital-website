@@ -218,4 +218,13 @@ export const HYDERABAD_LOCATIONS: LocationInfo[] = [
     keyHighlights: ['Direct PVNR Expressway frontage (Pillar 86/87)', 'Mythri Hospital at 500 m & Mehdipatnam nearby', '15 km to Jubilee Hills & smooth Banjara Hills access', 'Landmark G+35 gated communities overlooking 150 ft road'],
     growthScore: 'Expressway Central Corridor',
   },
+  {
+    id: 'Kollur',
+    name: 'Kollur',
+    tagline: 'West Hyderabad ultra-luxury villa corridor along Janwada–Kollur & ORR Exits 1 and 2',
+    distanceToFinancialDistrict: '20 Mins via ORR',
+    distanceToAirport: '43 Mins via ORR',
+    keyHighlights: ['5 mins to Kollur SEZ & 9 mins to Neopolis', 'ORR Exits 1 & 2 within 10 mins', 'DPS & Birla Open Minds schools 5 mins away', 'Near Gandipet Lake, Osman Sagar & Tellapur Lake'],
+    growthScore: 'Ultra-Luxury Villa Corridor',
+  },
 ];
