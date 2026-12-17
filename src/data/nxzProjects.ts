@@ -6156,5 +6156,121 @@ export const NXZ_PROJECTS: NXZProject[] = [
     ],
     "planDiagrams": [],
     "driveDocuments": []
+  },
+  {
+    "id": "nestcon-meluha",
+    "slug": "nestcon-meluha",
+    "name": "Nestcon Meluha",
+    "tagline": "Life in Its Element",
+    "developerName": "Nestcon Shelters Pvt. Ltd.",
+    "location": "Shamirpet & Thumkunta",
+    "specificAddress": "Sy. No. 117, Thumkunta Village, Shamirpet, Secunderabad – 500 078",
+    "propertyType": "Villas",
+    "configurations": [
+      "4 BHK",
+      "5 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 314,
+    "avgPricePerSqFt": "₹9,999/sq.ft. (Base Price)",
+    "areaRange": "3,140 – 3,605 sq.ft. (180 & 200 sq.yd. | Master Plan 2,845 – 4,900 sq.ft.)",
+    "carpetAreaRange": "Not available (4 & 5 BHK Lake-Side Villas)",
+    "statusBadge": "Under Construction · IGBC Certified",
+    "statusType": "ongoing",
+    "possessionYear": "Not available",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/nestcon-meluha/1.jpg",
+    "gallery": [
+      "/projects/nestcon-meluha/1.jpg"
+    ],
+    "description": "Nestcon Meluha is an 8.5-acre lake-side gated villa community at Thumkunta, Shamirpet in North Hyderabad, developed by Nestcon Shelters Pvt. Ltd. (27+ years across Hyderabad and Bengaluru). Comprising just 98 East- and West-facing 4 and 5 BHK villas (~3,000 – 4,600 sq.ft.; master plan 2,845 – 4,900 sq.ft.) with 65% open space next to a reserve forest, homes feature 11 ft ceilings, 8 ft doors, zero dead space, private terraces and balconies, Porotherm thermal bricks (~5–6°C cooler in summer with ~20–25% energy savings), Grohe & American Standard fittings, TOSTEM aluminium windows, Finolex wiring, and Schneider switches.\n\nIGBC certified (aspiring Gold), the community includes a 10,000 sq.ft. clubhouse (AC gym, party hall, sky lounge, indoor games, guest suites & mini conference room), main & kids' pools, lotus pond, pickleball, half basketball, outdoor badminton, cricket nets, skating rink, amphitheatre, campfire area, pet park, 3 kW DG backup per villa, solar common lighting, EV charging per villa plus common fast-charging points, and Swedish-technology STP—2.5 km inside ORR Exit 7 and 800 m off Karimnagar Highway.",
+    "reraNumber": "P02200009386",
+    "projectHighlights": [
+      "8.5 acres | Only 98 East & West facing 4 & 5 BHK lake-side villas | 65% open space",
+      "Built-up area: ~3,000 – 4,600 sq.ft. (180 & 200 sq.yd. brochure plans: 3,140 – 3,605 sft; master plan up to 4,900 sft)",
+      "11 ft ceilings, 8 ft doors, zero dead space, private terraces & balconies | 10,000 sq.ft. clubhouse",
+      "IGBC certified (aspiring Gold) | Porotherm thermal bricks (~5–6°C cooler, 20–25% energy savings)",
+      "100% power backup (3 kW/villa), solar common lighting, EV charging per villa + clubhouse fast-charging, Swedish-tech STP & WTP",
+      "Grohe & American Standard fittings, TOSTEM aluminium windows, Finolex wiring & Schneider switches | 40, 33 & 30 ft internal roads",
+      "Developer: Nestcon Shelters Pvt. Ltd. | TG RERA No.: P02200009386 | Possession: Not available"
+    ],
+    "locationHighlights": [
+      "Thumkunta, Shamirpet, North Hyderabad — 2.5 km inside ORR Exit 7 & 800 m off Karimnagar Highway (NH 44)",
+      "Quick access to the Shamirpet–Paradise elevated corridor (under construction)",
+      "Lake-side setting next to a reserve forest, next to Pallavi Int'l School & Vishwa Vishwani Institute",
+      "Close to BITS Pilani, NALSAR, Genome Valley, NICMAR, IPE & Kandlakoya IT Park",
+      "Surrounded by Summer Green, Alankrita, Celebrity, Aranya, Haritha Lake View, Leonia & Hilton resorts"
+    ],
+    "nearbyLocations": [
+      "Schools: Pallavi Int'l (1 min), Heartfulness Int'l (8 min), St. Ann's Bolarum / Diksha / Excellencia / KV Hakimpet (10 min), TMR (11 min), Pebble Creek (12 min), St. Paul Int'l (13 min), Ivy League (14 min), Shantiniketan (15 min), Swaminarayan Gurukul (20 min)",
+      "Colleges: Vishwa Vishwani (2 min), NALSAR & IPE (15 min), LEO Academy (16 min), BITS Pilani (17 min), Symbiosis (18 min), CMR Engg. & NICMAR (20 min), Horticulture Univ. (25 min)",
+      "Hospitals: TIMS Alwal (10 min), Mediciti (20 min), CMR Hospital (22 min) & RVM Hospital (30 min)",
+      "Workplaces: Gateway IT Park Kandlakoya & DRDO Shamirpet (20 min), Genome Valley (25 min), Infosys Pocharam (40 min) & Financial District (54 min)",
+      "Leisure & Transport: Summer Green (3 min), Alankrita (5 min), Celebrity (7 min), Aranya (12 min), Haritha Lake View (13 min), Leonia (14 min), Hilton (20 min) | Alwal/Bolarum (10 min), JBS (17 min), Secunderabad (20 min) & RGI Airport (50 min)"
+    ],
+    "locationFeatures": [
+      "Lake-side living: Described by Nestcon as North Hyderabad's only lake-side-view villa community beside reserve forest",
+      "Highway & ORR access: 800 m off Karimnagar Highway (NH 44) and 2.5 km inside ORR Exit 7",
+      "Elevated corridor: Under-construction Shamirpet–Paradise elevated corridor to cut Secunderabad commute",
+      "Education hub: Pallavi Int'l (1 min), Vishwa Vishwani (2 min), NALSAR, BITS Pilani & IPE within 20 min",
+      "Jobs nearby: Genome Valley (25 min), Kandlakoya IT Park & DRDO (20 min) close by",
+      "Resort lifestyle & clean air: Major resorts including Hilton within 20 min amidst low-noise greenery"
+    ],
+    "amenities": [
+      "Clubhouse (10,000 sq.ft.): AC Gym, Party Hall, Sky Lounge, Indoor Games, Guest Suites & Mini Conference Room",
+      "Outdoor – Arrival & Pool: Entry/Exit w/ Security Cabin, Water Feature w/ Sculpture, Clubhouse Entry Plaza, Feature Wall, School Bus Shelter, Main Pool, Kids' Pool & Pool Deck w/ Shade Structure",
+      "Outdoor – Sports & Wellness: Pickleball Court, Half Basketball Court, Outdoor Badminton, Cricket Nets, Skating Rink, Outdoor Gym, Yoga / Meditation Deck, Reflexology Pathway, Lotus Pond & Elders' Court",
+      "Outdoor – Social & Family: Amphitheatre, Party Lawn, Campfire Area, Play Lawns w/ Mounds, Kids' Play Area & Pet Park",
+      "Utilities, Specs & Sustainability: IGBC Certified (Aspiring Gold), Porotherm Thermal Bricks, 40/33/30 ft Roads, 100% Backup (3 kW/Villa), Solar Common Lighting, EV Charging + Fast Chargers, Swedish-Tech STP, WTP, 5 ft Pedestrian Path, Grohe/American Standard, TOSTEM, Finolex & Schneider"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "180 sq.yd. Villa · East Facing (4 BHK · G+2)",
+        "size": "3,145 sq.ft. (G 1,083 | F 1,083 | S 979)",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹9,999/sft + ₹8L East + extras"
+      },
+      {
+        "configuration": "180 sq.yd. Villa · West Facing (4 BHK · G+2)",
+        "size": "3,140 sq.ft. (G 1,083 | F 1,083 | S 974)",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹9,999/sft + extras"
+      },
+      {
+        "configuration": "200 sq.yd. Villa · East Facing (4 / 5 BHK · G+2)",
+        "size": "3,605 sq.ft. (G 1,229 | F 1,229 | S 1,147)",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹9,999/sft + ₹8L East + extras"
+      },
+      {
+        "configuration": "200 sq.yd. Villa · West Facing (4 / 5 BHK · G+2)",
+        "size": "3,545 sq.ft. (G 1,230 | F 1,230 | S 1,085)",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹9,999/sft + extras"
+      },
+      {
+        "configuration": "Other Master-Plan Sizes (Units #01–98 across Layout)",
+        "size": "2,845 – 4,900 sq.ft. (floor plans: Not available)",
+        "carpetArea": "Not available",
+        "price": "Base @ ₹9,999/sft + extras"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Price Sheet Rates, Premiums & Statutory Charges",
+        "value": "Base price: ₹9,999/sq.ft. | East facing: ₹8,00,000/villa | North-east: ₹12,00,000/villa | Garden facing: ₹10,00,000/villa | Corner: ₹8,00,000/villa | Clubhouse, amenities & infra: ₹12,00,000 | Maintenance (24 mos, at possession): ₹4/sq.ft./mo + taxes | Corpus fund (at possession): ₹100/sq.ft. | Caution deposit (refundable): ₹50,000 | Legal / docs: ₹30,000 | GST & taxes: As applicable | Payment schedule: Not available"
+      },
+      {
+        "label": "Landscape Master Plan Villa Sizes & Unit Numbers",
+        "value": "2,845 sft: #36, 37 | 2,970/2,975 sft: #58, 59, 63, 64, 66, 67 | 3,150 sft: #01, 13, 26, 73–77, 83–86, 91–93 | 3,355/3,415 sft: #51, 52 | 3,485 sft: #25, 47 | 3,550 sft: #98 | 3,645 sft: #14, 38 | 4,100 sft: #72 | 4,500 sft: #70 | 4,700 sft: #71 | 4,900 sft: #68, 69"
+      },
+      {
+        "label": "Developer, RERA & Possession",
+        "value": "Developer: Nestcon Shelters Pvt. Ltd. | TG RERA No.: P02200009386 | Site: Sy. No. 117, Thumkunta Village, Shamirpet, Secunderabad – 500 078 | Possession: Not available"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
   }
 ];

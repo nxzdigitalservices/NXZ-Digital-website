@@ -26,7 +26,8 @@ export type HyderabadLocation =
   | 'Miyapur'
   | 'Banjara Hills'
   | 'Attapur'
-  | 'Kollur';
+  | 'Kollur'
+  | 'Shamirpet & Thumkunta';
 
 export interface KeySpec {
   label: string;

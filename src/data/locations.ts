@@ -227,4 +227,13 @@ export const HYDERABAD_LOCATIONS: LocationInfo[] = [
     keyHighlights: ['5 mins to Kollur SEZ & 9 mins to Neopolis', 'ORR Exits 1 & 2 within 10 mins', 'DPS & Birla Open Minds schools 5 mins away', 'Near Gandipet Lake, Osman Sagar & Tellapur Lake'],
     growthScore: 'Ultra-Luxury Villa Corridor',
   },
+  {
+    id: 'Shamirpet & Thumkunta',
+    name: 'Shamirpet & Thumkunta',
+    tagline: 'North Hyderabad lake-side green corridor 2.5 km inside ORR Exit 7 & 800 m off Karimnagar Highway',
+    distanceToFinancialDistrict: '54 Mins via ORR',
+    distanceToAirport: '50 Mins via ORR',
+    keyHighlights: ['ORR Exit 7 (2.5 km) & NH-44 Karimnagar Highway (800 m)', 'Genome Valley, BITS Pilani, NALSAR & Kandlakoya IT Park within 15–25 mins', 'Pallavi Int\'l School (1 min) & Vishwa Vishwani Business School (2 min)', 'Shamirpet–Paradise elevated corridor under construction'],
+    growthScore: 'Lakeside Green Corridor',
+  },
 ];
