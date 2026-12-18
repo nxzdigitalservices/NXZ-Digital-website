@@ -41,6 +41,7 @@ export const INITIAL_PROPERTIES: Property[] = NXZ_PROJECTS.map((p: NXZProject) =
   amenities: p.amenities.map((a: string) => ({ name: a, category: 'Lifestyle' })),
   floorPlanRows: p.floorPlanRows,
   avgPricePerSqFt: p.avgPricePerSqFt,
+  boxPrice: p.boxPrice,
   carpetAreaRange: p.carpetAreaRange,
   planDiagrams: p.planDiagrams,
   driveDocuments: p.driveDocuments,

@@ -57,6 +57,7 @@ export const ProjectDetailsSheetPage: React.FC<ProjectDetailsSheetPageProps> = (
         p.location.toLowerCase().includes(q) ||
         p.developerName.toLowerCase().includes(q) ||
         (p.avgPricePerSqFt || '').toLowerCase().includes(q) ||
+        (p.boxPrice || '').toLowerCase().includes(q) ||
         (p.areaRange || '').toLowerCase().includes(q) ||
         (p.carpetAreaRange || '').toLowerCase().includes(q) ||
         p.propertyType.toLowerCase().includes(q)
@@ -233,8 +234,11 @@ export const ProjectDetailsSheetPage: React.FC<ProjectDetailsSheetPageProps> = (
                         <th className="px-3 py-1 border-r border-neutral-300 font-medium text-center">
                           D
                         </th>
-                        <th className="px-3 py-1 font-medium text-center">
+                        <th className="px-3 py-1 border-r border-neutral-300 font-medium text-center">
                           E
+                        </th>
+                        <th className="px-3 py-1 font-medium text-center">
+                          F
                         </th>
                       </tr>
                       {/* Exact Requested Column Names */}
@@ -245,8 +249,11 @@ export const ProjectDetailsSheetPage: React.FC<ProjectDetailsSheetPageProps> = (
                         <th className="px-3.5 py-2.5 border-r border-neutral-300 min-w-[220px]">
                           Project Name
                         </th>
-                        <th className="px-3.5 py-2.5 border-r border-neutral-300 min-w-[210px]">
+                        <th className="px-3.5 py-2.5 border-r border-neutral-300 min-w-[200px]">
                           Pricing (Average Price)
+                        </th>
+                        <th className="px-3.5 py-2.5 border-r border-neutral-300 min-w-[175px]">
+                          Box Price
                         </th>
                         <th className="px-3.5 py-2.5 border-r border-neutral-300 min-w-[175px]">
                           Area (Sq.ft)
@@ -285,6 +292,11 @@ export const ProjectDetailsSheetPage: React.FC<ProjectDetailsSheetPageProps> = (
                           {/* Pricing (Average Price) */}
                           <td className="px-3.5 py-2.5 border-r border-neutral-200 text-neutral-800 font-medium align-middle">
                             {project.avgPricePerSqFt || project.startingPrice || 'Price on Request'}
+                          </td>
+
+                          {/* Box Price (kept blank when unavailable) */}
+                          <td className="px-3.5 py-2.5 border-r border-neutral-200 text-neutral-900 font-semibold align-middle">
+                            {project.boxPrice || ''}
                           </td>
 
                           {/* Area (Sq.ft) */}
@@ -354,6 +366,14 @@ export const ProjectDetailsSheetPage: React.FC<ProjectDetailsSheetPageProps> = (
                           </span>
                           <span className="font-semibold text-neutral-900 text-right">
                             {project.avgPricePerSqFt || project.startingPrice || 'Price on Request'}
+                          </span>
+                        </div>
+                        <div className="flex justify-between gap-3 px-3 py-2">
+                          <span className="text-neutral-500 font-medium shrink-0">
+                            Box Price
+                          </span>
+                          <span className="font-semibold text-neutral-900 text-right">
+                            {project.boxPrice || ''}
                           </span>
                         </div>
                         <div className="flex justify-between gap-3 px-3 py-2">

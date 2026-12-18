@@ -123,6 +123,7 @@ export interface Property {
   floorPlans?: FloorPlan[];
   floorPlanRows?: FloorPlanItem[];
   avgPricePerSqFt?: string;
+  boxPrice?: string;
   carpetAreaRange?: string;
   planDiagrams?: string[];
   driveDocuments?: { label: string; url: string }[];
