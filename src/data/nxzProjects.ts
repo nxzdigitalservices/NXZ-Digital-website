@@ -6272,5 +6272,121 @@ export const NXZ_PROJECTS: NXZProject[] = [
     ],
     "planDiagrams": [],
     "driveDocuments": []
+  },
+  {
+    "id": "lodha-meridian",
+    "slug": "lodha-meridian",
+    "name": "Lodha Meridian",
+    "tagline": "Luxury Living",
+    "developerName": "Lodha Group",
+    "location": "Kukatpally",
+    "specificAddress": "Eden Square, off KPHB Road (near HITEC City), Kukatpally, Hyderabad",
+    "propertyType": "Apartment",
+    "configurations": [
+      "2 BHK",
+      "3 BHK"
+    ],
+    "startingPrice": "Price on Request",
+    "priceNumeric": 145,
+    "avgPricePerSqFt": "Not available (Attractive all-inclusive RTMI pricing)",
+    "areaRange": "1,440 – 2,259 sq.ft. (Available Units) | 867 – 1,580 sq.ft. Carpet",
+    "carpetAreaRange": "867 – 1,031 sq.ft. (2 BHK) | 1,171 – 1,580 sq.ft. (3 BHK)",
+    "statusBadge": "Ready to Move",
+    "statusType": "ready",
+    "possessionYear": "Ready to Move (RTMI)",
+    "isDetailed": true,
+    "isFeatured": true,
+    "image": "/projects/lodha-meridian/1.jpg",
+    "gallery": [
+      "/projects/lodha-meridian/1.jpg"
+    ],
+    "description": "Lodha Meridian is a 4.5-acre ready-to-move high-rise gated community by the Lodha Group at Eden Square, off KPHB Road near HITEC City in Kukatpally, Hyderabad. Comprising 5 towers rising 2 basements + ground + 34 floors with 746 apartments, it offers 2 BHK (867 – 1,031 sq.ft. carpet area) and 3 BHK (1,171 – 1,580 sq.ft. carpet area) residences—with 22 available units across Towers A, B, and D spanning 1,440 to 2,259 sq.ft. Open on three sides for expansive views, cross-ventilation, and natural light, the fully air-conditioned homes feature Marbital flooring in living/dining areas, laminated wooden flooring in bedrooms, 4-fixture Roca / Kohler / Jaguar bathrooms, a granite parallel kitchen platform, walk-in master wardrobe, pooja room, utility, store, sun decks, and 24x7 security.\n\nResidents enjoy a 15,000 sq.ft. clubhouse (adults', kids' and lap pools, gym, café, library, private theatre, business centre, and networked gaming zone) alongside a glass-walled Wi-Fi terrace sky lounge 340 ft above ground featuring a discotheque, library, coffee bar, and observatory—just 3 km from HITEC City and walking distance from the HITEC City MMTS railway station.",
+    "reraNumber": "Not available",
+    "projectHighlights": [
+      "5 towers | 746 units | 4.5 acres | 2 basements + ground + 34 floors | Ready to move in (RTMI)",
+      "2 BHK: 867 – 1,031 sq.ft. carpet area | 3 BHK: 1,171 – 1,580 sq.ft. carpet area | 22 available units (1,440 – 2,259 sq.ft.)",
+      "3-side open apartments, fully air-conditioned homes & Vaastu-compliant options",
+      "15,000 sq.ft. clubhouse & glass-walled Wi-Fi terrace sky lounge 340 ft above ground",
+      "Marbital living/dining, laminated wooden bedrooms, 4-fixture Roca / Kohler / Jaguar bathrooms & granite parallel kitchen",
+      "Separate pooja room, utility & store, walk-in master wardrobe, sun decks & 24x7 security",
+      "Developer: Lodha Group | RERA No.: Not available | Status: Ready to Move In (immediate rental yield)"
+    ],
+    "locationHighlights": [
+      "Eden Square, off KPHB Road, Kukatpally — high-demand IT residential & rental corridor",
+      "3 km from HITEC City | Walking distance from HITEC City MMTS railway station",
+      "Metro and MMTS nearby with strong connectivity across Hyderabad and Secunderabad",
+      "Close to Jubilee Hills and Banjara Hills",
+      "A few km from JNTU, NIFT, IIIT and ISB"
+    ],
+    "nearbyLocations": [
+      "IT & Offices (5–15 min): HITEC City (3 km), Microsoft, Google, Oracle, Deloitte, ICICI, Dell, Infosys, TCS, HSBC & Wipro",
+      "Schools (5–15 min): Meridian School, Bharatiya Vidya Bhavan, St. Joseph School, Jubilee Hills School, DPS HITEC City & Oakridge Int'l | Colleges (few km): JNTU, NIFT, IIIT & ISB",
+      "Malls & Hotels: Forum Sujana, Inorbit, Hyderabad Central, City Center, Shoppers Stop, CMR & Manjeera (2–15 min) | Novotel, Westin, Taj Krishna & Trident (5–15 min)",
+      "Hospitals (5–15 min): Apollo, Prime, Ark, Eshwar Eye Hospital & Usha Mullapudi Heart Institute",
+      "Transport: HITEC City MMTS (Walking distance), Metro / Bangalore Hwy / NH 9 (Close by) & RGI Airport via IRR/ORR (35 min)"
+    ],
+    "locationFeatures": [
+      "Next to HITEC City: 3 km from Hyderabad's primary IT hub and close to the Financial District",
+      "Strong rental demand: Kukatpally / KPHB enjoys consistent corporate and NRI rental demand",
+      "Public transit access: Walking distance to HITEC City MMTS station with Metro links close by",
+      "Shopping hubs: Forum Sujana Mall and Manjeera Mall within minutes",
+      "Top education: Close to JNTU, IIIT, ISB and leading city schools",
+      "Ready to move in: Immediate handover and rental income with zero construction risk"
+    ],
+    "amenities": [
+      "Clubhouse (15,000 sq.ft.): Adults' Swimming Pool, Kids' Swimming Pool, Lap Pool, Gym, Café, Library, Private Theatre & Business Centre",
+      "Gaming & Entertainment Zone: Networked Gaming Platforms w/ Motion Sensing, Pool / Snooker, Foosball, Table Tennis, Badminton Court & Indoor Games (Chess, Carrom)",
+      "Wi-Fi Terrace Sky Lounge (340 ft Above Ground): Glass-Walled Rooftop Lounge, Discotheque, Coffee Bar, Library & Observatory",
+      "Outdoor Amenities (Site Layout): North & South Entry Gateways, Entry Driveway Plaza, Drop-Off Plaza, Pergola Over Ramp, Cricket Pitch, Badminton Court, Fitness Area, Activity Plaza, Children's Play Area, Sand Pit, Children's Pool, BBQ Alcove & Barbecue Area, Party Lawn, Lounge Area, Resting Pavilion, Viewing Pergola, Sitting Area, Pool Deck, Temple, Senior Citizens' Corner, Dry Garden, Stepped Planters & 2 m Wide Green Strip",
+      "Lifestyle Classes & Home Specs: International Dance, Violin & Saxophone Training, Yoga & Pilates | Fully Air-Conditioned Homes, Marbital Living/Dining, Laminated Wooden Bedrooms, 4-Fixture Bathrooms (Roca / Kohler / Jaguar), Granite Parallel Kitchen, Sun Decks & 24x7 Security"
+    ],
+    "floorPlanRows": [
+      {
+        "configuration": "2 BHK Layouts (Type I, II, Luxe I, Luxe II)",
+        "size": "Available Tower A units: 1,440 sq.ft. (Brochure super area: Not available)",
+        "carpetArea": "867 – 1,031 sq.ft.",
+        "price": "Attractive all-inclusive RTMI pricing (Quote on request)"
+      },
+      {
+        "configuration": "3 BHK Layouts (Type I–III, Luxe I, Luxe 1–2, East/West)",
+        "size": "Available units: 2,214 – 2,259 sq.ft. (Brochure super area: Not available)",
+        "carpetArea": "1,171 – 1,580 sq.ft.",
+        "price": "Attractive all-inclusive RTMI pricing (Quote on request)"
+      },
+      {
+        "configuration": "Available Units · Tower A (5 Units · Floors 1, 23, 32)",
+        "size": "1,440 sft (#102, 104) | 2,259 sft (#106, 2306, 3206)",
+        "carpetArea": "867 – 1,580 sq.ft. range",
+        "price": "NRI exclusive deals & limited-period offers available"
+      },
+      {
+        "configuration": "Available Units · Tower B (7 Units · Floors 24–35)",
+        "size": "2,232 (#2908) | 2,252 (#3308) | 2,259 sft (#2410, 3010, 3210, 3410, 3510)",
+        "carpetArea": "1,171 – 1,580 sq.ft. range",
+        "price": "NRI exclusive deals & limited-period offers available"
+      },
+      {
+        "configuration": "Available Units · Tower D (10 Units · Floors 24–34)",
+        "size": "2,214 sft (#2401, 2501, 2503, 2701, 2903, 3003, 3101, 3103, 3301, 3403)",
+        "carpetArea": "1,171 – 1,580 sq.ft. range",
+        "price": "NRI exclusive deals & limited-period offers available"
+      }
+    ],
+    "pricingNotes": [
+      {
+        "label": "Pricing, Offers & Financing",
+        "value": "Price per sq.ft.: Not available | Pricing type: \"Attractive all-inclusive pricing for ready-to-move units\" (presentation) | Limited-period special offers & exclusive deals for NRI bookings | Home loan assistance available | Payment schedule: Ready-to-Move (RTMI)"
+      },
+      {
+        "label": "22 Available Units Inventory (Towers A, B & D)",
+        "value": "Tower A: #102 (1st, 1,440 sft), #104 (1st, 1,440 sft), #106 (1st, 2,259 sft), #2306 (23rd, 2,259 sft), #3206 (32nd, 2,259 sft) | Tower B: #2410 (24th, 2,259 sft), #2908 (29th, 2,232 sft), #3010 (30th, 2,259 sft), #3210 (32nd, 2,259 sft), #3308 (33rd, 2,252 sft), #3410 (34th, 2,259 sft), #3510 (35th, 2,259 sft) | Tower D: #2401 (24th), #2501 (25th), #2503 (25th), #2701 (27th), #2903 (29th), #3003 (30th), #3101 (31st), #3103 (31st), #3301 (33rd), #3403 (34th) — all 2,214 sft"
+      },
+      {
+        "label": "Interior Layout, Specifications & Approvals",
+        "value": "Typical layout: Living/dining, master bedroom w/ walk-in wardrobe & attached toilet, kitchen w/ utility & store, pooja room & sun decks | Developer: Lodha Group | RERA No.: Not available | Status: Ready to Move In (RTMI)"
+      }
+    ],
+    "planDiagrams": [],
+    "driveDocuments": []
   }
 ];
